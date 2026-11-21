@@ -1,0 +1,35 @@
+{
+  "name": "shadcn-reference-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5175 --strictPort",
+    "build": "vite build",
+    "test": "node tests/run.mjs",
+    "pretest": "node ../../tools/shadcn/build-react-lab.mjs",
+    "prebuild": "node ../../tools/shadcn/build-react-lab.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.9.0",
+    "@shadcn/react": "0.3.1",
+    "@tanstack/react-table": "9.3.1",
+    "class-variance-authority": "0.7.1",
+    "cmdk": "1.1.1",
+    "cn": "0.5.2",
+    "date-fns": "4.1.0",
+    "embla-carousel-react": "8.5.2",
+    "input-otp": "1.4.2",
+    "lucide-react": "1.72.0",
+    "react": "19.3.1",
+    "react-day-picker": "9.14.0",
+    "react-dom": "19.3.1",
+    "recharts": "3.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "6.0.2",
+    "vite": "8.3.8"
+  }
+}

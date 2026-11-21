@@ -1,0 +1,141 @@
+{
+  "format": "ui-contracts-completeness/1",
+  "componentId": "shadcn:Pagination",
+  "componentSha256": "32908785c5807c2e36ff5ec78edfc3e175f7ba7d73ff87bd71745e8ac2465d91",
+  "profile": "interactive-control/1",
+  "profileSha256": "643e8814e78bd44e5cdbe1eb88797957a4e543b71064014b8f10b08307eb556c",
+  "requirements": {
+    "VIS-001": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "cad8d352106522b66f01a3ea2105de5b04e29dc40da925e6d13947270534255a",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/semantic/typography/fallbackFamily"
+          }
+        }
+      ]
+    },
+    "VIS-002": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "d13ba0e4ddd80369e4fff735f08c484e126a0afb6c6ae2c65cabe553bf5da125",
+          "selector": {
+            "kind": "lines",
+            "value": "1:75"
+          }
+        }
+      ]
+    },
+    "UX-001": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "1784f6fbcc014d1fe8ba5be9d0ea1f02c9f7667e8cc7855e383c00fc05f04906",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/purpose"
+          }
+        }
+      ]
+    },
+    "IF-001": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "19ecf70a8458f14ae624fe7885c80b6c64f41631884cbf6943c40949dad4f7d1",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/modules/0/declarations/3/members/0"
+          }
+        }
+      ]
+    },
+    "IF-002": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "19ecf70a8458f14ae624fe7885c80b6c64f41631884cbf6943c40949dad4f7d1",
+          "selector": {
+            "kind": "json-pointer",
+            "value": "/modules/0/declarations/3/events/0"
+          }
+        }
+      ]
+    },
+    "BEH-001": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "048c609e7057822c044fb5f25179260ac3f6f5ba59dbaaa83eb8283051c6ef4d",
+          "selector": {
+            "kind": "xpath",
+            "value": "//s:scxml/@initial"
+          }
+        }
+      ]
+    },
+    "BEH-002": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "048c609e7057822c044fb5f25179260ac3f6f5ba59dbaaa83eb8283051c6ef4d",
+          "selector": {
+            "kind": "xpath",
+            "value": "//s:transition[@event=\"LINK_CLICK\"]"
+          }
+        }
+      ]
+    },
+    "BEH-003": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "048c609e7057822c044fb5f25179260ac3f6f5ba59dbaaa83eb8283051c6ef4d",
+          "selector": {
+            "kind": "xpath",
+            "value": "//s:transition[@event=\"ESCAPE\"]"
+          }
+        }
+      ]
+    },
+    "A11Y-001": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "02e17364bf5f6ee74a3985084a1af878ca56a6b171719241d1a4acb923b9e675",
+          "selector": {
+            "kind": "xpath",
+            "value": "//a[@href]"
+          }
+        }
+      ]
+    },
+    "A11Y-002": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "02e17364bf5f6ee74a3985084a1af878ca56a6b171719241d1a4acb923b9e675",
+          "selector": {
+            "kind": "xpath",
+            "value": "//a[@href]"
+          }
+        }
+      ]
+    },
+    "A11Y-003": {
+      "status": "mapped",
+      "evidence": [
+        {
+          "sha256": "048c609e7057822c044fb5f25179260ac3f6f5ba59dbaaa83eb8283051c6ef4d",
+          "selector": {
+            "kind": "xpath",
+            "value": "//s:transition[@event=\"FOCUS_IN FOCUS_OUT\"]"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "format": "shadcn-native-preview-check/1",
+  "source": {
+    "path": ".figma-pool/shadcn.fig",
+    "sha256": "ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5",
+    "page": "72:2720"
+  },
+  "inputs": {
+    "libraries/shadcn/components/calendar/component.json": "9dac4536fe462cd9a89f2886a7bca9fcbc09553de570e97931714180ca43321d",
+    "libraries/shadcn/components/calendar/figma/figma-observations.json": "3b96a3ea409ffb59157181b6f2e7448a294c0e1cd30c82a1ec4227b7d277b9c1",
+    "libraries/shadcn/components/calendar/stories.json": "a4fdd687a00d4c5d8bbc3869939e7d9428ee1b0ea59f02c79bc82083d381a1c3",
+    "apps/shadcn-react/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+    "tools/openpencil/export-shadcn-families.mjs": "b73ff3c503cc051d2343181d924aec4b4a9c0dd0b2ba2a8d0c7e53c8a950f76e"
+  },
+  "outputs": {
+    "calendar.fig": "291a5daadc032a92910a7185605ce91302a1b881ed59f29b18650d58e5fa754e",
+    "preview.png": "09c259d253bc7430c6e483a71c6c333b9f1eaa941fd92014951878c194110c16"
+  },
+  "checks": {
+    "nativeExtract": true,
+    "editableReadbackFrames": [
+      {
+        "sourceNode": "1891:4154",
+        "importedNode": "0:9727",
+        "readbackNode": "0:2482",
+        "name": "Calendar",
+        "width": 1684,
+        "height": 6620.7998046875,
+        "children": 23
+      }
+    ],
+    "nodeCount": 4647,
+    "sourceFrameIds": [
+      "1891:4154"
+    ],
+    "importedFrameIds": [
+      "0:9727"
+    ],
+    "pngSize": [
+      916,
+      3600
+    ],
+    "renderScale": 0.5437409536913069
+  },
+  "limitations": [
+    "Static native import, not a running UI.",
+    "PNG is a scaled documentation overview, not a pixel fidelity comparison.",
+    "Source images and variable dependencies are retained where the importer resolves them.",
+    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit.",
+    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit."
+  ],
+  "previewRevision": {
+    "method": "Exported FIG readback with local fonts and Arabic fallback",
+    "inputs": {
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
+      "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "tools/openpencil/refresh-shadcn-previews.mjs": "39f44ee3560af5fff853c6be97665db4dccc73fe9db0634043b15232a1f9b0c6",
+      "tools/openpencil/shadcn-rendering.mjs": "c5ce0a1c9b7988593203728aeb349fe61b0b729ff2755ee4587058493274910b",
+      "tools/openpencil/render-isolated.mjs": "c660038bff9c59feb0353907874bb678abae99d356dc933c1c7dd2314f1356b1"
+    },
+    "sourceFrames": [
+      {
+        "sourceNode": "1891:4154",
+        "readbackNode": "0:2482",
+        "sourceSize": [
+          1684,
+          6620.8
+        ],
+        "readbackSize": [
+          1684,
+          6620.7998046875
+        ],
+        "geometryMatch": true
+      }
+    ],
+    "pngSize": [
+      916,
+      3600
+    ],
+    "renderScale": 0.5437409536913069,
+    "arabicFallback": "Noto Naskh Arabic"
+  }
+}

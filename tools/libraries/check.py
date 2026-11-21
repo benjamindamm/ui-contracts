@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 import sys
+from copy import deepcopy
 from pathlib import Path
 
 from lxml import etree, html
@@ -12,7 +13,7 @@ from jsonschema import Draft7Validator
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools/libraries'))
-from manage import library_root
+from manage import is_component_work, library_root
 from library_report import emit
 
 
@@ -40,11 +41,19 @@ def digest(path):
 
 
 class Inspector:
-    def __init__(self, root, repo=ROOT):
+    def __init__(self, root, repo=ROOT, *, allow_partial=False):
         self.root, self.repo = Path(root).resolve(), Path(repo).resolve()
         self.errors, self.checks, self.components = [], [], {}
         schemas = ROOT / 'tools/libraries/schemas'
-        self.component_schema = Draft7Validator(strict(schemas / 'component.schema.json'))
+        schema = strict(schemas / 'component.schema.json')
+        self.component_schema = Draft7Validator(schema)
+        self.draft_schema = self.component_schema
+        if allow_partial:
+            draft = deepcopy(schema)
+            domains = draft['properties']['domains']
+            domains.pop('required')
+            domains['properties']['visual'].pop('required')
+            self.draft_schema = Draft7Validator(draft)
         self.index_schema = Draft7Validator(strict(schemas / 'library.schema.json'))
         self.cem_schema = Draft7Validator(strict(self.repo / 'tools/validation/schemas/cem.schema.json'))
         self.parser = etree.XMLParser(resolve_entities=False, no_network=True)
@@ -60,6 +69,9 @@ class Inspector:
         path = raw.resolve()
         if not path.is_relative_to(self.root):
             raise Invalid('REFERENCE_ESCAPES_LIBRARY', ref)
+        raw_work = raw.is_relative_to(self.root) and is_component_work(raw.relative_to(self.root))
+        if raw_work or is_component_work(path.relative_to(self.root)):
+            raise Invalid('REFERENCE_TO_COMPONENT_WORK', ref)
         if any(p.is_symlink() for p in [raw, *raw.parents] if p.is_relative_to(self.root)):
             raise Invalid('REFERENCE_SYMLINK', ref)
         if not path.is_file():
@@ -119,22 +131,7 @@ class Inspector:
             resolve(name, set())
         self.checks.append({'kind': 'token-alias-closure', 'file': str(path), 'tokens': len(tokens)})
 
-    def component(self, path):
-        component = strict(path)
-        self.schema(self.component_schema, component)
-        domains = component['domains']
-        interface = self.safe(path.parent, domains['interface'], '.json')
-        behavior = self.safe(path.parent, domains['behavior'], '.scxml')
-        tokens = self.safe(path.parent, domains['visual']['tokens'], '.json')
-        self.safe(path.parent, domains['visual']['css'], '.css')
-        a11y = domains['accessibility']
-        a11y = {'html': a11y} if isinstance(a11y, str) else a11y
-        markup = self.safe(path.parent, a11y['html'], '.html')
-        if 'rules' in a11y:
-            rules = strict(self.safe(path.parent, a11y['rules'], '.json'))
-            if not isinstance(rules, dict):
-                raise Invalid('A11Y_RULES_INVALID', path)
-        self.tokens(tokens)
+    def interface(self, interface):
         cem = strict(interface)
         if cem.get('schemaVersion') != '2.1.0':
             raise Invalid('CEM_VERSION_UNSUPPORTED', cem.get('schemaVersion'))
@@ -165,6 +162,9 @@ class Inspector:
                         expected = {'boolean': bool, 'string': str, 'number': (int, float)}[field['type']['text']]
                         if not isinstance(value, expected) or field['type']['text'] == 'number' and isinstance(value, bool):
                             raise Invalid('CEM_DEFAULT_TYPE_MISMATCH', field['name'])
+        return parts, declarations
+
+    def behavior(self, behavior):
         source = behavior.read_text()
         if '<!DOCTYPE' in source or '<!ENTITY' in source:
             raise Invalid('SCXML_DTD_UNSUPPORTED', behavior)
@@ -183,11 +183,38 @@ class Inspector:
                     raise Invalid('SCXML_TARGET_MISSING', target)
         for invoke in machine.xpath('//s:invoke[@src]', namespaces=ns):
             self.safe(behavior.parent, invoke.get('src'), '.scxml')
+
+    @staticmethod
+    def markup(markup):
         # Template HTML is parsed for parts/IDs only; it is not a browser or ARIA validator.
         tree = html.fromstring(markup.read_text())
         html_ids = tree.xpath('//@id')
         if len(html_ids) != len(set(html_ids)):
             raise Invalid('HTML_DUPLICATE_ID', markup)
+
+    def component(self, path):
+        component = strict(path)
+        validator = self.draft_schema if isinstance(component, dict) and component.get('status') == 'draft' else self.component_schema
+        self.schema(validator, component)
+        domains = component['domains']
+        parts, declarations = set(), []
+        if 'interface' in domains:
+            parts, declarations = self.interface(self.safe(path.parent, domains['interface'], '.json'))
+        if 'behavior' in domains:
+            self.behavior(self.safe(path.parent, domains['behavior'], '.scxml'))
+        visual = domains.get('visual', {})
+        if 'tokens' in visual:
+            self.tokens(self.safe(path.parent, visual['tokens'], '.json'))
+        if 'css' in visual:
+            self.safe(path.parent, visual['css'], '.css')
+        if 'accessibility' in domains:
+            a11y = domains['accessibility']
+            a11y = {'html': a11y} if isinstance(a11y, str) else a11y
+            self.markup(self.safe(path.parent, a11y['html'], '.html'))
+            if 'rules' in a11y:
+                rules = strict(self.safe(path.parent, a11y['rules'], '.json'))
+                if not isinstance(rules, dict):
+                    raise Invalid('A11Y_RULES_INVALID', path)
         if 'stories' in component:
             story_file = self.safe(path.parent, component['stories'], '.json')
             stories = strict(story_file).get('stories')
@@ -203,7 +230,8 @@ class Inspector:
         for key, use in component.get('composition', {}).items():
             child = self.safe(path.parent, use['component'], '.json')
             target = strict(child)
-            self.schema(self.component_schema, target)
+            validator = self.draft_schema if isinstance(target, dict) and target.get('status') == 'draft' else self.component_schema
+            self.schema(validator, target)
             children.append(child)
             for field in ['anchorPart', 'contentPart']:
                 if field in use and use[field] not in parts:

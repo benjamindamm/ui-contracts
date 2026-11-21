@@ -12,6 +12,8 @@ Er ergänzt die vorhandenen Quellen-/Schemaprüfer und Zieltests. Er liest aussc
 
 ## Manueller Ablauf
 
+Für neue und migrierte Komponenten liegt der aktive Record unter `validation/completeness.json`. Die unten gezeigten frei benannten Recordpfade bleiben für bestehende Aufträge gültig. Der [Ordnercheck](../../libraries/README.md#komponentenordner) prüft die aktuelle Ablage und den deklarierten Status.
+
 Projektlaufzeit über `python3 tools/setup.py` bereitstellen. Alle Komponentenpfade sind relativ zur ausdrücklich gewählten Bibliothek; Reportpfade sind relativ zum Arbeitsverzeichnis.
 
 ```sh
@@ -35,6 +37,7 @@ Die Beispielbibliothek meine-app wird nicht automatisch angelegt. `component.jso
 [profiles.json](profiles.json) ist die versionierte eigene Checkliste, kein fünfter UI-Standard:
 
 - **interactive-control/1:** 11 Fragen zu Wert/API, Events, Tokens/Layout, Lebenszyklus, Bestätigung, Abbruch, Semantik, Name, Tastatur/Fokus und UX-Eignung.
+- **content-display/1:** sieben Fragen zu typisiertem Inhalt/Daten, Tokens/Layout, informativer Inhaltsstruktur, gleichwertiger Text-/Datenalternative, dynamischen Aktualisierungen und UX-Grenzen. Für informative Inhalte und Container; interaktive Nachfahren benötigen eigene Control-Verträge. Kein vollständiges Chart- oder Inhaltskonformitätsprofil.
 - **decorative-visual/1:** vier Fragen zu Darstellung, Ausblendung für assistive Technik und dekorativem Zweck. Kein Ersatzprofil für interaktive Controls, informative Charts oder fachlich bedeutsame Inhalte.
 
 Die Profile sind bewusst begrenzt; sie decken nicht jede Komponente ab. Der Agent muss Profileignung und zusätzliche fachliche Anforderungen separat prüfen. Ein neues Profil ist eine bewusste Werkzeugrevision mit Gegenfällen. Es gibt keinen automatischen Profilfallback und keinen Schalter, der unbekannte Anforderungen pauschal als nicht relevant schliesst.

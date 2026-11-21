@@ -24,3 +24,18 @@ __pycache__/
 
 # Reproducibly provisioned local runtime and setup receipts
 .runtime/
+
+# Lokale Zwischenstände pro Komponente
+/libraries/*/components/*/work/
+
+# Regenerierbare Exportpakete und lokaler Figma-Quellpool
+/dist/
+/.figma-pool/
+
+# Verlustfrei in archives/shadcn/evidence.zip gespeichert; lokal wiederherstellbar
+/libraries/shadcn/sources/*/
+/libraries/shadcn/validation/history/
+/libraries/shadcn/components/*/validation/history/
+
+# Regenerierbare Web-Builds der lokalen Referenzanwendungen
+/apps/*/dist/

@@ -185,23 +185,49 @@ def check_shape(value, shape, source, selector):
                 continue
             element = etree.fromstring(v.encode(), etree.XMLParser(resolve_entities=False, no_network=True))
             ok = ok and element.tag == '{http://www.w3.org/2005/07/scxml}transition' and text(element.get('event'))
-    elif shape in {'semantic-element', 'name-association', 'decorative-hidden'}:
+    elif shape in {'semantic-element', 'content-semantic-element', 'name-association', 'decorative-hidden'}:
         tree = html.fromstring(source.read_text())
         ok = isinstance(value, list) and bool(value)
         for v in value if isinstance(value, list) else []:
             element = html.fromstring(v)
-            if shape == 'semantic-element':
+            if shape == 'content-semantic-element':
+                good = element.get('aria-hidden') != 'true' and element.get('role') not in {'none', 'presentation'} and (element.tag in {'article', 'aside', 'section', 'fieldset', 'legend', 'figure', 'figcaption', 'img', 'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'dl', 'dt', 'dd', 'ul', 'ol', 'li', 'label', 'progress', 'output', 'kbd', 'pre', 'code', 'hr'} or element.get('role') in {'alert', 'article', 'definition', 'document', 'figure', 'group', 'heading', 'img', 'list', 'listitem', 'math', 'meter', 'note', 'progressbar', 'region', 'row', 'rowgroup', 'rowheader', 'separator', 'status', 'table', 'term', 'tooltip'})
+                # Native inline text is meaningful content (e.g. Badge/Marker).
+                # Requiring ARIA on a visible span would change its correct HTML.
+                if element.tag == 'span' and element.get('aria-hidden') != 'true' and not element.get('role'):
+                    good = text(''.join(element.itertext()))
+            elif shape == 'semantic-element':
                 good = element.tag in {'input','select','button','textarea','a','output'} or text(element.get('role'))
             elif shape == 'decorative-hidden':
                 good = element.get('aria-hidden') == 'true'
             elif element.tag == 'label':
                 target = element.get('for')
-                good = text(''.join(element.itertext())) and target is not None and len(tree.xpath('//*[@id=$target]', target=target)) == 1
+                labelable = {'button', 'input', 'meter', 'output', 'progress', 'select', 'textarea'}
+                if target is not None:
+                    targets = tree.xpath('//*[@id=$target]', target=target)
+                    associated = len(targets) == 1 and targets[0].tag in labelable and targets[0].get('type', '').lower() != 'hidden'
+                else:
+                    # A wrapping native label is a real naming mechanism too.
+                    # Require exactly one labelable descendant; arbitrary text
+                    # or a hidden input cannot stand in for an association.
+                    targets = [node for node in element.iterdescendants() if node.tag in labelable and node.get('type', '').lower() != 'hidden']
+                    associated = len(targets) == 1
+                for hidden in list(element.xpath('.//*[@aria-hidden="true"]|.//*[@hidden]|.//script|.//style')):
+                    hidden.getparent().remove(hidden)
+                good = text(''.join(element.itertext())) and associated and element.get('aria-hidden') != 'true' and element.get('hidden') is None
             else:
                 labelled = element.get('aria-labelledby', '').split()
                 good = text(element.get('aria-label')) or bool(labelled) and all(
                     len(tree.xpath('//*[@id=$target]', target=target)) == 1 and
                     text(''.join(tree.xpath('//*[@id=$target]', target=target)[0].itertext())) for target in labelled)
+            # Native button/link names come from non-hidden text content. Do not
+            # require redundant ARIA for the HTML name-from-content mechanism.
+            if shape == 'name-association' and not good and element.get('aria-hidden') != 'true':
+                native_content = element.tag == 'button' or element.tag == 'a' and bool(element.get('href'))
+                if native_content:
+                    for hidden in list(element.xpath('.//*[@aria-hidden="true"]|.//script|.//style')):
+                        hidden.getparent().remove(hidden)
+                    good = text(''.join(element.itertext())) or bool(element.xpath('.//img[@alt and string-length(normalize-space(@alt)) > 0]'))
             ok = ok and bool(good)
     if not ok:
         raise CoverageError('EVIDENCE_SHAPE_MISMATCH')
@@ -272,7 +298,12 @@ def inspect(repo, library, component_ref, record_path):
                         if e['sha256'] != sha(source):
                             raise CoverageError('SOURCE_BINDING_STALE')
                         selected = extract(source, e['selector'], domain)
-                        if not meaningful(selected):
+                        meaningful_selection = re.sub(r'::placeholder\b|:placeholder-shown\b', ':native-text-hint', selected) if domain == 'css' and isinstance(selected, str) else selected
+                        if domain == 'html' and isinstance(meaningful_selection, list):
+                            # A real HTML attribute name is not an unfinished marker.
+                            # Its value still undergoes the ordinary TODO/placeholder check.
+                            meaningful_selection = [re.sub(r'(?<=\s)placeholder(?=\s*=)', 'native-text-hint', value, flags=re.I) if isinstance(value, str) else value for value in meaningful_selection]
+                        if not meaningful(meaningful_selection):
                             raise CoverageError('EVIDENCE_EMPTY_OR_PLACEHOLDER')
                         check_shape(selected, requirement['shape'], source, e['selector'])
                         evidence.append({'source': str(source.relative_to(root)), 'sha256': sha(source),

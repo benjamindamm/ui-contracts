@@ -1,0 +1,94 @@
+{
+  "format": "shadcn-native-preview-check/1",
+  "source": {
+    "path": ".figma-pool/shadcn.fig",
+    "sha256": "ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5",
+    "page": "101:698"
+  },
+  "inputs": {
+    "libraries/shadcn/components/input-otp/component.json": "9698a20990fe99f3cf815cb60cab4d1bf04aa7747bc9a9f20846002c21250c65",
+    "libraries/shadcn/components/input-otp/figma/figma-observations.json": "ba85702e7b4105e130a69a168d52447243eef8554f093798e1fb63953e55e1f7",
+    "libraries/shadcn/components/input-otp/stories.json": "c8211d3e6d4828766605304edf4fd6b5d51148e069a9766fbad616cfc4594938",
+    "apps/shadcn-react/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+    "tools/openpencil/export-shadcn-families.mjs": "b73ff3c503cc051d2343181d924aec4b4a9c0dd0b2ba2a8d0c7e53c8a950f76e"
+  },
+  "outputs": {
+    "input-otp.fig": "dc45e9890881652dd6f6c464f5ba719b812c4df5cfee3876208e353091aca11d",
+    "preview.png": "7816099f938d503aa2aa6afa1ccad196c6c9b6f772f44a1b38c191ed73bea3ab"
+  },
+  "checks": {
+    "nativeExtract": true,
+    "editableReadbackFrames": [
+      {
+        "sourceNode": "2160:7672",
+        "importedNode": "0:30238",
+        "readbackNode": "0:2195",
+        "name": "Input OPT",
+        "width": 559,
+        "height": 3420,
+        "children": 19
+      }
+    ],
+    "nodeCount": 2571,
+    "sourceFrameIds": [
+      "2160:7672"
+    ],
+    "importedFrameIds": [
+      "0:30238"
+    ],
+    "pngSize": [
+      559,
+      3420
+    ],
+    "renderScale": 1
+  },
+  "limitations": [
+    "Static native import, not a running UI.",
+    "PNG is a scaled documentation overview, not a pixel fidelity comparison.",
+    "Source images and variable dependencies are retained where the importer resolves them.",
+    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit.",
+    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit."
+  ],
+  "previewRevision": {
+    "method": "Exported FIG readback with local fonts and Arabic fallback",
+    "inputs": {
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+      "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
+      "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "tools/openpencil/refresh-shadcn-previews.mjs": "39f44ee3560af5fff853c6be97665db4dccc73fe9db0634043b15232a1f9b0c6",
+      "tools/openpencil/shadcn-rendering.mjs": "c5ce0a1c9b7988593203728aeb349fe61b0b729ff2755ee4587058493274910b",
+      "tools/openpencil/render-isolated.mjs": "c660038bff9c59feb0353907874bb678abae99d356dc933c1c7dd2314f1356b1"
+    },
+    "sourceFrames": [
+      {
+        "sourceNode": "2160:7672",
+        "readbackNode": "0:2195",
+        "sourceSize": [
+          559,
+          3420
+        ],
+        "readbackSize": [
+          559,
+          3420
+        ],
+        "geometryMatch": true
+      }
+    ],
+    "pngSize": [
+      559,
+      3420
+    ],
+    "renderScale": 1,
+    "arabicFallback": "Noto Naskh Arabic"
+  },
+  "visualReview": {
+    "status": "repaired",
+    "finding": "Oversized or elongated geometric/background shapes visible in the native master/example overview; vector and instance rendering fidelity remains unresolved.",
+    "sourcePixelComparison": "not-checked",
+    "cause": "Cross-graph renderer path-cache ID collision",
+    "regression": "../../validation/geometry-regression/result.json"
+  }
+}

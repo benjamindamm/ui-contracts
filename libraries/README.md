@@ -36,6 +36,15 @@ Das Manifest nennt den ausgewählten Root und die SHA-256-Map; seine `revision` 
 
 IDs gelten im Kontext der Bibliothek: Bei mehreren Bibliotheken immer Bibliotheks-ID, Komponenten-ID und Revision zusammen nennen. Es gibt noch keinen automatischen Resolver für bibliotheksübergreifende Abhängigkeiten. Ein solcher Import muss separat vereinbart und quellengebunden werden; keine Dateien heimlich aus example übernehmen.
 
+## Eigenständig kopierbaren Export erstellen
+
+```sh
+python3 tools/libraries/export.py --library shadcn --out dist/exports/shadcn-2026-11-19
+python3 tools/libraries/export.py --verify dist/exports/shadcn-2026-11-19
+```
+
+Der neue Ausgabeordner enthält die komplette gewählte Bibliothek, binäre Assets, eigenständige lesende Contract-/UX-Skills sowie Integritäts- und Herkunftsmanifeste. Den ganzen Ordner kopieren; danach ist kein Zugriff auf dieses Repository zum Lesen nötig. Vorhandene Exportordner werden nicht überschrieben. Autoren- und Prüfwerkzeuge sind nicht enthalten. [Exportformat, Herkunftsregeln und Prüfgrenzen](../tools/libraries/EXPORT.md).
+
 ## Dateiaufbau
 
 ```text
@@ -56,6 +65,52 @@ libraries/<id>/
 ```
 
 Asset-Unterordner und `fonts.json` entstehen nach Bedarf. Der Komponentenindex verwendet beispielsweise `components/button/component.json`. Tokens werden aus einer Komponente über `../../tokens.json` referenziert; Verweise auf benachbarte Komponenten bleiben `../<name>/component.json`. Assets werden relativ zu der Datei referenziert, die sie bindet (etwa `assets/fonts/...` in fonts.json am Root).
+
+## Komponentenordner
+
+Für neue und ausdrücklich migrierte Komponenten gilt diese Ablage. Der Ordnername besteht aus Kleinbuchstaben, Ziffern und Bindestrichen, beginnt mit einem Buchstaben und wird in `library.json` als `components/<slug>/component.json` registriert.
+
+| Pfad relativ zum Komponentenordner | Regel |
+| --- | --- |
+| `component.json` | Pflicht. Bindet jede vorhandene Contract-Datei unter dem kanonischen Dateinamen und setzt `status` auf `draft` oder `complete`. |
+| `interface.json` | CEM unter `domains.interface`. |
+| `layout.css` | CSS unter `domains.visual.css`. DTCG-Tokens liegen in `../../tokens.json` und werden unter `domains.visual.tokens` gebunden. |
+| `behavior.scxml` | SCXML unter `domains.behavior`. |
+| `accessibility.html` | HTML unter `domains.accessibility` oder `domains.accessibility.html`. |
+| `accessibility.rules.json` | Optionale Projektionsregeln unter `domains.accessibility.rules`. |
+| `stories.json`, `ux.json` | Optionale Dateien unter `stories` und `ux`, soweit für den Auftrag oder das gewählte Profil erforderlich. |
+| `README.md` | Optionale Erläuterung, Quellverweise und Prüfumfang. |
+| `<slug>.fig`, `preview.png` | Optionale OpenPencil-Ausgabe. Sobald ein Teil vorliegt, gehören beide Dateien und `validation/preview-check.json` zusammen. Dessen `outputs` enthält die SHA-256-Werte beider Dateien. |
+| `validation/completeness.json` | Pflicht. Aktueller Coverage-Record mit explizitem Profil und Bindung an `component.json`. |
+| `figma/figma-observations.json` | Optionale Beobachtungen aus einem Figma-Import. |
+| `figma/source-specimens.json`, `figma/traceability.json` | Optionale vollständige native Quellmuster und Zuordnung zu semantischen Teilen/Tokens/Fixtures. Koordinaten- und Dokumentidentitäten bleiben Belege, keine Laufzeitschnittstelle. |
+| `validation/history/completeness-v<N>.json` | Optionale frühere Coverage-Records, unverändert erhalten. `N` ist eine positive ganze Zahl. |
+| `work/` | Optionaler lokaler Arbeitsordner für Skizzen, temporäre Exporte und Zwischenstände. Git und das Bibliotheksmanifest ignorieren seinen Inhalt. Contract-Dateien dürfen keine Quellen aus `work/` referenzieren. |
+
+Werkzeugskripte gehören unter `tools/`. Weitere Dateien oder Unterordner im Komponentenordner brauchen eine Erweiterung dieser Konvention und des Checks. Die historischen Beispielordner behalten ihre bisherigen Pfade und verwenden den bestehenden Bindungscheck.
+
+```sh
+tools/validation/.venv/bin/python tools/libraries/check_layout.py --library shadcn --details
+```
+
+- **`PASS_LIMITED` (0)** bedeutet, dass alle registrierten Komponenten `complete` deklariert sind, alle vier Domänen gebunden sind und das gewählte Coverage-Profil belegt ist. Eine leere Bibliothek erfüllt die Struktur ebenfalls. Die Prüfung deckt Dateinamen, Bindungen, ausgewählte Quellenschemata und Nachweisintegrität ab.
+- **`DRAFT` (1)** bedeutet, dass die Struktur gültig ist und mindestens eine Komponente im Draft steht. Fehlende Domänen dürfen im Draft ausgelassen werden. Offene oder widersprüchliche Kriterien bleiben im Coverage-Record sichtbar. Der Check ändert den Status nie selbst.
+- **`FAIL` oder `BLOCKED` (2)** meldet Struktur- oder Eingabefehler. Ein `complete` mit fehlenden Domänen oder offenem Coverage-Profil wird abgelehnt.
+
+Beim Wechsel auf `complete` den bisherigen Record archivieren und den aktuellen Record nach dem Abgleich an den neuen Stand von `component.json` binden. `complete` bezeichnet die Vollständigkeit innerhalb des gewählten Profils. Fachliche Prüfung, Laufzeitnachweise und Freigabe bleiben eigene Schritte. Die [Coverage-Anleitung](../tools/completeness/README.md) beschreibt Initialisierung, Belegbindungen und Profilgrenzen.
+
+### Semantische Komponentenverträge
+
+Neue und ausdrücklich auf diese Fassung migrierte Definitionen deklarieren `convention: "semantic-component/1"`. Unabhängig davon dürfen führende kanonische Regeln keine `data-figma-node`-/`data-figma-page`-Selektoren, `.figma-*`-Klassen, `--figma-*`-Custom-Properties oder koordinatenbasierte `source-<session>-<node>`-Anatomieidentitäten als Laufzeitschnittstelle verwenden. Figma-Zitate, unveränderte Originalquellen, tatsächliche upstream benannte Symbole und Beobachtungen in `figma/` oder historischen Nachweisen bleiben zulässig.
+
+- `anatomy` benennt stabile fachliche Teile. `partBindings` bindet jeden davon genau einmal an eine vorhandene CEM-Deklaration. CEM-Teilenamen und Anatomie müssen übereinstimmen. `kind: "element"` hat einen stabilen `selector`, der in einer realen semantischen HTML-Fixture vorkommt; dieser verweist auf tatsächliche Source-`data-slot`-Attribute oder ausdrücklich vom Caller gelieferte `data-part`-Attribute. `kind: "content"` benennt Text/Inhalt mit einem vorhandenen Element als `ownerPart`; `kind: "controller"` beschreibt ausdrücklich einen tatsächlich DOM-losen Besitzer ohne erfundenen CSS-Selektor. Die Bindung behauptet keine automatisch vorhandenen Shadow-DOM-`::part`-Exports eines React-Wrappers.
+- `visualContract.tokens` ordnet verwendete Bedeutungen vorhandenen DTCG-Pfaden zu. Die Tokens deklarieren mit `$extensions.org.ui-contracts.css.customProperty` ihre semantischen CSS-Namen. Das gemeinsame `tokens.css` am Bibliotheksroot exportiert die tatsächlichen Werte/Aliase; jede Komponenten-CSS importiert es über `@import "../../tokens.css"`. Importierte Dokumentkoordinaten, Sample-Rastermasse und Variable-IDs gehören in separate Beobachtungen/Traceability, nicht in diese führenden Tokens. Tatsächliche gemessene visuelle Werte dürfen mit semantischer Bedeutung übernommen werden; Fluidität, Konflikte und Abweichungen müssen begründet bleiben.
+- `accessibility.html` und HTML-Fixtures in `stories.json` verwenden explizit geschlossene, ausgeglichene Elemente. Native Void-Tags wie `input`, `img` und `br` benötigen kein Endtag. Selbstschliessende Vektorelemente sind innerhalb von SVG/MathML zulässig. Der Check prüft diese Struktur vor der fehlertoleranten DOM-Auswertung, damit falsche Endtags keine scheinbar gültigen Partbindungen erzeugen.
+- Der semantische Check verfolgt auch verschachtelte relative CSS-Imports innerhalb der Bibliothek. Importierte Regeln unterliegen denselben Quellenidentitäts- und Variablenprüfungen. Laufzeitvariablen werden vom besitzenden Komponentenvertrag dokumentiert. Selektoren fremder Komponenten werden an deren eigenen Fixtures geprüft. Fehlende Imports, Bibliotheksausbrüche, Symlinks, Zyklen und externe CSS-Imports werden abgelehnt. Fontdateien in `@font-face` bleiben zulässig; der Importcheck erfasst CSS-Abhängigkeiten.
+- Alle `var(...)`-Referenzen müssen auf deklarierte DTCG-Properties, lokale CSS-Berechnungen oder ausdrücklich in `visualContract.runtimeProperties` dokumentierte echte Primitive-Laufzeitwerte auflösen. Ein Fallback kaschiert keinen fehlenden Token. Die gebundene Root-CSS muss den DTCG-Wert tatsächlich exportieren. Ungebundene Teile, tote Zustandsselektoren und fehlende echte Fixtures sind Fehler.
+- `stories.json` mit Format `ui-contract-stories/1` enthält fachliche IDs, Inputs, Erwartungen und für jede Story eine brauchbare `fixture.html`. `steps` kann reale Aktionen wie Hover oder Tastaturfokus auf benannte Teile beschreiben. Das ursprüngliche vollständige Native-Inventar bleibt getrennt in `figma/source-specimens.json`; `figma/traceability.json` ordnet seine Muster zu. Native Node-IDs sind keine kanonischen Story-IDs oder Render-Inputs.
+
+Der Prüfer verwendet den gepinnten CSS-Parser und `cssselect` aus der Projektlaufzeit, prüft konkrete HTML-/Teil-/Tokenbindungen und modelliert Fixture-Zustände ausdrücklich begrenzt. Reale Browseraktionen müssen zusätzlich zeigen, dass ein Zieladapter diese Zustände erreicht. Vollständige Cascade-/Layoutgleichheit, alle Frameworks oder Barrierefreiheitszertifizierung werden daraus nicht abgeleitet. Historische Ablagen ohne diese Migrationsdeklaration werden nicht stillschweigend in das neue vollständige Profil umgedeutet.
 
 ## Patterns
 
@@ -82,3 +137,7 @@ Alte Studien bleiben an ihre eingefrorenen Dateien und Werkzeugversionen gebunde
 ## Unvollständige Imports als Draft bearbeiten
 
 Aus Design/Code gewonnene Teildefinitionen können fehlende Domänen zunächst auslassen. Der [Draft-Vollständigkeitscheck](../tools/completeness/README.md) hält offene Entscheidungen mit stabilen IDs sichtbar und liefert gezielte Rückfragen. Das ist ein getrennter Autorenweg; der strengere Komponentencheck erwartet weiterhin vollständige Domänenbindungen. Auch vollständig zugeordnete Belege ergeben keine automatische Freigabe.
+
+Eine ausdrücklich migrierte Bibliothek kann im Index `componentConvention: "semantic-component/1"` festlegen. Der normale Komponentencheck verlangt diese Deklaration für jede Komponente mit Status `complete`; Weglassen der Komponenten-Deklaration umgeht die semantischen Teil-/Fixture-/Tokenprüfungen dann nicht. Noch nicht migrierte Komponenten dürfen weiterhin Draft bleiben. Historische Bibliotheken ohne diese Festlegung behalten ihren bisherigen begrenzten Prüfumfang.
+
+Bei wiederholten Teilen kann ein modellierter `steps`-Eintrag mit `index` einen konkreten, nullbasierten Treffer der stabilen Teilbindung wählen. Nicht vorhandene oder nicht ganzzahlige Indizes und Fokus auf `hidden`-Elementen bzw. ihren Nachfahren sind Fehler. Dies modelliert die Fixture-Struktur; tatsächliche Browserbedienung bleibt ein eigener Nachweis.

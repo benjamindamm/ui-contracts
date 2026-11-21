@@ -245,3 +245,105 @@ class CompletenessTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+
+class ContentDisplayProfileTests(unittest.TestCase):
+    """Meaningful content must not be silently treated as decorative or interactive."""
+    def test_profile_keeps_data_alternative_updates_and_semantics_explicit(self):
+        profile = checker.profiles()['content-display/1']
+        req = {r['id']: r for r in profile['requirements']}
+        self.assertEqual(set(req), {'IF-003','VIS-001','VIS-002','A11Y-005','A11Y-006','BEH-004','UX-001'})
+        self.assertEqual(req['A11Y-005']['shape'], 'content-semantic-element')
+        self.assertNotIn('A11Y-004', req)
+
+    def test_native_content_semantics_and_counterexamples(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / 'content.html'
+            for markup, valid in [('<table><tr><th>Value</th></tr></table>', True),
+                                  ('<figure>Chart</figure>', True),
+                                  ('<progress value="20" max="100"></progress>', True),
+                                  ('<kbd>Enter</kbd>', True),
+                                  ('<div>Meaningful content</div>', False),
+                                  ('<span aria-hidden="true">Chart</span>', False),
+                                  ('<figure aria-hidden="true">Chart</figure>', False),
+                                  ('<table role="presentation"><tr><td>Data</td></tr></table>', False),
+                                  ('<div role="button">Action</div>', False),
+                                  ('<div role="status">Loading</div>', True),
+                                  ('<span>Pending</span>', True),
+                                  ('<span></span>', False),
+                                  ('<fieldset><legend>Options</legend></fieldset>', True),
+                                  ('<div role="alert">Connection failed</div>', True)]:
+                source.write_text(markup)
+                if valid:
+                    checker.check_shape([markup], 'content-semantic-element', source, {'kind':'xpath','value':'//*'})
+                else:
+                    with self.assertRaises(checker.CoverageError):
+                        checker.check_shape([markup], 'content-semantic-element', source, {'kind':'xpath','value':'//*'})
+
+
+class NativeNameCoverageTests(unittest.TestCase):
+    def test_native_wrapping_labels_require_real_named_labelable_control(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source=Path(tmp)/'labels.html'
+            for markup, valid in [('<label><input type="radio" name="plan">Plus</label>', True),
+                                  ('<label>Project<select><option>One</option></select></label>', True),
+                                  ('<label for="project">Project</label><input id="project">', True),
+                                  ('<label><input type="hidden">Project</label>', False),
+                                  ('<label><input type="HIDDEN">Project</label>', False),
+                                  ('<label>Project</label>', False),
+                                  ('<label><input><input>Project</label>', False),
+                                  ('<label for="project">Project</label><div id="project"></div>', False),
+                                  ('<label><span aria-hidden="true">Project</span><input></label>', False),
+                                  ('<label aria-hidden="true">Project<input></label>', False)]:
+                source.write_text(markup)
+                selected=checker.html.fromstring(markup).xpath('//label')
+                value=[checker.html.tostring(e, encoding='unicode') for e in selected]
+                if valid: checker.check_shape(value, 'name-association', source, {'kind':'xpath','value':'//label'})
+                else:
+                    with self.assertRaises(checker.CoverageError):
+                        checker.check_shape(value, 'name-association', source, {'kind':'xpath','value':'//label'})
+
+    def test_native_button_and_link_content_names_without_redundant_aria(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source=Path(tmp)/'names.html'
+            for markup, valid in [('<button><span>Save</span></button>', True),
+                                  ('<button disabled>Save</button>', True),
+                                  ('<a href="/account">Account</a>', True),
+                                  ('<button><img src="save.svg" alt="Save"></button>', True),
+                                  ('<button><span aria-hidden="true">Save</span></button>', False),
+                                  ('<button><svg aria-hidden="true"></svg></button>', False),
+                                  ('<button aria-hidden="true">Save</button>', False),
+                                  ('<div>Save</div>', False),
+                                  ('<a>Account</a>', False)]:
+                source.write_text(markup)
+                if valid: checker.check_shape([markup], 'name-association', source, {'kind':'xpath','value':'//*'})
+                else:
+                    with self.assertRaises(checker.CoverageError):
+                        checker.check_shape([markup], 'name-association', source, {'kind':'xpath','value':'//*'})
+
+
+class CssNativeHintCoverageTests(unittest.TestCase):
+    setUp = CompletenessTests.setUp
+    edit = CompletenessTests.edit
+    bind = CompletenessTests.bind
+    run_check = CompletenessTests.run_check
+    def test_html_placeholder_attribute_is_native_but_unfinished_value_rejected(self):
+        p = self.comp.parent / 'accessibility.html'
+        p.write_text('<input type="text" aria-label="Project name" placeholder="Project name">')
+        for rid in ['A11Y-001', 'A11Y-002']:
+            self.edit(self.record, lambda d, rid=rid: d['requirements'][rid]['evidence'][0].update(selector={'kind': 'xpath', 'value': '//input'}))
+            self.bind(rid)
+        self.assertNotIn('A11Y-001', {q['id'] for q in self.run_check()['questions']})
+        p.write_text('<input type="text" aria-label="Project name" placeholder="TODO">')
+        self.bind('A11Y-001')
+        self.assertIn('A11Y-001', {q['id'] for q in self.run_check()['questions']})
+
+    def test_native_placeholder_selectors_are_rules_not_unfinished_markers(self):
+        p=self.comp.with_name('layout.css')
+        p.write_text('input::placeholder { color: gray; }\ninput:placeholder-shown { opacity: 1; }\n')
+        self.edit(self.record,lambda d:d['requirements']['VIS-002']['evidence'][0]['selector'].update(value='1:2'))
+        self.bind('VIS-002')
+        self.assertNotIn('VIS-002',{q['id'] for q in self.run_check()['questions']})
+        p.write_text('input::placeholder { color: PLACEHOLDER; }\n')
+        self.edit(self.record,lambda d:d['requirements']['VIS-002']['evidence'][0]['selector'].update(value='1:1'))
+        self.bind('VIS-002')
+        self.assertIn('VIS-002',{q['id'] for q in self.run_check()['questions']})

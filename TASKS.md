@@ -6,6 +6,7 @@
 - [ ] FW-006: Änderungen und Auswirkungen auf abhängige Quellen/Nachweise gezielt behandeln.
 - [ ] FW-008: UX-Regeln über die bisherigen fachlichen Fälle hinaus erweitern.
 - [ ] FW-011/012: Werkzeugfähigkeiten und weitergehende Accessibility-/IME-Abdeckung ergänzen.
+- [ ] Idee · [Austauschbares Payload-Template mit Spartan-Referenzsystem und optionalem MCP-Zugang](docs/libraries/PAYLOAD-INTEGRATION-IDEA.md).
 
 [Arbeitswege](docs/README.md) · [Aktueller Stand und Grenzen](docs/STATUS.md). Modellvergleiche sind [optionale Forschung](docs/research/decisions/RD-002-AGENT-WORKFLOW-SCOPE.md), kein hartes Framework-Einsatzkriterium.
 

@@ -34,6 +34,10 @@
         }
       },
       "additionalProperties": false
+    },
+    "componentConvention": {
+      "const": "semantic-component/1",
+      "description": "Opt-in library requirement for every component promoted to complete. Draft migration remains permitted."
     }
   }
 }

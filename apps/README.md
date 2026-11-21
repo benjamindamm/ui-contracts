@@ -1,6 +1,6 @@
 # Anwendungswerkstatt
 
-Hier entstehen ausführbare Anwendungen für direktes Feedback im Browser. Jede App liegt in einem eigenen Ordner unter `apps/`. [Agentenanleitung](AGENTS.md)
+Hier liegen ausführbare Anwendungen und Testhosts für Browser, Android und iOS. Jede App liegt in einem eigenen Ordner unter `apps/`. [Agentenanleitung](AGENTS.md)
 
 ## Lokale Vorschau
 
@@ -15,6 +15,8 @@ Im Browser [http://127.0.0.1:8765/](http://127.0.0.1:8765/) öffnen und „Zähl
 Der [HTML-Starter](html-smoke/index.html) ist eine Infrastrukturprobe ohne Bibliotheksbindung. Für weitere statische Apps den eigenen App-Ordner als Dokumentwurzel angeben. React- und Angular-Apps verwenden ihren jeweils im App-Ordner dokumentierten Startbefehl und die dort angegebene lokale URL.
 
 Der [Angular-Starter](angular-starter/README.md) läuft auf [Port 4200](http://127.0.0.1:4200/) und kann parallel zur HTML-Vorschau auf Port 8765 gestartet werden.
+
+Die nativen Testhosts für [Android](android-test-host/README.md) und [iOS](ios-test-host/README.md) führen Prüffälle zu Komponenten aus `libraries/` im Emulator oder Simulator aus. Der erste Prüffall ist `example/autocomplete`.
 
 ## Weiteres Projekt hinzufügen
 

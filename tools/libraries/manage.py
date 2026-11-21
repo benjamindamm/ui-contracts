@@ -3,11 +3,13 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+_RESTORED_EVIDENCE = set()
 
 
 def library_root(repo, name, must_exist=True):
@@ -20,6 +22,13 @@ def library_root(repo, name, must_exist=True):
         raise ValueError('Library paths must stay inside this repository without symlink roots.')
     if must_exist and not (root/'library.json').is_file():
         raise ValueError('Library not found: '+name)
+    if must_exist and (repo, name) not in _RESTORED_EVIDENCE:
+        try:
+            from .evidence import restore
+        except ImportError:
+            from evidence import restore
+        restore(repo, name)
+        _RESTORED_EVIDENCE.add((repo, name))
     return root
 
 
@@ -56,14 +65,28 @@ def create(repo, name, title=None):
     return describe(repo, name)
 
 
+def is_component_work(relative_path):
+    parts = relative_path.parts
+    return len(parts) >= 3 and parts[0] == 'components' and parts[2] == 'work'
+
+
 def manifest(repo, name):
     root = library_root(repo, name)
     describe(repo, name)
-    paths = sorted(root.rglob('*'))
-    if any(p.is_symlink() for p in paths):
-        raise ValueError('Library manifest does not follow symlinks.')
-    files = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
-             for p in paths if p.is_file() and p.name != '.DS_Store' and '__pycache__' not in p.parts}
+    files = {}
+    for folder, directories, names in os.walk(root):
+        base = Path(folder)
+        for name in list(directories) + names:
+            path = base / name
+            relative = path.relative_to(root)
+            if is_component_work(relative) and path.is_dir() and not path.is_symlink():
+                directories.remove(name)
+                continue
+            if path.is_symlink():
+                raise ValueError('Library manifest does not follow symlinks.')
+            if path.is_file() and name != '.DS_Store' and '__pycache__' not in relative.parts:
+                files[str(relative)] = hashlib.sha256(path.read_bytes()).hexdigest()
+    files = dict(sorted(files.items()))
     revision = hashlib.sha256(json.dumps(files, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()).hexdigest()
     return {'root': str(root.relative_to(repo.resolve())), 'files': files, 'revision': revision}
 

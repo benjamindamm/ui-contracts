@@ -27,7 +27,7 @@ Für zusammengesetzte Komponenten besonders festhalten:
 
 Bei unklaren Regeln Entscheidung oder Annahme sichtbar dokumentieren. Wenn sie das gewünschte Verhalten wesentlich bestimmt, klären statt still erfinden. Bestehende Defaults nicht durch unbelegte Universalregeln ersetzen.
 
-Speichere erzeugte Designs/HTML/TypeScript unter dem vorgesehenen Ziel-/Beispielpfad. Die vorhandene OpenPencil-Zielabnahme betrifft editierbare Zustandsdarstellungen, nicht automatisch eine interaktive Combobox. Für ein neues Ziel explizit prüfen, ob ein tatsächlich ausführbarer Adapter und passende Abnahme existieren.
+Verwende für neue und migrierte Komponenten die [Komponentenordner-Konvention](../../../libraries/README.md#komponentenordner) und den dort genannten Ordnercheck. Speichere andere Zielausgaben unter dem für den Auftrag vorgesehenen Pfad. Die vorhandene OpenPencil-Zielabnahme betrifft editierbare Zustandsdarstellungen, nicht automatisch eine interaktive Combobox. Für ein neues Ziel explizit prüfen, ob ein tatsächlich ausführbarer Adapter und passende Abnahme existieren.
 
 Aus der abgeschlossenen Forschung bei Bedarf gezielt lesen: `docs/research/INTEGRATION-PROFILE.md`, `INTEGRATION-BINDING-DRAFT.md`, `IMPLEMENTATION-HANDOFF.md`. Einmalige Forschungsbefunde nicht zu universellen Produktversprechen erklären. Für Herkunft und Konflikte existieren `CLAIMS.md`, `SOURCES.md` und die verlinkten Originalgegenbefunde.
 
