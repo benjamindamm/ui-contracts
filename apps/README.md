@@ -18,6 +18,10 @@ Der [Angular-Starter](angular-starter/README.md) läuft auf [Port 4200](http://1
 
 Die nativen Testhosts für [Android](android-test-host/README.md) und [iOS](ios-test-host/README.md) führen Prüffälle zu Komponenten aus `libraries/` im Emulator oder Simulator aus. Der erste Prüffall ist `example/autocomplete`.
 
+## Workshop-Pilot
+
+Der [Angular-/Spartan-Pilot](workshop-pilot/README.md) erprobt die Zusammenarbeit von Fach-, UX- und Entwickler-Agenten mit echten OpenPencil-Entwürfen und lokalen Contracts. [Forschungsprotokoll und Grenzen](../docs/research/runs/2026-11-30-workshop-pilot-01/README.md), nur bei gezielter Nachweisfrage lesen.
+
 ## Weiteres Projekt hinzufügen
 
 Lege die App als Geschwisterordner unter `apps/<name>/` an. Gib Node-Projekten jeweils eine eigene `package.json` und Lockdatei. Führe Installation, Start und Build im jeweiligen Projektordner aus. Dokumentiere dort die Voraussetzungen, die Befehle und einen eigenen lokalen Port, damit mehrere Vorschauen parallel laufen können.

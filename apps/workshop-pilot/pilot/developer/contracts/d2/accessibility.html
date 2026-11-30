@@ -1,0 +1,10 @@
+<!-- Semantic projection; Angular runtime template lives in src/main.ts. -->
+<form novalidate>
+<label for="amount">Betrag</label><input id="amount" type="text" inputmode="decimal" aria-describedby="amount-help amount-error" aria-invalid="true">
+<p id="amount-help">Zum Beispiel 1250.50 oder 49,90.</p><p id="amount-error" role="alert">Bitte einen nichtnegativen Betrag mit höchstens zwei Nachkommastellen eingeben. Zum Beispiel 49.90.</p>
+<label for="currency">Währung</label><select id="currency" aria-describedby="currency-help"><option>CHF</option><option>EUR</option></select>
+<p id="currency-help">Nur die Währung wird geändert; der Betrag wird nicht umgerechnet.</p>
+<button type="submit">Betrag übernehmen</button><output aria-live="polite">1250.50 CHF</output>
+</form>
+
+<dialog role="alertdialog" aria-labelledby="dialog-title" aria-describedby="dialog-description dialog-help"><h2 id="dialog-title">Währung von CHF zu EUR ändern?</h2><p id="dialog-description">Der Betrag 1250.50 bleibt gleich. Es erfolgt keine Umrechnung.</p><p id="dialog-help">Bis zur Bestätigung bleibt CHF ausgewählt.</p><button autofocus>Abbrechen</button><button>Währung ändern</button></dialog>

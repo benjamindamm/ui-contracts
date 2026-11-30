@@ -1,0 +1,12 @@
+{
+  "status": "draft",
+  "labels": {
+    "amount": "label[for=amount]",
+    "currency": "label[for=currency]"
+  },
+  "error": "Active error connected by aria-describedby and aria-invalid; role=alert. No error node when clear.",
+  "result": "Persistent output with aria-live=polite; previous accepted result retained when a later input is invalid.",
+  "keyboard": "Native text input, select, submit button; native Enter submit. H1 has no dialog.",
+  "spartan": "Actual BrnInput/BrnButton. Native select owns platform keyboard events.",
+  "claimBoundary": "Targeted checks only, no general accessibility release."
+}

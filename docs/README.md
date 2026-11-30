@@ -14,6 +14,7 @@
 | Das zusammengeführte Ergebnis prüfen | [Gesamtabgleich](../skills/ui-contracts/references/integration-review.md), anschliessend den dort benötigten Zielprüfer |
 | Ein editierbares Design erzeugen | [OpenPencil-Werkzeuge](../tools/openpencil/README.md) · [Vorschau](skills/OPENPENCIL-PREVIEW.md) |
 | Einrichtung und unterstützte Webfälle ausführen | [Aktueller Web-Prüfweg](../tools/web/README.md) |
+| Workbench und Zusammenspiel mit Arve planen | [Konzept für Contracts und Prototypen](WORKBENCH-CONCEPT.md) |
 | Aufbau und Grenzen verstehen | [Architektur](ARCHITECTURE.md) · [Aktueller Stand](STATUS.md) |
 | Eine Entscheidung oder einen früheren Fehler nachvollziehen | [Forschungseinstieg](research/README.md) · [Fehlerregister](skills/ISSUES.md) |
 

@@ -1,0 +1,79 @@
+{
+  "format": "ui-contracts-research-run/1",
+  "id": "2026-11-30-workshop-pilot-01",
+  "title": "Agenten-Workshop mit Angular, Spartan und OpenPencil",
+  "date": "2026-11-30",
+  "timezone": "Europe/Zurich",
+  "studyType": "exploratory-agent-workshop-pilot",
+  "recording": "retrospective-consolidation-of-contemporaneous-artifacts",
+  "repoBaseCommit": "8bc65e7b6abd003264d98b84c2ccd3b5c199d583",
+  "workingTree": "dirty; no run commit created",
+  "library": "shadcn",
+  "framework": "Angular 21.2.26",
+  "implementation": "@spartan-ng/brain 1.9.0",
+  "designTool": "OpenPencil; @open-pencil/mcp 0.16.0",
+  "versions": {
+    "node": "24.13.1",
+    "npm": "11.8.0",
+    "typescript": "5.9.3"
+  },
+  "actors": [
+    {
+      "role": "business-analyst",
+      "model": null,
+      "modelRevision": null,
+      "reasoning": null,
+      "budget": null,
+      "contextPolicy": "fresh agent without parent history; subsequent own-session followups",
+      "technicalAccessSandbox": false
+    },
+    {
+      "role": "ux-designer",
+      "model": null,
+      "modelRevision": null,
+      "reasoning": null,
+      "budget": null,
+      "contextPolicy": "fresh agent without parent history; subsequent own-session followups",
+      "technicalAccessSandbox": false
+    },
+    {
+      "role": "developer",
+      "model": null,
+      "modelRevision": null,
+      "reasoning": null,
+      "budget": null,
+      "contextPolicy": "fresh agent without parent history; subsequent own-session followups",
+      "technicalAccessSandbox": false
+    },
+    {
+      "role": "fresh-reproduction-developer",
+      "model": null,
+      "modelRevision": null,
+      "reasoning": null,
+      "budget": null,
+      "contextPolicy": "fresh agent without parent history; subsequent own-session followups",
+      "technicalAccessSandbox": false
+    }
+  ],
+  "evidence": {
+    "archive": "evidence.zip",
+    "sha256": "5edcf237ce453a4a64111d4032e3d80e96b8ffaf5199b5bc6cfaab7f0cbabe74",
+    "manifest": "evidence-manifest.json",
+    "manifestSha256": "51333ed2ae3d421acd176fbcaea444f52a9dc5ba26b29fc34d3e966a7de37e22",
+    "memberCount": 321
+  },
+  "outcome": "bounded-functional-and-reproduction-checks-passed; full-keyboard-case-partial",
+  "provenanceGaps": [
+    "No complete verbatim conversation or host event log captured.",
+    "Not all coordinator followup prompts and exact event timestamps archived.",
+    "Per-actor model/reasoning/budget unavailable; null is not inferred from coordinator.",
+    "No preregistered controlled comparison, timings or statistical inference."
+  ],
+  "limits": [
+    "Full native-select keyboard test A01 inconclusive.",
+    "Controlled stop/staging probe is not a product-level stale-write guard.",
+    "Human multi-device/cloud collaboration not tested.",
+    "Initial design used BA requirements and component sources, not a generic composition-contract exporter.",
+    "npm ci reported 26 vulnerabilities (17 moderate, 9 high); no remediation during pilot."
+  ]
+}

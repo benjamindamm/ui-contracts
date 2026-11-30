@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.1.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "src/machine.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "AmountMachine",
+          "members": [
+            {
+              "kind": "method",
+              "name": "dispatch",
+              "parameters": [
+                {
+                  "name": "event",
+                  "type": {
+                    "text": "{type: INPUT | CURRENCY | SUBMIT, data?: {value: string}}"
+                  }
+                }
+              ],
+              "return": {
+                "type": {
+                  "text": "Snapshot"
+                }
+              }
+            },
+            {
+              "kind": "field",
+              "name": "model",
+              "type": {
+                "text": "{raw:string,currency:CHF|EUR,error:string,result:string}"
+              },
+              "description": "Machine owns authoritative values; UI renders snapshots. INPUT takes native input string, CURRENCY takes native selected value, SUBMIT takes no data."
+            }
+          ],
+          "events": [
+            {
+              "name": "currencyChanged",
+              "type": {
+                "text": "{amount:string,currency:CHF|EUR}"
+              },
+              "description": "Internal interpreter emission, not DOM CustomEvent; amount is raw unchanged string."
+            },
+            {
+              "name": "amountAccepted",
+              "type": {
+                "text": "{amount:string,currency:CHF|EUR,result:string}"
+              },
+              "description": "Normalized two-decimal amount plus selected currency; result is exact UI output."
+            },
+            {
+              "name": "amountRejected",
+              "type": {
+                "text": "{raw:string}"
+              },
+              "description": "No accepted emission; prior valid result retained."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

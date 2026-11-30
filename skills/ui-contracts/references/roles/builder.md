@@ -11,6 +11,8 @@ Auftrag: das vereinbarte Zielartefakt aus den Originalquellen und den tatsächli
 
 Übergabe: native Datei, nötiger Generator/Readback, kurz belegte Beobachtungen und Grenzen. `ready` sagt nur, dass die vereinbarte Lieferung bereitsteht; unabhängige Abnahme bleibt separat.
 
+Beim Hinweg von Contracts zu nativen Designs zusätzlich nur die [visuelle Projektion](../forward-design.md) laden: CSS-Ausrichtung, Iconteile, Disabled-Komposition und ausdrücklich gewählte Fokuszustände an der gespeicherten Datei prüfen.
+
 Bei einer verlangten OpenPencil-Zustandsübersicht die gemeinsame native Präsentation unter `tools/openpencil/preview.mjs` nutzen, soweit der dokumentierte Umfang passt. Nur Bibliotheks-ID, Komponentenindexschlüssel, eigene Eingabe-FIG und den vorgesehenen Komponenten-Ausgabeordner übergeben; Anleitung in `docs/skills/OPENPENCIL-PREVIEW.md` gezielt nachladen. Das Layout gehört zur regulären Ausgabe: `<komponente>.fig` plus `preview.png` im selben Ordner, kein presentation-Unterordner. Vor dem Endexport kann das gemeinsame `tools/openpencil/layout.mjs` direkt auf dem Graphen arbeiten. Layout ist keine Komponentenreparatur. Eigene Erstlieferung und historische Forschungsdateien nicht überschreiben; keine alten Beispielbilder als Vorlage nachladen.
 
 Die gemeinsame Vorlage liegt zentral unter `tools/openpencil/templates/presentation.json`; sie wird vom Renderer gelesen und im Receipt per Hash gebunden. Keine Kopie der Vorlage pro Komponenten-Ergebnisordner anlegen.

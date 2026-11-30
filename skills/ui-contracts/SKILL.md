@@ -16,6 +16,7 @@ description: UI-Komponenten als CEM-, DTCG/CSS-, SCXML- und HTML/ARIA-Contracts 
 ## Nur den benötigten Einstieg laden
 
 - Originalartefakte erstellen/ändern: [Autorenarbeit](references/authoring.md).
+- Contracts in native editierbare Designs übertragen: [Visuelle Projektion](references/forward-design.md), nur für diesen Hinweg laden.
 - Konkrete Prüfung oder Reparatur: [Prüfwege und Grenzen](references/validation.md); Helper `scripts/contracts.py`, `--repo` ausdrücklich.
 - UX-Eignung oder Komponentenwahl: [UX](references/ux.md).
 - Design/Code zurückführen, Draftlücken klären: [Rückwege](references/reverse.md).

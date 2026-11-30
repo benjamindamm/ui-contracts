@@ -1,0 +1,24 @@
+<scxml xmlns="http://www.w3.org/2005/07/scxml" version="1.0" datamodel="ecmascript" name="AmountH1" initial="editing">
+ <datamodel>
+  <data id="raw" expr="&quot;1250.50&quot;"/><data id="currency" expr="&quot;CHF&quot;"/>
+  <data id="error" expr="&quot;&quot;"/><data id="result" expr="&quot;&quot;"/>
+ </datamodel>
+ <state id="editing">
+ <transition event="INPUT" target="editing"><assign location="raw" expr="_event.data.value"/><assign location="error" expr="&quot;&quot;"/></transition>
+ <transition event="CURRENCY" cond="allowedCurrency(_event.data.value)" target="editing"><assign location="currency" expr="_event.data.value"/><send event="currencyChanged" target="#_parent"><param name="amount" expr="raw"/><param name="currency" expr="currency"/></send></transition>
+ <transition event="SUBMIT" cond="validAmount(raw)" target="accepted"><assign location="result" expr="format(raw,currency)"/><assign location="error" expr="&quot;&quot;"/><send event="amountAccepted" target="#_parent"><param name="amount" expr="normalized(raw)"/><param name="currency" expr="currency"/><param name="result" expr="result"/></send></transition>
+ <transition event="SUBMIT" target="invalid"><assign location="error" expr="&quot;Bitte einen nichtnegativen Betrag mit höchstens zwei Nachkommastellen eingeben. Zum Beispiel 49.90.&quot;"/><send event="amountRejected" target="#_parent"><param name="raw" expr="raw"/></send></transition>
+ </state>
+ <state id="invalid">
+ <transition event="INPUT" target="editing"><assign location="raw" expr="_event.data.value"/><assign location="error" expr="&quot;&quot;"/></transition>
+ <transition event="CURRENCY" cond="allowedCurrency(_event.data.value)" target="editing"><assign location="currency" expr="_event.data.value"/><send event="currencyChanged" target="#_parent"><param name="amount" expr="raw"/><param name="currency" expr="currency"/></send></transition>
+ <transition event="SUBMIT" cond="validAmount(raw)" target="accepted"><assign location="result" expr="format(raw,currency)"/><assign location="error" expr="&quot;&quot;"/><send event="amountAccepted" target="#_parent"><param name="amount" expr="normalized(raw)"/><param name="currency" expr="currency"/><param name="result" expr="result"/></send></transition>
+ <transition event="SUBMIT" target="invalid"><assign location="error" expr="&quot;Bitte einen nichtnegativen Betrag mit höchstens zwei Nachkommastellen eingeben. Zum Beispiel 49.90.&quot;"/><send event="amountRejected" target="#_parent"><param name="raw" expr="raw"/></send></transition>
+ </state>
+ <state id="accepted">
+ <transition event="INPUT" target="editing"><assign location="raw" expr="_event.data.value"/><assign location="error" expr="&quot;&quot;"/></transition>
+ <transition event="CURRENCY" cond="allowedCurrency(_event.data.value)" target="editing"><assign location="currency" expr="_event.data.value"/><send event="currencyChanged" target="#_parent"><param name="amount" expr="raw"/><param name="currency" expr="currency"/></send></transition>
+ <transition event="SUBMIT" cond="validAmount(raw)" target="accepted"><assign location="result" expr="format(raw,currency)"/><assign location="error" expr="&quot;&quot;"/><send event="amountAccepted" target="#_parent"><param name="amount" expr="normalized(raw)"/><param name="currency" expr="currency"/><param name="result" expr="result"/></send></transition>
+ <transition event="SUBMIT" target="invalid"><assign location="error" expr="&quot;Bitte einen nichtnegativen Betrag mit höchstens zwei Nachkommastellen eingeben. Zum Beispiel 49.90.&quot;"/><send event="amountRejected" target="#_parent"><param name="raw" expr="raw"/></send></transition>
+ </state>
+</scxml>

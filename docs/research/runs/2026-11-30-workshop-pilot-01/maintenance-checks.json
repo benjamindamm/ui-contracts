@@ -1,0 +1,19 @@
+{
+  "scope": "After historical-run separation, not original workshop trial evidence",
+  "checks": {
+    "archiveMembersVerified": 321,
+    "activeSourceFilesByteIdentical": 50,
+    "relativeMarkdownLinks": "pass",
+    "appTests": {
+      "passed": 16,
+      "failed": 0
+    },
+    "appTypecheck": "pass",
+    "appBuild": "pass"
+  },
+  "notes": [
+    "Historical raw data unchanged inside evidence.zip.",
+    "Added app RESULTS.md is only a short relocation pointer; original content remains in archive.",
+    "Archive tool positive and negative checks recorded separately in archive-checks.json."
+  ]
+}

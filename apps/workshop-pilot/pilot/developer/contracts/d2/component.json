@@ -1,0 +1,32 @@
+{
+  "format": "ui-contract-component-draft",
+  "id": "workshop-pilot:AmountD2",
+  "version": "0.2.0",
+  "status": "draft",
+  "library": "shadcn",
+  "scope": "Local application composition, no source-library release or API parity claim",
+  "domains": {
+    "interface": "interface.json",
+    "visual": {
+      "tokens": "tokens.json",
+      "css": "layout.css"
+    },
+    "behavior": "behavior.scxml",
+    "accessibility": {
+      "html": "accessibility.html",
+      "rules": "accessibility.rules.json"
+    }
+  },
+  "sources": "source-hashes.json",
+  "runtime": "../../../../src/main.ts",
+  "behaviorRuntime": "../../../../src/machine.ts",
+  "servedBehavior": "../../../../public/behavior-d2.scxml",
+  "assumptions": [
+    "Explicit BA D2 decision; selected live design independently read through actual MCP"
+  ],
+  "limitations": [
+    "Native dialog adapter rather than React primitive API parity",
+    "Bounded flat SCXML interpreter; no general conformance claim",
+    "Independent acceptance still pending"
+  ]
+}

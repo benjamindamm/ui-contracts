@@ -1,0 +1,34 @@
+{
+  "format": "ui-contract-component-draft",
+  "id": "workshop-pilot:AmountH1",
+  "version": "0.1.0",
+  "status": "draft",
+  "library": "shadcn",
+  "scope": "Local application composition, no source-library release or API parity claim",
+  "domains": {
+    "interface": "interface.json",
+    "visual": {
+      "tokens": "tokens.json",
+      "css": "layout.css"
+    },
+    "behavior": "behavior.scxml",
+    "accessibility": {
+      "html": "accessibility.html",
+      "rules": "accessibility.rules.json"
+    }
+  },
+  "sources": "source-hashes.json",
+  "runtime": "../../../../src/main.ts",
+  "behaviorRuntime": "../../../../src/machine.ts",
+  "servedBehavior": "../../../../public/behavior-h1.scxml",
+  "assumptions": [
+    "All amount rules are bound BA pilot assumptions",
+    "H1 immediate currency switch is experimental",
+    "NativeSelect uses native platform select; Spartan BrnInput and BrnButton use local library visual adapters"
+  ],
+  "limitations": [
+    "D2 explicitly deferred",
+    "Flat local SCXML subset, not general SCXML conformance",
+    "No independent runtime acceptance or full accessibility audit"
+  ]
+}

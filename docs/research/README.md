@@ -9,6 +9,7 @@
 | Warum kleine Übergaben und gezielter Kontext? | [RD-001](decisions/RD-001-STAGED-GENERATION.md) und die aktuelle [Präzisierung RD-002](decisions/RD-002-AGENT-WORKFLOW-SCOPE.md) |
 | Wie wurde der Agentenablauf weiterentwickelt? | [Paket 4: Workflow und Informationsarchitektur](analyses/AGENT-WORKFLOW-2026-10-31/README.md) |
 | Welche konkreten Fehler und Reparaturen gibt es? | [Fehlerregister](../skills/ISSUES.md), anschliessend nur den zugehörigen Beleg |
+| Einen konkreten Agentenlauf nachvollziehen | [Getrennte Forschungsruns](runs/README.md), zuerst nur den passenden Kurzeintrag |
 | Welche Nachweise liegen vor? | [Dokumentenindex](DOCUMENT-INDEX.md) oder [Studienübersicht](STUDIES.md) |
 | Wie verlief die Entwicklung? | [Entwicklungsschritte](../EVOLUTION.md) |
 

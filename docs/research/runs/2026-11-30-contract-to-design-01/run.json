@@ -1,0 +1,74 @@
+{
+  "format": "ui-contracts-research-run/1",
+  "id": "2026-11-30-contract-to-design-01",
+  "title": "Contract zu editierbarem OpenPencil-Design im eigenstaendigen Projekt",
+  "date": "2026-11-30",
+  "timezone": "Europe/Zurich",
+  "startedAt": "2026-11-30T18:35:06.414129+00:00",
+  "status": "complete-with-partial-source-fidelity",
+  "workingDirectory": "/private/var/folders/9x/61c_c41s5rvbz4bqchv5m8v40000gn/T/ui-contracts-contract-forward-00l6aimh",
+  "repoBaseCommit": "8bc65e7b6abd003264d98b84c2ccd3b5c199d583",
+  "sourceLibrary": "shadcn",
+  "design": "prospectively-frozen-single-agent-forward-test",
+  "actor": {
+    "role": "fresh-builder-designer",
+    "parentHistory": "none",
+    "model": null,
+    "modelRevision": null,
+    "reasoning": null,
+    "budget": null
+  },
+  "criteriaSha256": "db40633b52f6bb1d8882b1fc2c704b004f9ab7b7ddb5829f971800f16fe4d69b",
+  "taskSha256": "90cd002f887276078542af538ed011e9cd054696022e6517ee0ae21aa85daa5f",
+  "limitations": [
+    "Inherited visual CSS was authored during prior design work. This is a blinded contract-driven reconstruction, not a greenfield design study.",
+    "Task-authorized sources and no-history spawn are instruction boundaries, not an OS sandbox.",
+    "Model identity/weights/reasoning and token budget are unavailable and remain null."
+  ],
+  "completedAt": "2026-11-30T18:42:51.889796+00:00",
+  "evidence": {
+    "archive": "evidence.zip",
+    "sha256": "a291b0710f784bf8d178bc1e3e38d4709ca0534336221e2b858a51afb9ad9b16",
+    "manifest": "evidence-manifest.json",
+    "manifestSha256": "b74d16724c07534a13970da888331875a85a59b82a3b147328788abc06055a0c",
+    "memberCount": 89
+  },
+  "result": {
+    "technicalForwardPath": "pass",
+    "sourceFidelity": "partial",
+    "builderCriteria": {
+      "pass": 7,
+      "partial": 1
+    },
+    "nativeNodes": {
+      "baseline": 74,
+      "edited": 89
+    },
+    "originalContentNodesCompared": 72,
+    "frozenInputFilesUnchanged": 24,
+    "persistedDuplicateEdit": {
+      "property": "y",
+      "before": 180,
+      "after": 192
+    },
+    "builderArtifactHashesVerified": 55,
+    "independentNegativeCountercase": "rejected"
+  },
+  "convenienceCopies": {
+    "preview.png": "6c2d92be7e09d5e69ac10dc9b8f1dfe3a7d1aa33bb1290d583456dae7c4a9684",
+    "design.fig": "783178516dd8b5cfb7c5a5b1792db6c6fa60bcd4fa4153e6fe95c2ca041d31bf"
+  },
+  "remainingIssues": [
+    "Button label left-alignment violates explicit centered-content CSS.",
+    "Select glyph and disabled style are simplified mappings, not complete CSS/native-part fidelity.",
+    "Focused appearance not drawn or tested as a dedicated static fixture.",
+    "Missing page content/anatomy bindings and incomplete DTCG source link resolved only through allowed CSS snapshot."
+  ],
+  "provenanceNotes": [
+    "Exact initial dispatch, task and prospective criteria archived.",
+    "MCP request-response transcript recorded by builder; shell command journal retrospective.",
+    "Coordinator progress reports stored as receipt-time summaries; not a complete host tool trace.",
+    "Original input contains inherited CSS authored in previous design round; no prior FIG/PNG/BA/template given.",
+    "No repair round performed after partial visual fidelity was observed; first native baseline and duplicate edit preserved."
+  ]
+}

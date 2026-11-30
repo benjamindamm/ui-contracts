@@ -1,0 +1,90 @@
+{
+  "format": "ui-contracts-research-run/1",
+  "id": "2026-11-30-contract-to-design-02",
+  "title": "Vorwaertstest: zentrierte Buttons, native Selects, Disabled und Focus-visible",
+  "date": "2026-11-30",
+  "timezone": "Europe/Zurich",
+  "startedAt": "2026-11-30T18:49:27.225966+00:00",
+  "status": "complete-bounded-regressions-passed-after-repair",
+  "workingDirectory": "/private/var/folders/9x/61c_c41s5rvbz4bqchv5m8v40000gn/T/ui-contracts-forward-repair-42cdyle2",
+  "repoBaseCommit": "8bc65e7b6abd003264d98b84c2ccd3b5c199d583",
+  "sourceLibrary": "shadcn",
+  "actor": {
+    "role": "fresh-builder-designer",
+    "parentHistory": "none",
+    "model": null,
+    "modelRevision": null,
+    "reasoning": null,
+    "budget": null
+  },
+  "criteriaSha256": "be8fd337edab1bdb91bc78f7d9594951117e686c0a46914bf4c589754b8b1901",
+  "expectedControlsSha256": "ef67de9f0cbd059f590b01a1cdfc27b004ca7fff1319b121761967cf1e0f1f8b",
+  "interventions": [
+    "Conditional forward-design reference added to skill/builder routing.",
+    "Explicit native projection invariants for four regression areas.",
+    "Original native-select SVG source supplied as additional selected-library asset.",
+    "Focus-visible and disabled style fixtures fixed before output."
+  ],
+  "oldRunsBeforeCount": 17,
+  "limits": [
+    "Changed inputs/instructions and stricter cases; not an isolated skill/model comparison.",
+    "Source boundary is instruction based, not OS sandbox.",
+    "Native style states do not prove interactive keyboard/accessibility behavior.",
+    "Inherited composition CSS, not greenfield design."
+  ],
+  "completedAt": "2026-11-30T19:00:57.806803+00:00",
+  "evidence": {
+    "archive": "evidence.zip",
+    "sha256": "55049d67f0aabb522d51ece51a9ca8d60392aa7bd49859d36f220c6d8ce593b9",
+    "manifest": "evidence-manifest.json",
+    "manifestSha256": "80e31fad94b2aa72a70eff7a6f1383346e64645c33dc826609ee8a441ad91d1d",
+    "memberCount": 104
+  },
+  "result": {
+    "builderChecksPassed": 106,
+    "independentNativeChecksPassed": 236,
+    "independentPixelProbesPassed": 4,
+    "nativeCounts": {
+      "buttons": 10,
+      "selects": 7,
+      "disabled": 4,
+      "focus": 4
+    },
+    "baselineNativeNodes": 137,
+    "cloneNativeNodes": 155,
+    "originalNodesCompared": 136,
+    "originalNodesPreserved": true,
+    "baselineHashPreserved": true,
+    "cloneAmount": "49.90",
+    "baselineAmount": "1250.50",
+    "frozenInputsUnchanged": 29,
+    "oldRunFilesUnchanged": 17,
+    "builderArtifactHashesVerified": 57,
+    "firstVersionCountercaseFailures": [
+      "focusShadow",
+      "disabledInput"
+    ]
+  },
+  "repairsWithinRun": [
+    "V1 preserved with real PNG alpha failures and clipped helper text.",
+    "V2 moved SOLID alpha from color.a to supported Paint.opacity, kept group opacity separate; helper wrapping corrected.",
+    "Final baseline and subsequent clone experiment stored separately."
+  ],
+  "convenienceCopies": {
+    "preview.png": "e92706e73644d2ca4fc1beedb14605b06d7f70b5ca5bb14e892d7fa107de54d0",
+    "design.fig": "c3db229d53b71a91f392b23ac7745c5c0a1c1655941d1b886f67bdbeeadacb4a"
+  },
+  "provenanceNotes": [
+    "Exact first prompt, task, criteria, numerical expected-controls and old-run file hashes frozen before output.",
+    "No coordinator repair coaching sent after initial task; builder corrected V1 against unchanged criteria before delivery.",
+    "Post-run alpha clarification copied to control/post-run-forward-design.md; not a changed builder input.",
+    "MCP transcript preserved; shell command journal is retrospective, not complete host telemetry.",
+    "No complete model/reasoning/budget metadata or OS sandbox proof."
+  ],
+  "additionalLimits": [
+    "Overview composition is discretionary; confirming dialog is a separate static panel for inspection, not proof of actual modal layering.",
+    "No mobile, keyboard operation, runtime accessibility or general CSS/native compiler validation.",
+    "App reports bundled Inter availability; supplied TTF byte identity not proven.",
+    "Project-local npm install reported five dependency audit findings; not remediated in this run."
+  ]
+}
