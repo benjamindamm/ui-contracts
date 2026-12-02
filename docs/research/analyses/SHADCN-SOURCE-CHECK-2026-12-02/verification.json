@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "result": "PASS_LIMITED",
+  "counts": {
+    "families": 69,
+    "passedLimited": 69,
+    "failed": 0,
+    "figmaMasters": 1392,
+    "figmaObservationFields": 70585,
+    "figmaSpecimenReferences": 1122,
+    "figmaMeasurements": 74,
+    "proseClaimsCompared": 731,
+    "proseClaimsFound": 731
+  },
+  "countercases": {
+    "unknownExportRejected": true,
+    "changedFigmaObservationRejected": true,
+    "failuresPerCountercase": 1
+  },
+  "focusedTests": {
+    "node": 4,
+    "python": 5,
+    "passed": 9
+  },
+  "tools": {
+    "tools/shadcn/audit-figma-source.mjs": "7201cf0928200c7c870d40d53598ce4ede9f1d9ad1a360c63d524bf9e9f34f7a",
+    "tools/shadcn/source_observations.mjs": "ae1e66c2a879b275b5dd8b75794b891a19c1141331eaa7848632832209dee916",
+    "tools/shadcn/test-source-observations.mjs": "a4f6ee02f8f7083557eed5b512a5fef9d8d7a9ebbd151264d08f46d10920fa2d",
+    "tools/shadcn/source_comparison.py": "91c8ca41d64e20eabe816c086b2041f74a233e4c22a0e6611b37c9d4ed05d542",
+    "tools/shadcn/test-source-comparison.py": "ff26e58a073710ffe9a617e3c8b940ef856ed88bbcb18d8c078116a01cef9d87",
+    "tools/shadcn/audit-website-source.py": "c9895a5b9cb4f79e4fe6e0c1c201d7c4a5e9c87a8ad39106275f89ddf9355f8c"
+  },
+  "rawReceiptSha256": "d776b7b8c6816880881bcd583e6dc1ca497c53282b390a0aa9aa4734431c6422",
+  "definitionEdits": false,
+  "runtimeReplay": false,
+  "nativePixelComparison": false,
+  "release": false,
+  "finalChecks": {
+    "newReportLinksResolve": true,
+    "retentionCatalogue": "PASS_LIMITED",
+    "evidenceZipPolicy": "PASS",
+    "entrypointGuard": "PASS",
+    "researchTests": 23,
+    "contextTests": 12,
+    "gitDiffWhitespace": "PASS",
+    "originalLibraryFilesCompared": 9319,
+    "onlyOriginalLibraryEdit": "README.md",
+    "preexistingReadmeAndAppFilesUnchanged": 254
+  }
+}

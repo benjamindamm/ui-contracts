@@ -1,5 +1,7 @@
 # Lokale Quellen- und Evidence-Archive
 
+Für alle historischen Bestände zuerst den [Archivkatalog](CATALOG.md) nutzen. Die [Aufbewahrungsregeln](RETENTION.md) unterscheiden nötige Quellen von entbehrlichen Zwischenständen. Diese Seite beschreibt die separate lokale ZIP-Bereitstellung.
+
 **Evidence-ZIPs gehören weder in den aktuellen main-Bestand noch in seine bereinigte Git-Historie.** Git enthält lesbare Kurzfassungen, Protokolle, Metadaten und Hashmanifeste. ZIP-Nutzdaten liegen vorerst ausschließlich lokal außerhalb des Repos. Eine CI-Prüfung erkennt auch mit `git add -f` aufgenommene Evidence-ZIPs.
 
 ## Gezielt lokal bereitstellen

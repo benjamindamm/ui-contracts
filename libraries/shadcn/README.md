@@ -22,7 +22,7 @@ Die Quellenreferenzen für [Button](components/button/README.md), [Checkbox](com
 
 Quelle: `.figma-pool/shadcn.fig`, SHA-256 `ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5`. [Maschinenlesbares Inventar](figma/source-inventory.json) erfasst alle 89 sichtbaren Seiten samt sämtlichen Komponenten-Sets, Varianten-IDs und Einzelkomponenten. Die ursprünglichen Schreibweisen bleiben im Inventar erhalten; die Zuordnung normalisiert Contex Menu, Input OPT und Seperator zu Context Menu, Input OTP und Separator.
 
-Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind ihre benannten Teile, keine zusätzlichen gleichartigen Laufzeit-Komponenten. Chart-Untertypen erhalten eigene informative Drafts. Blocks bleiben Patterns, die fünf Iconbibliotheken Assets. Werbeinstanzen „Be in the loop“, Metadaten und Trenner sind kein shadcn-Control. Kein statischer Import belegt Browserbedienung oder Barrierefreiheit.
+Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind ihre benannten Teile, keine zusätzlichen gleichartigen Laufzeit-Komponenten. Chart-Untertypen sind eigene Referenzfamilien; der ursprüngliche Import begann als Draft. Blocks bleiben Patterns, die fünf Iconbibliotheken Assets. Werbeinstanzen „Be in the loop“, Metadaten und Trenner sind kein shadcn-Control. Kein statischer Import belegt Browserbedienung oder Barrierefreiheit.
 
 | Quelle / Knoten | Art | Sets / Einzelteile | Referenz | Stand |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 | Bubble · `2360:4701` | component | 1 / 1 | [components/bubble/README.md](components/bubble/README.md) | Complete + FIG/PNG |
 | Button · `72:2719` | component | 2 / 0 | [components/button/README.md](components/button/README.md) | Complete + FIG/PNG |
 | Button Group · `1185:1979` | component | 2 / 0 | [components/button-group/README.md](components/button-group/README.md) | Complete + FIG/PNG |
-| Calendar · `72:2720` | component | 2 / 0 | [components/calendar/README.md](components/calendar/README.md) | Draft + FIG/PNG |
+| Calendar · `72:2720` | component | 2 / 0 | [components/calendar/README.md](components/calendar/README.md) | Complete + FIG/PNG |
 | Card · `72:2721` | component | 2 / 1 | [components/card/README.md](components/card/README.md) | Complete + FIG/PNG |
 | Carousel · `72:2722` | component | 1 / 0 | [components/carousel/README.md](components/carousel/README.md) | Complete + FIG/PNG |
 | Chart · `296:42` | component | 0 / 0 | [components/chart/README.md](components/chart/README.md) | Complete + FIG/PNG |
@@ -53,8 +53,8 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 | Combobox · `73:187` | component | 5 / 0 | [components/combobox/README.md](components/combobox/README.md) | Complete + FIG/PNG |
 | Command · `73:223` | component | 2 / 0 | [components/command/README.md](components/command/README.md) | Complete + FIG/PNG |
 | Contex Menu · `73:224` | component | 2 / 0 | [components/context-menu/README.md](components/context-menu/README.md) | Complete + FIG/PNG |
-| Data Table · `73:225` | component | 0 / 0 | [components/data-table/README.md](components/data-table/README.md) | Draft + FIG/PNG |
-| Date Picker · `73:226` | component | 0 / 0 | [components/date-picker/README.md](components/date-picker/README.md) | Draft + FIG/PNG |
+| Data Table · `73:225` | component | 0 / 0 | [components/data-table/README.md](components/data-table/README.md) | Complete + FIG/PNG |
+| Date Picker · `73:226` | component | 0 / 0 | [components/date-picker/README.md](components/date-picker/README.md) | Complete + FIG/PNG |
 | Dialog · `73:227` | component | 2 / 0 | [components/dialog/README.md](components/dialog/README.md) | Complete + FIG/PNG |
 | Drawer · `73:228` | component | 1 / 0 | [components/drawer/README.md](components/drawer/README.md) | Complete + FIG/PNG |
 | Dropdown Menu · `73:229` | component | 3 / 0 | [components/dropdown-menu/README.md](components/dropdown-menu/README.md) | Complete + FIG/PNG |
@@ -70,19 +70,19 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 | Marker · `2360:4844` | component | 0 / 1 | [components/marker/README.md](components/marker/README.md) | Complete + FIG/PNG |
 | Menubar · `73:1979` | component | 2 / 0 | [components/menubar/README.md](components/menubar/README.md) | Complete + FIG/PNG |
 | Message · `2360:5131` | component | 1 / 1 | [components/message/README.md](components/message/README.md) | Complete + FIG/PNG |
-| Message Scroller · `2360:5132` | component | 0 / 0 | [components/message-scroller/README.md](components/message-scroller/README.md) | Draft + FIG/PNG |
+| Message Scroller · `2360:5132` | component | 0 / 0 | [components/message-scroller/README.md](components/message-scroller/README.md) | Complete + FIG/PNG |
 | Native Select · `1254:65` | component | 3 / 0 | [components/native-select/README.md](components/native-select/README.md) | Complete + FIG/PNG |
-| Navigation Menu · `73:1980` | component | 1 / 0 | [components/navigation-menu/README.md](components/navigation-menu/README.md) | Draft + FIG/PNG |
+| Navigation Menu · `73:1980` | component | 1 / 0 | [components/navigation-menu/README.md](components/navigation-menu/README.md) | Complete + FIG/PNG |
 | Pagination · `73:1981` | component | 0 / 0 | [components/pagination/README.md](components/pagination/README.md) | Complete + FIG/PNG |
 | Popover · `73:1982` | component | 1 / 0 | [components/popover/README.md](components/popover/README.md) | Complete + FIG/PNG |
 | Progress · `73:1983` | component | 0 / 0 | [components/progress/README.md](components/progress/README.md) | Complete + FIG/PNG |
-| Questionnaire · `2484:76` | component | 1 / 0 | [components/questionnaire/README.md](components/questionnaire/README.md) | Draft + FIG/PNG |
+| Questionnaire · `2484:76` | component | 1 / 0 | [components/questionnaire/README.md](components/questionnaire/README.md) | Complete + FIG/PNG |
 | Radio Group · `73:1984` | component | 2 / 0 | [components/radio-group/README.md](components/radio-group/README.md) | Complete + FIG/PNG |
 | Scroll-area · `73:1985` | component | 1 / 0 | [components/scroll-area/README.md](components/scroll-area/README.md) | Complete + FIG/PNG |
 | Select · `73:1986` | component | 0 / 0 | [components/select/README.md](components/select/README.md) | Complete + FIG/PNG |
 | Seperator · `73:1987` | component | 1 / 0 | [components/separator/README.md](components/separator/README.md) | Complete + FIG/PNG |
 | Sheet · `73:1988` | component | 1 / 1 | [components/sheet/README.md](components/sheet/README.md) | Complete + FIG/PNG |
-| Sidebar · `269:32` | component | 5 / 0 | [components/sidebar/README.md](components/sidebar/README.md) | Draft + FIG/PNG |
+| Sidebar · `269:32` | component | 5 / 0 | [components/sidebar/README.md](components/sidebar/README.md) | Complete + FIG/PNG |
 | Skeleton · `73:1989` | component | 1 / 0 | [components/skeleton/README.md](components/skeleton/README.md) | Complete + FIG/PNG |
 | Slider · `73:2895` | component | 3 / 0 | [components/slider/README.md](components/slider/README.md) | Complete + FIG/PNG |
 | Spinner · `1196:1174` | component | 1 / 0 | [components/spinner/README.md](components/spinner/README.md) | Complete + FIG/PNG |
@@ -90,7 +90,7 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 | Table · `73:2898` | component | 2 / 0 | [components/table/README.md](components/table/README.md) | Complete + FIG/PNG |
 | Tabs · `73:2899` | component | 1 / 0 | [components/tabs/README.md](components/tabs/README.md) | Complete + FIG/PNG |
 | Textarea · `73:2900` | component | 1 / 0 | [components/textarea/README.md](components/textarea/README.md) | Complete + FIG/PNG |
-| Toast · `73:2896` | component | 0 / 1 | [components/toast/README.md](components/toast/README.md) | Draft + FIG/PNG |
+| Toast · `73:2896` | component | 0 / 1 | [components/toast/README.md](components/toast/README.md) | Complete + FIG/PNG |
 | Toggle & Toggle Group · `73:2902` | component | 2 / 0 | [components/toggle-group/README.md](components/toggle-group/README.md) | Complete + FIG/PNG |
 | Tooltip · `73:2904` | component | 1 / 0 | [components/tooltip/README.md](components/tooltip/README.md) | Complete + FIG/PNG |
 | Trace · `2731:3260` | component | 1 / 0 | [components/trace/README.md](components/trace/README.md) | Complete + FIG/PNG |
@@ -118,7 +118,7 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 
 ### Quellenreferenz und aktueller Abschluss
 
-**61 von 69 Familien complete; 8 draft; 16 offene Kriterien.** [Verbindlicher Abschlussbacklog](validation/completion-backlog.json) führt alle Familien und die konkreten Prüfnachweise. [Aktueller Struktur-/Coverage-Abgleich](validation/structure-check-current.json) prüft den Stand; complete ist begrenzte Referenzvollständigkeit, weiterhin release:false.
+**69 von 69 Familien complete; 0 draft; 0 offene Kriterien** im Profil `semantic-component/1`. [Verbindlicher Abschlussbacklog](validation/completion-backlog.json) führt alle Familien und die konkreten Prüfnachweise. [Aktueller Struktur-/Coverage-Abgleich](validation/structure-check-current.json) prüft den Stand; complete ist begrenzte Referenzvollständigkeit, weiterhin release:false.
 
 [Aktueller semantischer Migrationsbacklog](validation/domain-migration-backlog.json) unterscheidet verfasste, geprüfte und freigegebene Familien. [Frischer Gesamtlauf aller 69 Familien](validation/semantic-final-runtime-replay.json) und [abschließender Domänenabgleich](validation/semantic-final-acceptance.json) belegen den aktuellen Stand. Frühere Batch- und Abschlussberichte bleiben als historische Evidenz mit damaligen Eingaben erhalten.
 
@@ -135,3 +135,5 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 [Native Tokenbeobachtungen](figma/token-observations.json) bewahren die ursprünglichen 1.512 knotengebundenen Werte samt Quellmetadaten als Belege. [Token-Traceability](figma/token-traceability.json) ordnet daraus fachlich benannte Werte zu. Führende [DTCG-Tokens](tokens.json) und ihr [CSS-Export](tokens.css) verwenden semantische Namen und explizite Modi; Quellkoordinaten sind keine Laufzeitschnittstelle. Historische Nachweise unter validation/history bleiben unverändert erhalten.
 
 Fortschritt und verbleibende Arbeit sind an vorhandene Dateien, Quellen und tatsächlich ausgeführte Prüfungen gebunden. [Abschlussumfang](COMPLETION.md) definiert die Grenze zwischen ausreichend beschriebener Referenz und einer allgemeinen Anwendungsfreigabe.
+
+[Zusätzlicher Einzelabgleich gegen Original-Figma und Website · 2. Dezember 2026](../../docs/research/analyses/SHADCN-SOURCE-CHECK-2026-12-02/README.md): alle 69 Familien separat dokumentiert, mit Quellenbindung und ausdrücklichen Prüfgrenzen.

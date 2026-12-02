@@ -15,6 +15,8 @@
 | Ein editierbares Design erzeugen | [OpenPencil-Werkzeuge](../tools/openpencil/README.md) · [Vorschau](skills/OPENPENCIL-PREVIEW.md) |
 | Einrichtung und unterstützte Webfälle ausführen | [Aktueller Web-Prüfweg](../tools/web/README.md) |
 | Workbench und Zusammenspiel mit Arve planen | [Konzept für Contracts und Prototypen](WORKBENCH-CONCEPT.md) |
+| Ein Werkzeug für eine konkrete Aufgabe finden | [Werkzeuge nach Zweck und Schreibwirkung](../tools/README.md) |
+| Historische Belege gezielt auffinden | [Archivkatalog und alte Locators](../archives/CATALOG.md) |
 | Aufbau und Grenzen verstehen | [Architektur](ARCHITECTURE.md) · [Aktueller Stand](STATUS.md) |
 | Eine Entscheidung oder einen früheren Fehler nachvollziehen | [Forschungseinstieg](research/README.md) · [Fehlerregister](skills/ISSUES.md) |
 

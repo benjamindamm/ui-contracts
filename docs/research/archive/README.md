@@ -6,6 +6,7 @@ Aktuell: [Rechercheabschluss](../RESEARCH-CLOSEOUT.md) · [Offene Forschungsfrag
 
 | Dokument | Inhalt |
 | --- | --- |
+| [TASKS-PRE-ORDER-2026-12-02.md](TASKS-PRE-ORDER-2026-12-02.md) | Früherer Root-Aufgabenstand, beim Ordnungsreview getrennt abgelegt; Links angepasst |
 | [EXPERIMENT-INDEX-HISTORY.md](EXPERIMENT-INDEX-HISTORY.md) | Index der ausgeführten Nachweise |
 | [MATRIX-PROGRESS-HISTORY.md](MATRIX-PROGRESS-HISTORY.md) | Historische Fortschrittsnotizen |
 | [OPEN-FIELDS-HISTORY.md](OPEN-FIELDS-HISTORY.md) | Historische Fortschreibungen des offenen Feldregisters |

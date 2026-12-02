@@ -1,0 +1,13 @@
+# Rohbelege sind opt-in für breite rg-Suchen; bekannte Pfade direkt lesen.
+# Git-Inhalt/Manifeste und explizite Datei-APIs bleiben unverändert.
+/docs/research/archive/
+/docs/research/experiments/
+/docs/research/analyses/*/before/
+/docs/research/analyses/*/evidence/
+/docs/research/analyses/*/preflight/
+/docs/libraries/frozen/
+/examples/autocomplete/reproducibility/
+/tools/validation/evidence/
+/libraries/shadcn/figma/
+/libraries/shadcn/components/*/figma/
+/libraries/shadcn/sources/

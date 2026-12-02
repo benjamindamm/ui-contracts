@@ -1,0 +1,230 @@
+{
+  "scope": "Structure and information architecture review, not a complete semantic audit",
+  "findings": [
+    {
+      "id": "ORG-01",
+      "priority": "P1",
+      "kind": "confirmed-functional-coupling",
+      "title": "Bibliotheksentdeckung hängt von ausgelagerten Archivnutzdaten ab",
+      "evidence": [
+        {
+          "file": "tools/libraries/manage.py",
+          "line": 25
+        },
+        {
+          "file": "tools/libraries/manage.py",
+          "line": 36
+        }
+      ],
+      "observation": "Index-only show shadcn endet ohne ZIP mit BLOCKED, obwohl library.json vorhanden ist.",
+      "impact": "Frischer Clone kann Quellenindex und Archivbedarf nicht unabhängig entdecken.",
+      "proposal": "library_root/describe ohne implizite Wiederherstellung; Archivbelege gezielt nur bei tatsächlich benötigter Quelle laden.",
+      "acceptance": [
+        "list/show funktionieren ohne ZIP",
+        "Quellenabhängiger Volltest bleibt bei fehlenden Belegen ehrlich blockiert",
+        "Lesender Indexzugriff erzeugt keine Quelldateien"
+      ]
+    },
+    {
+      "id": "ORG-02",
+      "priority": "P1",
+      "kind": "confirmed-guard-drift",
+      "title": "Kontextguard widerspricht aktuellem Agenteneinstieg",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line": 1
+        },
+        {
+          "file": "tools/skill-tests/ui-contracts/check_entrypoints.py",
+          "line": 19
+        },
+        {
+          "file": "tools/skill-tests/ui-contracts/check_entrypoints.py",
+          "line": 22
+        }
+      ],
+      "observation": "AGENTS 2361 Zeichen bei 1800 Budget; existierender #komponentenordner wird als Dateipfad behandelt. Skillkern 3174/3200.",
+      "impact": "Aktueller Kontextcheck FAIL; echte Budgetüberschreitung und falscher Linkbefund vermischt.",
+      "proposal": "Fragment korrekt getrennt prüfen; Pflichtregeln bedeutungstreu fokussieren, Details gezielt verlinken. Budget nicht pauschal erhöhen, um grün zu werden.",
+      "acceptance": [
+        "Gültiger Fragmentlink besteht",
+        "Fehlende Datei/Anker wird zutreffend eingeordnet",
+        "Aktuelle verbindliche Regeln bleiben erhalten",
+        "Gemessener Einstieg erfüllt bewusst vereinbartes Budget"
+      ]
+    },
+    {
+      "id": "ORG-03",
+      "priority": "P2",
+      "kind": "information-architecture",
+      "title": "Aktueller Überblick und Aufgabenstand sind hinter der Entwicklung zurück",
+      "evidence": [
+        {
+          "file": "docs/STATUS.md",
+          "line": 3
+        },
+        {
+          "file": "TASKS.md",
+          "line": 3
+        },
+        {
+          "file": "docs/research/DOCUMENT-INDEX.md",
+          "line": 3
+        },
+        {
+          "file": "docs/EVOLUTION.md",
+          "line": 3
+        }
+      ],
+      "observation": "Status datiert 11.11., Tasks/Index/Chronik 31.10.; aktive Shadcn-Konvention, 69-Familienreferenz, Workshop-Pilot und neue Archivvoraussetzung werden nicht als ein heutiger Stand erschlossen.",
+      "impact": "Leser müssen selbst aktuelle Verfügbarkeit, Konzept und historische Nachweise zusammenführen.",
+      "proposal": "Kleine aktuelle Status-/Aufgabenübersicht mit Besitzer/Lifecycle und datierten Quellen; Geschichte getrennt lassen.",
+      "acceptance": [
+        "Aktueller Stand verlinkt heutige aktive Bereiche und Grenzen",
+        "Geplantes und laufende App-Arbeit nicht als abgeschlossen ausgeben",
+        "Historische Zahlen unverändert erhalten"
+      ]
+    },
+    {
+      "id": "ORG-04",
+      "priority": "P2",
+      "kind": "archive-catalogue",
+      "title": "Historische Belege über mehrere aktive Wurzeln verteilt",
+      "evidence": [
+        {
+          "file": "tools/validation/evidence/README.md",
+          "line": 1
+        },
+        {
+          "file": "docs/research/runs/README.md",
+          "line": 1
+        },
+        {
+          "file": "examples/autocomplete/README.md",
+          "line": 1
+        }
+      ],
+      "observation": "Runs unter research/runs, Experimente/Studien/Analysen, tools/validation/evidence und examples/autocomplete/reproducibility; allein tools/validation/evidence 184 Dateien/11,17 MB.",
+      "impact": "Werkzeuge, aktuelle Beispiele und datierte Nachweise sind schwerer zu unterscheiden.",
+      "proposal": "Zuerst gemeinsames Archivverzeichnis im Sinne eines Katalogs; bestehende historische Pfade bis zur hashgeprüften Migration bewahren. Neue Rohbelege außerhalb Git.",
+      "acceptance": [
+        "Jeder Bestand hat Typ, Datum, Status, Einstieg und Wiederherstellungsregel",
+        "Keine kaputten Manifeste/Hashes durch bloßes Verschieben",
+        "Keine neuen Evidence-ZIPs in Git"
+      ]
+    },
+    {
+      "id": "ORG-05",
+      "priority": "P2",
+      "kind": "active-source-boundary",
+      "title": "Große Herkunfts-/Beobachtungsdaten in der aktiven Bibliothek",
+      "evidence": [
+        {
+          "file": "libraries/shadcn/README.md",
+          "line": 3
+        },
+        {
+          "file": "libraries/shadcn/figma/source-inventory.json",
+          "line": 1
+        }
+      ],
+      "observation": "Shadcn umfasst 1281 Dateien/70,58 MB; Figma-Ordner am Root 10,70 MB, Komponenten-Figma-Belege 14,76 MB.",
+      "impact": "Große Bestände neben den führenden Regeln erhöhen Lese- und Exportumfang; sie sind teils notwendige Provenienz, nicht überflüssig.",
+      "proposal": "Aktive semantische Regeln/aktuelle Vorschau belassen, Rohinventare nach Bedarf über kleine Manifeste erschließen. Externe Ablage erst mit Rückverweisen und getesteter Wiederherstellung.",
+      "acceptance": [
+        "Autoren-/Consumer-Einstieg braucht keine Vollinventare",
+        "Aktuelle Quellen-/Exportprüfungen funktionieren mit definiertem optionalem Belegumfang",
+        "Keine Quelle oder Lizenznachweise verlieren"
+      ]
+    },
+    {
+      "id": "ORG-06",
+      "priority": "P3",
+      "kind": "duplicate-candidates",
+      "title": "Dubletten nur kontextbezogen archivieren",
+      "evidence": [
+        {
+          "file": "docs/research/analyses/WEB-RUNTIME-2026-10-31/README.md",
+          "line": 1
+        }
+      ],
+      "observation": "134 identische Inhaltsgruppen ab 1 KiB, 20,68 MB Mehrfachkopien im Arbeitsbaum. Große Anteile sind Vendor-/Font-Snapshots mit eingefrorenen Hashbindungen.",
+      "impact": "Größerer Checkout; identische Git-Blobs werden bereits dedupliziert, daher kein gleich großer Git-Speichergewinn.",
+      "proposal": "Historische Rohdaten bei externer Archivierung nach Hash deduplizieren; deploybare Assets und reproduzierbare Quellenstände nicht blind zusammenlegen.",
+      "acceptance": [
+        "Einzelfall-Zweck und Hashbindungen dokumentiert",
+        "Keine pauschale Löschung gleicher Dateinamen",
+        "Messung von Checkout- und Git-Speicher getrennt"
+      ]
+    },
+    {
+      "id": "ORG-07",
+      "priority": "P2",
+      "kind": "tool-discovery",
+      "title": "Werkzeugkatalog und Lebenszyklus fehlen",
+      "evidence": [
+        {
+          "file": "tools/shadcn/README.md",
+          "line": 1
+        },
+        {
+          "file": "tools/research/navigation.py",
+          "line": 1
+        }
+      ],
+      "observation": "Keine tools/README.md und keine eigenen README-Einstiege für libraries, research, skill-tests. tools/shadcn enthält 102 Dateien mit Prüf-, Autoren- und Migrationsaufgaben.",
+      "impact": "Schwer zu erkennen, was normaler Einstieg, Wiederholung, Migration oder alter Runner ist.",
+      "proposal": "Kurzer zentraler Zweck-/Lebenszykluskatalog; Migrationsskripte zunächst kennzeichnen, erst nach Aufruferprüfung verschieben.",
+      "acceptance": [
+        "Normale Autoren und Prüfer finden den richtigen Einstieg",
+        "Archivierte Skripte bleiben an verwendete Revisionen gebunden",
+        "Keine Umbenennung allein wegen fehlendem statischem Verweis"
+      ]
+    },
+    {
+      "id": "ORG-08",
+      "priority": "P3",
+      "kind": "historical-navigation",
+      "title": "184 nicht auflösbare Dateiziele in historischen Kontexten",
+      "evidence": [
+        {
+          "file": "docs/research/analyses/AC-R02/README.md",
+          "line": 1
+        },
+        {
+          "file": "docs/libraries/frozen/example-active-ux-03/README.md",
+          "line": 1
+        }
+      ],
+      "observation": "Alle 184 Treffer liegen in research oder frozen; unter den übrigen Markdown-Dateien keine fehlenden Dateiziele. Viele sind kopierte Vorzustände; nicht jeder Treffer ist ein reparierbarer aktueller Linkfehler.",
+      "impact": "Gezieltes Lesen alter Berichte kann am ursprünglichen Checkoutkontext scheitern.",
+      "proposal": "Historische Locators im äußeren Katalog auf Archiv/Originalcheckout abbilden; eingefrorene Bytes nicht umschreiben.",
+      "acceptance": [
+        "Historischer Einstieg benennt nötige Revision/Ablage",
+        "Kein pauschales Suchen/Ersetzen in Frozen-Daten",
+        "Externe Links und Anker separat prüfen"
+      ]
+    },
+    {
+      "id": "ORG-09",
+      "priority": "P3",
+      "kind": "local-only-cleanup",
+      "title": "Lokale Caches/Exporte von Git-Bestand unterscheiden",
+      "evidence": [
+        {
+          "file": ".gitignore",
+          "line": 1
+        }
+      ],
+      "observation": "dist ca.651 MiB, node_modules in Apps/Tools zusammen deutlich über 1 GiB; sie sind ignoriert. Aktuelle Workshop-App hat uncommittete Arbeit.",
+      "impact": "Lokaler Platzverbrauch ist größer als der Git-Bestand; Löschen während laufender Arbeit kann Werkzeuge stören.",
+      "proposal": "Separates lokales Cleanup mit Reproduzierbarkeit, laufenden Servern und alleinigen Lieferkopien abgleichen. Keine automatischen rm-Läufe im Strukturreview.",
+      "acceptance": [
+        "Kein Verlust eigener Daten oder aktiver App-Arbeit",
+        "Reinstallierbarkeit aus Lockdateien geprüft",
+        "Lokaler und versionierter Umfang getrennt berichtet"
+      ]
+    }
+  ]
+}

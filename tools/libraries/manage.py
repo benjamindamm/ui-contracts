@@ -9,7 +9,6 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-_RESTORED_EVIDENCE = set()
 
 
 def library_root(repo, name, must_exist=True):
@@ -22,13 +21,6 @@ def library_root(repo, name, must_exist=True):
         raise ValueError('Library paths must stay inside this repository without symlink roots.')
     if must_exist and not (root/'library.json').is_file():
         raise ValueError('Library not found: '+name)
-    if must_exist and (repo, name) not in _RESTORED_EVIDENCE:
-        try:
-            from .evidence import restore
-        except ImportError:
-            from evidence import restore
-        restore(repo, name)
-        _RESTORED_EVIDENCE.add((repo, name))
     return root
 
 

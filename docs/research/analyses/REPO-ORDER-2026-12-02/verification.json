@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "reviewStatus": "findings-documented-no-cleanup-performed",
+  "baselineHead": "9a7abd5119f04ae9a91b888eaacf9373b6de6f30",
+  "baselineContainsUncommittedWork": true,
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "tools/research/navigation.py",
+        "--output",
+        ".runtime/repo-order-review-2026-12-02/navigation-final.json"
+      ],
+      "exit": 0,
+      "stdoutSha256": "2b5dd4cc248096e0e0d26efe18bdb5244f3b1a1214f637db8883c09edf2e1f34",
+      "log": ".runtime/repo-order-review-2026-12-02/command-0.log",
+      "logStorage": "local-only"
+    },
+    {
+      "command": [
+        "python3",
+        "tools/skill-tests/ui-contracts/context_guard.py",
+        "--repo",
+        ".",
+        "--skill",
+        "skills/ui-contracts",
+        "--output",
+        ".runtime/repo-order-review-2026-12-02/context-final.json"
+      ],
+      "exit": 1,
+      "stdoutSha256": "7534f5179c99428cfaf41e93e45aacbef44af205a0ab7dda11a0f7ac49306bb2",
+      "log": ".runtime/repo-order-review-2026-12-02/command-1.log",
+      "logStorage": "local-only"
+    },
+    {
+      "command": [
+        "python3",
+        "tools/research/evidence_policy.py",
+        "check"
+      ],
+      "exit": 0,
+      "stdoutSha256": "db107688e875ee6b9b1252f9e0dc124d4b62e3306be770a1a5b09324955d88b9",
+      "log": ".runtime/repo-order-review-2026-12-02/command-2.log",
+      "logStorage": "local-only"
+    },
+    {
+      "command": [
+        "python3",
+        "docs/research/analyses/REPO-ORDER-2026-12-02/scan.py",
+        "--out",
+        ".runtime/repo-order-rescan-2026-12-02"
+      ],
+      "exit": 0,
+      "stdoutSha256": "026a6c48427559c98e7246acd507c2dabcd125b64455fc9aadf8652f222c78a3",
+      "log": ".runtime/repo-order-review-2026-12-02/command-3.log",
+      "logStorage": "local-only"
+    }
+  ],
+  "sources": {
+    "AGENTS.md": "f3297558b44dc43b8da0b370e9fa0b8091b77b83d1da8688e83024d2d4fd9b88",
+    "docs/README.md": "d15d45e0365da58cea497b219ae31c663c04e73c8d53f0e9d7ffb0933acdab07",
+    "docs/STATUS.md": "2877c4b77d3ccc1dad8451f28f99cbc0334ba9ecc51060f57dd1ec05b0d08b8a",
+    "TASKS.md": "ff97bc4419b18a06934ad2f65e1e20e04b7ee72e39ae4a49daba4da6ae6cf89e",
+    "docs/EVOLUTION.md": "a6985d0994f3d465c5721a1f6eb302b09b84806ea329b85b1c9c13daa2265277",
+    "tools/libraries/manage.py": "1030c05d880cc896ea2961b09116b082d9f5330b8e97c6ef0f70c30fe88a75ef",
+    "tools/libraries/evidence.py": "e549ea2844bd5623efcabbe39aa7f6e9afee049b450e3cf89dc3e7cfd132cf5a",
+    "tools/skill-tests/ui-contracts/check_entrypoints.py": "8132d51da582ae5ee469287754d6f943076ec0d188c5de7e2712bffa51efaa82",
+    "tools/skill-tests/ui-contracts/context_guard.py": "c166a6f599a5962d471075a1a7b344751a82d208f2a0d39cff8794a534639096",
+    "tools/research/navigation.py": "f3af5f81842dee39199cfe3287d9a4f7255a2a16c2fe592dea0ff2754e1eb567",
+    ".github/workflows/contracts.yml": "161fc58a7e5aad98a910999de003407d0727c16700e44b2c943bac7b64736979",
+    "libraries/README.md": "06eb272549fdce956888d5282cf8e7ca781bccc14fc2a055b0182dd911dd5d1f",
+    "libraries/shadcn/README.md": "d1c44f791797f84e572ed359d6eee4ba609b4c1c2bd80271fcbb06ace44a0580",
+    "docs/research/runs/README.md": "488a09928393e4ee9e9636e3587d01e174feb25ec7e76d5e166ca78d352d1d9d",
+    "archives/README.md": "b48ca3ebf970be4f18aca33c4759948bc4e85291512ec9a54ef6eb28c8ff90c5"
+  },
+  "rawInventory": {
+    "navigation.json": {
+      "sha256": "002916d0e98436ebc5a65eaaeb021033c4f62f53baee605f1fe7acf9f5ba1ec2",
+      "bytes": 806963,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/navigation.json"
+    },
+    "missing-links.json": {
+      "sha256": "f1732d9bbf8a4d454963e00b6f8ff2f7c4bdb491bdab927c0bcb4c2bc143643d",
+      "bytes": 47884,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/missing-links.json"
+    },
+    "summary.json": {
+      "sha256": "8ac7af59e59926b7208e79dfb20d4f5a44157820e4c29e8807dd5621178a89bf",
+      "bytes": 15097,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/summary.json"
+    },
+    "context-final.json": {
+      "sha256": "0ef03d310206641af8dd71d9620aae9d87da836c2e0737cc17c8ef03b3bb27c7",
+      "bytes": 2766,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/context-final.json"
+    },
+    "cold-discovery.json": {
+      "sha256": "b1ccb89783b93cfb81d3448931164b1cc8385e23fe3560e1707eb29c8ba3ab3c",
+      "bytes": 454,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/cold-discovery.json"
+    },
+    "duplicates.json": {
+      "sha256": "1605f594dd064e70b3779cf4804f957c7172dd76f3192cf5fd12c81dd26009c6",
+      "bytes": 71741,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/duplicates.json"
+    },
+    "context.json": {
+      "sha256": "0ef03d310206641af8dd71d9620aae9d87da836c2e0737cc17c8ef03b3bb27c7",
+      "bytes": 2766,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/context.json"
+    },
+    "inventory.json": {
+      "sha256": "9441d7e423782129dd5ae3eae7fd411b2d91a1cb1597a142654bd647150a43b3",
+      "bytes": 1059102,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/inventory.json"
+    },
+    "navigation-final.json": {
+      "sha256": "403b8f276eefbab10d298b3c4eae9c78594a23cb415ea2515eaa6f60748b91d8",
+      "bytes": 808015,
+      "storage": "local-only .runtime/repo-order-review-2026-12-02/navigation-final.json"
+    }
+  },
+  "reviewLocalLinks": 6,
+  "preexistingFilesChangedByReview": [
+    "docs/research/DOCUMENT-INDEX.md"
+  ],
+  "preexistingWorkingFilesPreserved": true,
+  "archivePolicy": "PASS",
+  "activeNavigation": "PASS_LIMITED",
+  "contextGuard": "FAIL",
+  "coldIndexDiscoveryExit": 2,
+  "notChecked": [
+    "External URL availability",
+    "All anchors",
+    "Semantic correctness of every file",
+    "Browser/app/native tests",
+    "All tool callers",
+    "Restore/migration of all archives",
+    "Remote CI results"
+  ],
+  "release": false
+}

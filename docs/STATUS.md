@@ -1,17 +1,23 @@
 # Aktueller Frameworkstand
 
-**11. November 2026.** UI Contracts ist ein Forschungsframework mit nutzbaren Originaldefinitionen, fokussierten Agentenabläufen und begrenzten Zielprüfern. Ein allgemeiner Generator oder eine Produktionsfreigabe ist damit nicht erreicht.
+**2. Dezember 2026.** Nutzbar sind getrennte Contractbibliotheken, fokussierte Agentenwege und begrenzte Prüf-/Exportwerkzeuge. Eine allgemeine UI-Generierung oder Produktionsfreigabe folgt daraus nicht.
 
-| Bereich | Verfügbar | Nachweis / verbleibende Grenze |
+| Bereich | Verfügbar / dokumentiert | Grenze und Einstieg |
 | --- | --- | --- |
-| Originaldefinitionen | Getrennte vier Domänen und Bibliotheken | [Aktive Übernahme](research/analyses/ACTIVE-UX-2026-10-31/README.md); beliebige Semantik bleibt nicht vollständig geprüft |
-| Komponentenwahl | Explizite Fähigkeiten, Fakten und native DMN-Auswertung | [UX-Einstieg](../tools/ux/README.md); enger Projektpolicy-Umfang |
-| Einrichtung und Web | Gepinnte lokale Runtime, gemeinsamer Test-/CI-Einstieg, vier unterstützte Profile | [Paket 3](research/analyses/WEB-RUNTIME-2026-10-31/README.md); GitHub-/Linux-CI noch nicht ausgeführt, keine AT-/IME-/Pixelfreigabe |
-| Agentenablauf | Kurzer Skillkern, gezieltes Nachladen, v1-Aufträge/Handoffs und Abschlussabdeckung | [Paket 4](research/analyses/AGENT-WORKFLOW-2026-10-31/README.md); technische Ablaufprüfung, keine Garantie guter Modellarbeit |
-| Rückwege und Drafts | Anleitungen für Design-/Code-Abgleich, deterministischer Quellen-/Coveragecheck mit Fragenliste | [Werkzeug und Beispiele](../tools/completeness/README.md); synthetische Werkzeugtests, keine allgemeine semantische Vollständigkeit oder automatische Synchronisation |
-| Statische Designs | Editierbare OpenPencil-Proofs und begrenzte Gegenprüfer | [Studienübersicht](research/STUDIES.md); keine automatische interaktive Abnahme |
-| Native Ziele | Autocomplete auf iOS und Android im geprüften Umfang bestanden | [Unabhängiger Pilot](research/analyses/AUTOCOMPLETE-NATIVE-2026-11-11/README.md). Geprüfte Masse und Farbstichproben auf beiden Plattformen, Bedienfälle auf Android. Allgemeine Adapter, iOS-Bedienprüfung und Screenreader-Nachweise offen. |
+| Bibliotheken | `example` als Forschungsreferenz; `shadcn` mit 69 nachgeprüften complete-Familien nach `semantic-component/1` | [Bibliotheken](../libraries/README.md), [Shadcn-Abschluss](../libraries/shadcn/COMPLETION.md), [aktueller Abgleich](research/analyses/SHADCN-COMPLETE-2026-12-02/README.md). Complete gilt im benannten Profil; kein neuer Replay durch diesen Statusbericht |
+| Agentenarbeit | Vier Domänen, gezielte Quellen, Rollen und Handoffs | [Skill](../skills/ui-contracts/SKILL.md); keine Garantie guter Modellarbeit |
+| Rückwege und Drafts | Design-/Code-Abgleich, deterministische Coverage und gezielte Fragen | [Draftcheck](../tools/completeness/README.md); Bedeutung und Zielverhalten separat prüfen |
+| UX-Auswahl | Gebundene Fähigkeiten und native DMN-Policy für feste Werte | [UX-Werkzeuge](../tools/ux/README.md); keine universelle UX-Grenze |
+| Design und portable Quellen | Editierbare OpenPencil-Proofs, FIG-Reader, Vorschau und Lesepaket | [Werkzeuge](../tools/README.md), [Export](../tools/libraries/EXPORT.md); keine automatische verlustfreie Synchronisation |
+| Webnachweise | Quellengebundene Events/Fokus/Scroll-/AX-Fälle für unterstützte Profile; dokumentierte Shadcn-Referenz | [Webweg](../tools/web/README.md), [Shadcn](../libraries/shadcn/COMPLETION.md). Historische Erfolge brauchen aktuelle Quellen-/Zeitbindung |
+| Native Ziele | Dokumentierter Autocomplete-Pilot für iOS/Android | [Pilot](research/analyses/AUTOCOMPLETE-NATIVE-2026-11-11/README.md); allgemeine Adapter, iOS-Bedienprüfung und Screenreader-Nachweise offen |
+| Workbench | Ausführbarer Workshop-Pilot, weiterer Ausbau in Arbeit | [App](../apps/workshop-pilot/README.md), [Konzept](WORKBENCH-CONCEPT.md). Laufende Änderungen nicht als abgeschlossene Studie ausgeben |
+| Ordnung und Archive | Lesende Bibliotheksentdeckung ohne ZIP; gezielter Bestandskatalog und reparierter Kontextguard | [Katalog](../archives/CATALOG.md), [Reparaturen](research/analyses/REPO-ORDER-FIXES-2026-12-02/README.md) |
 
-Offen bleiben insbesondere Änderungsfolgen über Abhängigkeiten (FW-006), breitere fachliche UX-Regeln (FW-008), eine vollständiger erschlossene Werkzeugunterstützung (FW-011) sowie weitergehende Accessibility-/IME-Nachweise (FW-012). Die [datierte Auditbasis](research/analyses/FRAMEWORK-AUDIT-2026-10-31/README.md) und nachfolgende Statusdateien unterscheiden ursprüngliche Befunde und begrenzte Reparaturen.
+## Test- und Archivvoraussetzungen
 
-Modellvergleiche sind optionale Forschung, kein hartes Einsatzkriterium: [RD-002](research/decisions/RD-002-AGENT-WORKFLOW-SCOPE.md). [Aufgaben](../TASKS.md) · [Dokumentationswege](README.md)
+Evidence-ZIPs liegen vorerst nur lokal außerhalb des Repos und sind aus main entfernt. Archivabhängige Quellen-/Exporttests bleiben ohne diese Nutzdaten blockiert; das gilt auch für einen frischen Cloud-Checkout. Die Indexentdeckung und die unabhängige ZIP-Policyprüfung benötigen sie nicht. [Archivbereitstellung](../archives/README.md). Ein erfolgreicher aktueller Cloud-/Browser-/Native-Lauf wird hier nicht behauptet.
+
+Offen bleiben insbesondere Änderungsfolgen über Abhängigkeiten (FW-006), breitere fachliche UX-Regeln (FW-008), Werkzeugumfang (FW-011) und weitergehende Accessibility-/IME-Nachweise (FW-012). [Aktuelle Aufgaben](../TASKS.md). Datierte Audits und ihre späteren Reparaturen behalten ihre ursprünglichen Aussagen.
+
+[Dokumentationswege](README.md) · [Werkzeugkatalog](../tools/README.md) · [Entwicklung](EVOLUTION.md). Modellvergleiche sind [optionale Forschung](research/decisions/RD-002-AGENT-WORKFLOW-SCOPE.md).

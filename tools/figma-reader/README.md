@@ -33,7 +33,9 @@ Für einen anderen Export `fig` auf den expliziten absoluten Pfad der vorhandene
 
 Beim Einrichten wurden die Beispielbefehle mit dem Schriftmuster geprüft. Der öffentliche [Figma-Testexport des Readers](https://github.com/LeoGCode/figma-reader/blob/v0.4.2/test/files/real-export.fig) deckte zusätzlich Komponenten, verschachtelten Instanztext und eine Opazitätsbindung ab. Der beim Einfügen in OpenPencil gemeldete `truthy`-Variablenausdruck war in diesen Testdateien nicht reproduzierbar.
 
-## Vollständiger lokaler shadcn-Import
+## Historischer Erstimport von shadcn
+
+Die bestehende Bibliothek ist inzwischen vollständig auf semantische Contracts migriert. Die folgende frühere Erstimportfolge ist **kein Aktualisierungsweg für die heutigen 69 Complete-Komponenten**. Für aktuelle Änderungen die gewählte Komponente ausdrücklich revidieren und die [semantischen Autoren-/Prüfwege](../shadcn/README.md) verwenden.
 
 Explizite Bibliothek `shadcn`, Quelle `.figma-pool/shadcn.fig` mit SHA-256 `ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5`:
 
@@ -44,9 +46,10 @@ python3 tools/figma-reader/map-shadcn-supporting.py
 node --max-old-space-size=12288 tools/openpencil/export-shadcn-families.mjs
 node --max-old-space-size=8192 tools/openpencil/refresh-shadcn-previews.mjs
 python3 tools/figma-reader/check-shadcn-coverage.py
-python3 tools/figma-reader/shadcn-progress.py
 ```
 
 Das Inventar erfasst alle sichtbaren Seiten und alle vom Reader gemeldeten Master/Varianten; temporäre Normalisierungen liegen unter `.runtime/shadcn-inventory/`. Der Importer überschreibt keine bestehenden Komponenten. Blocks bleiben Patterns, Iconmaster Assets. Die vier ursprünglichen Familien erhalten nur ergänzende native Quellenkarten am Bibliotheksroot. Neue CEM-Dateien enthalten ausdrücklich nur Design-Anatomiekandidaten, keine aus Bildern erfundene Runtime-API. Fehlendes Verhalten und HTML/ARIA bleiben offene Draftkriterien.
 
 Der gemeinsame OpenPencil-Exporter erhält editierbare native Teilbäume samt auflösbaren Abhängigkeiten. Fontinitialisierung und Previewrefresh verwenden lokale Schriftbytes und einen arabischen Fallback. Der Readbackvergleich belegt die Abmessungen der Dokumentationsrahmen; er ist kein Vergleich aller Nachfahren oder Figma-Pixel. Sichtbare Vektor-/Instanzartefakte sind im [Review der Bibliothek](../../libraries/shadcn/validation/visual-review.json) offen dokumentiert. Kein Tool ändert Draft automatisch in Complete.
+
+Der frühere README-Fortschrittsgenerator wurde am 2. Dezember 2026 entfernt: Er schrieb überholte Migrationsaussagen in den aktuellen Abschluss zurück. Führend bleiben die fachlich gepflegte Bibliotheksübersicht und der aktuelle Komponenten-/Coveragecheck, nicht ein erneut erzeugtes historisches Fortschrittsnarrativ.

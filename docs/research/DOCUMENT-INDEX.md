@@ -1,17 +1,21 @@
 # Dokumentenindex
 
-Stand: 31. Oktober 2026. Die Stammübersicht der abgeschlossenen Kandidatenrecherche stammt vom 25. Oktober (31 Markdown-Dokumente); neue Anwendungsstudien und Forschungsentscheide sind separat verlinkt. Versuchsordner werden im [Experimentindex](experiments/INDEX.md) erschlossen. [Abschluss und Lesereihenfolge](RESEARCH-CLOSEOUT.md).
+Aktualisiert: **2. Dezember 2026**. Für heutige Nutzung führt der [Frameworkstand](../STATUS.md); Werkzeuge und Archivbestände stehen im [Werkzeugkatalog](../../tools/README.md) und [Archivkatalog](../../archives/CATALOG.md).
 
-Aktuelle Einstiege stehen zuerst. Ältere Berichte behalten ihre damaligen Zahlen; massgeblich für den Abschlussstand sind CURRENT-STATUS und study.json. iOS/Android sind Zukunftsperspektive, keine offene Testpflicht dieser Recherche.
+Die Stammübersicht und Zähler der Kandidatenrecherche gehören zum Abschlussstand vom 25. Oktober. `CURRENT-STATUS.md` und `study.json` beschreiben diesen historischen Umfang, nicht automatisch den heutigen Produktstand. Neuere Piloten, Studien und Reparaturen haben eigene Aussagen und Grenzen.
 
 ## Aktueller Einstieg und Übergabe
 
 | Dokument | Inhalt |
 | --- | --- |
+| [Shadcn · Einzelabgleich mit Figma und Website](analyses/SHADCN-SOURCE-CHECK-2026-12-02/README.md) | 69 individuelle Prüfblätter, direkt neu gelesene Figma-Beobachtungen und aktuelle Base-UI-Dokumentation |
+| [Shadcn · alle 69 Contracts geprüft](analyses/SHADCN-COMPLETE-2026-12-02/README.md) | Vollständigkeitsabgleich, Referenztests, Quellenbindung und bereinigte Werkzeuge |
+| [Zweiter unabhängiger Ordnungsreview](analyses/REPO-ORDER-SECOND-PASS-2026-12-02/README.md) | Frischer Review, Befunde und nachgeprüfte Bereinigung |
+| [Aktuelle Ordnung und Reparaturen](analyses/REPO-ORDER-FIXES-2026-12-02/README.md) | Archivunabhängige Entdeckung, fokussierter Einstieg, getestete Navigation und Bestandseinordnung |
 | [Getrennte Agentenruns](runs/README.md) | Datierte Simulationen mit kurzem Einstieg; Protokolle und Roharchive nur bei gezielter Forschungsfrage laden |
 | [Nativer Autocomplete-Pilot · 11. November 2026](analyses/AUTOCOMPLETE-NATIVE-2026-11-11/README.md) | Unabhängige Simulatorprüfung auf iOS und Android mit gemeinsamen Testdaten, visuellen Messwerten und Android-Bedienbelegen |
 | [Agentenablauf und Informationsarchitektur · Paket 4](analyses/AGENT-WORKFLOW-2026-10-31/README.md) | Kurze Handlungsessenz, gezieltes Nachladen, gemeinsame v1-Übergaben, Abschlussabdeckung und optionale Modellforschung ([RD-002](decisions/RD-002-AGENT-WORKFLOW-SCOPE.md)) |
-| [Aktuelle Webprüfung · Paket 3](analyses/WEB-RUNTIME-2026-10-31/README.md) | Saubere Runtimeeinrichtung, gemeinsamer Testeinstieg, vier native Profile und tatsächliche Events/Fokus/Scroll-/AX-Browserfälle samt Fehlerhistorie |
+| [Aktuelle Webprüfung · Paket 3](analyses/WEB-RUNTIME-2026-10-31/README.md) | [Aufbewahrungshinweis](analyses/WEB-RUNTIME-2026-10-31/RETENTION-2026-12-02.md). Saubere Runtimeeinrichtung, gemeinsamer Testeinstieg, vier native Profile und tatsächliche Events/Fokus/Scroll-/AX-Browserfälle samt Fehlerhistorie |
 | [Aktive UX-Revision · 31. Oktober 2026](analyses/ACTIVE-UX-2026-10-31/README.md) | Übernahme von Select mit Suche, begrenzte Fähigkeitsnachweise, Quellenprüfungen und erhaltene historische Reproduktion |
 | [Framework-Audit · 31. Oktober 2026](analyses/FRAMEWORK-AUDIT-2026-10-31/README.md) | Frameworkweite Schwächen, 13 priorisierte Befunde, 182 erfüllte Regressionserwartungen und neue Gegenbeispiele |
 | [UX-Eignung · Autocomplete](../ux/AUTOCOMPLETE.md) | Schreibhilfe, feste Auswahl, Suchoberfläche und fachliche Beispiele |
@@ -39,6 +43,7 @@ Aktuelle Einstiege stehen zuerst. Ältere Berichte behalten ihre damaligen Zahle
 
 | Dokument | Inhalt |
 | --- | --- |
+| [Struktur- und Ordnungsreview · 2. Dezember 2026](analyses/REPO-ORDER-2026-12-02/README.md) | Inventar, Archivgrenzen, Navigation, bestätigte Einstiegshindernisse und priorisierter Aufräumplan; keine Migration ausgeführt |
 | [AI Elements · Mission und Nutzen](analyses/AI-ELEMENTS-FIT-2026-10-31/README.md) | Abgegrenzte Inspirationsprüfung: bestehende Contracts zuerst, zwei erneut ausgeführte Auswahlbaselines, keine neue Rezept-Sprache oder Abhängigkeit übernommen |
 | [Rückwege und Draftlücken](analyses/REVERSE-COVERAGE-2026-11-06/README.md) · [RD-003](decisions/RD-003-REVERSE-COVERAGE.md) | Quellengebundene Coverageprofile, offene Entscheidungen und getrennte Bedeutungs-/Zielprüfung; neue synthetische Gegenfälle |
 | [Unabhängige Gegenprüfung](analyses/INDEPENDENT-AUDIT-2026-10-31/INDEPENDENT-REVIEW.md) · [Reparaturen](analyses/INDEPENDENT-AUDIT-FIXES-2026-10-31/README.md) | Risikoorientierter Projektcheck; Aliasprüflücke und veraltete Webmetadaten mit separater Reparatur und Regressionen |

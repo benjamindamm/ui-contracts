@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "library": "shadcn",
+  "result": "PASS_LIMITED",
+  "registered": 69,
+  "physical": 69,
+  "complete": 69,
+  "draft": 0,
+  "openCriteria": 0,
+  "newLiveBrowserRun": false,
+  "originalLibrary": {
+    "filesCompared": 9319,
+    "allOriginalLibraryFilesByteIdentical": true,
+    "noOriginalLibraryReceiptsOverwritten": true
+  },
+  "checks": [
+    {
+      "receipt": "completion-audit.json",
+      "sha256": "a3d5d1b4c01e5b02a65a05713e83fb68898076d7ba0b003b768004f89e109c10",
+      "counts": {
+        "families": 69,
+        "complete": 69,
+        "draft": 0,
+        "openCriteria": 0,
+        "frozenSourceFiles": 4472,
+        "installedRuntimeFilesCompared": 4248,
+        "compiledSourceInputs": 62,
+        "compiledOutputs": 62,
+        "currentProtocolHashesCompared": 69,
+        "publicExportClassifications": 432
+      },
+      "errors": []
+    },
+    {
+      "receipt": "semantic-final-acceptance.json",
+      "sha256": "58c2599ef48c6a7ad9cf4cd927f0162b137d23b0fe117005c7883b313ca6ac1b",
+      "counts": {
+        "families": 69,
+        "complete": 69,
+        "freshRuntimeFamilies": 69,
+        "sourceCouplingFindings": 0,
+        "parts": 580,
+        "canonicalFixtures": 540,
+        "currentRuntimeInputHashes": 893
+      },
+      "errors": []
+    }
+  ],
+  "executions": [
+    {
+      "command": [
+        "node",
+        "tools/shadcn/check-reference.mjs"
+      ],
+      "exit": 0,
+      "scope": "Isolated library snapshot without 16 obsolete scripts; original library receipts preserved"
+    },
+    {
+      "command": [
+        "/Users/kcnpxcp/Dev/GitHub/ui-contracts/tools/validation/.venv/bin/python",
+        "tools/shadcn/audit-completion.py"
+      ],
+      "exit": 0,
+      "scope": "Isolated library snapshot without 16 obsolete scripts; original library receipts preserved"
+    }
+  ],
+  "limits": [
+    "Existing browser receipts and their binding to current inputs verified; no live browser replay on this date.",
+    "Existing pinned dependencies reused, not a fresh dependency installation.",
+    "Complete applies to semantic-component/1 and its declared cases, not all runtime combinations or assistive technologies."
+  ]
+}

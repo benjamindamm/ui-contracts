@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "findings": [
+    {
+      "id": "ORG-01",
+      "status": "fixed",
+      "result": "Read-only index discovery independent of optional archive; explicit restore remains required for original evidence"
+    },
+    {
+      "id": "ORG-02",
+      "status": "fixed",
+      "result": "Anchor-aware guard and focused entrypoint within unchanged budget; rules preserved"
+    },
+    {
+      "id": "ORG-03",
+      "status": "updated",
+      "result": "Current STATUS/TASKS/index/chronology, old task plan preserved with adapted links"
+    },
+    {
+      "id": "ORG-04",
+      "status": "catalogued-no-physical-migration",
+      "result": "Ten provenance/history entries, read-only discovery, raw evidence opt-in"
+    },
+    {
+      "id": "ORG-05",
+      "status": "mitigated",
+      "result": "Leading sources vs provenance documented; default raw-inventory search reduced, no data relocation or manifest invalidation"
+    },
+    {
+      "id": "ORG-06",
+      "status": "usefulness-based-cleanup",
+      "result": "36 files / 9203506 bytes removed; 22 exact replacements retained, 14 superseded details retired with original summary"
+    },
+    {
+      "id": "ORG-07",
+      "status": "updated",
+      "result": "Tool catalogue, subentrypoints and migration/authoring/read-only lifecycle distinctions"
+    },
+    {
+      "id": "ORG-08",
+      "status": "partially-mitigated",
+      "result": "106/184 old link occurrences located as navigation candidates; 78 require original context; no raw byte rewriting"
+    },
+    {
+      "id": "ORG-09",
+      "status": "retained-by-design",
+      "result": "Ignored local caches/exports and active app work preserved; cleanup requires regeneration/delivery ownership check"
+    }
+  ],
+  "remaining": [
+    "78 historical links not re-linked; revisit only for a useful research question, not a normal-use gate",
+    "Local cache deletion intentionally not performed",
+    "Cloud archive prerequisites still require supplied local evidence",
+    "No complete reconstruction promise for retired preliminary snapshots"
+  ],
+  "release": false
+}

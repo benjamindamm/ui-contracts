@@ -7,8 +7,9 @@ class ContextTests(unittest.TestCase):
   self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.repo=Path(self.tmp.name);self.skill=self.repo/'skills/ui-contracts';shutil.copytree(ROOT/'skills/ui-contracts',self.skill,ignore=shutil.ignore_patterns('__pycache__'))
   for n in ['AGENTS.md','CLAUDE.md','GEMINI.md']:shutil.copy2(ROOT/n,self.repo/n)
   # Targets of shared AGENTS links, without loading their file bodies into any model.
-  for n in ['docs/README.md','libraries/README.md','docs/research/DOCUMENT-INDEX.md','docs/research/analyses/INITIAL-CONTEXT/ENTRYPOINTS.md']:
+  for n in ['docs/README.md','libraries/README.md','docs/research/DOCUMENT-INDEX.md','docs/research/analyses/INITIAL-CONTEXT/ENTRYPOINTS.md','apps/AGENTS.md','archives/RETENTION.md']:
    p=self.repo/n;p.parent.mkdir(parents=True,exist_ok=True);p.touch()
+  (self.repo/'libraries/README.md').write_text('## Komponentenordner\n')
  def test_current_compact_routes_pass(self):self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'PASS_LIMITED')
  def test_growing_core_is_detected(self):
   p=self.skill/'SKILL.md';p.write_text(p.read_text()+'\n'+'x'*3201);self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
@@ -18,4 +19,27 @@ class ContextTests(unittest.TestCase):
   p=self.skill/'SKILL.md';p.write_text(p.read_text()+'\n@references/workflow.md\n');self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
  def test_inflated_assigned_role_is_detected(self):
   p=self.skill/'references/roles/builder.md';p.write_text('x'*3501);self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
+ def test_valid_fragment_is_not_treated_as_a_file(self):
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'PASS_LIMITED')
+ def test_missing_fragment_is_detected(self):
+  (self.repo/'libraries/README.md').write_text('## Andere Struktur\n')
+  r=guard.inspect(self.repo,self.skill)
+  self.assertTrue(any('missing anchor:' in e for e in r['errors']))
+ def test_heading_in_code_block_does_not_create_an_anchor(self):
+  (self.repo/'libraries/README.md').write_text('```md\n## Komponentenordner\n```\n')
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
+ def test_valid_file_fragment_and_explicit_id(self):
+  (self.repo/'libraries/README.md').write_text('<a id="komponentenordner"></a>\n')
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'PASS_LIMITED')
+ def test_html_id_inside_code_block_is_not_an_anchor(self):
+  (self.repo/'libraries/README.md').write_text('```html\n<a id="komponentenordner"></a>\n```\n')
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
+ def test_missing_file_still_fails(self):
+  (self.repo/'libraries/README.md').unlink()
+  r=guard.inspect(self.repo,self.skill)
+  self.assertTrue(any('missing target:' in e for e in r['errors']))
+ def test_duplicate_heading_fragment_is_detected(self):
+  (self.repo/'libraries/README.md').write_text('## Komponentenordner\n## Komponentenordner\n')
+  p=self.repo/'AGENTS.md';p.write_text(p.read_text().replace('#komponentenordner)','#komponentenordner-1)'))
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'PASS_LIMITED')
 if __name__=='__main__':unittest.main()

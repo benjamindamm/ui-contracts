@@ -1,0 +1,155 @@
+{
+  "format": "ui-contracts-archive-catalog/1",
+  "entries": [
+    {
+      "id": "candidate-experiments",
+      "kind": "historical-experiments",
+      "paths": [
+        "docs/research/experiments"
+      ],
+      "entry": "docs/research/experiments/INDEX.md",
+      "storage": "tracked-frozen",
+      "load": "Only the selected experiment and needed source evidence",
+      "migration": "Keep logical paths and hash bindings until a tested restore mapping exists"
+    },
+    {
+      "id": "analysis-records",
+      "kind": "dated-analysis-and-review",
+      "paths": [
+        "docs/research/analyses"
+      ],
+      "entry": "docs/research/DOCUMENT-INDEX.md",
+      "storage": "tracked-mixed",
+      "load": "Read the selected short report; raw evidence/before/preflight are opt-in",
+      "migration": "Do not treat every analysis as a completed agent run"
+    },
+    {
+      "id": "ux-studies",
+      "kind": "controlled-studies-and-protocols",
+      "paths": [
+        "docs/research/studies"
+      ],
+      "entry": "docs/research/STUDIES.md",
+      "storage": "tracked-frozen",
+      "load": "Choose study first; then protocol, inputs and original outputs as needed",
+      "migration": "Preserve study criteria and input/output bytes"
+    },
+    {
+      "id": "frozen-libraries",
+      "kind": "immutable-definition-snapshots",
+      "paths": [
+        "docs/libraries/frozen"
+      ],
+      "entry": "docs/libraries/MIGRATION.md",
+      "storage": "tracked-frozen",
+      "load": "Only for an explicitly pinned historical revision",
+      "migration": "Not a second editable library; no deduplication by filename"
+    },
+    {
+      "id": "autocomplete-runs",
+      "kind": "historical-design-runs",
+      "paths": [
+        "examples/autocomplete/reproducibility"
+      ],
+      "entry": "docs/research/STUDIES.md",
+      "storage": "tracked-frozen",
+      "load": "Select one run and its recorded toolchain",
+      "migration": "Retain tool locators or use verified restore before relocation"
+    },
+    {
+      "id": "ip01-web-evidence",
+      "kind": "historical-validator-evidence",
+      "paths": [
+        "tools/validation/evidence"
+      ],
+      "entry": "tools/validation/README.md",
+      "storage": "tracked-frozen",
+      "load": "Dated IP01 evidence, not fresh browser approval",
+      "migration": "Current scripts/manifests still depend on these paths"
+    },
+    {
+      "id": "agent-runs",
+      "kind": "historical-agent-runs",
+      "paths": [
+        "docs/research/runs"
+      ],
+      "entry": "docs/research/runs/README.md",
+      "storage": "metadata-in-git-zips-local",
+      "load": "Short report first; only selected archive members",
+      "migration": "Archive paths/checksums are in archives/local-evidence.json"
+    },
+    {
+      "id": "shadcn-source-history",
+      "kind": "original-source-and-history-archive",
+      "paths": [
+        "archives/shadcn/evidence.json"
+      ],
+      "entry": "archives/README.md",
+      "storage": "metadata-in-git-zips-local",
+      "load": "Explicit local restore when original sources or historical replay are required",
+      "migration": "Normal library discovery must not require or restore this archive"
+    },
+    {
+      "id": "shadcn-figma-provenance",
+      "kind": "current-provenance-not-leading-contract",
+      "paths": [
+        "libraries/shadcn/figma",
+        "libraries/shadcn/components/*/figma"
+      ],
+      "entry": "libraries/shadcn/README.md",
+      "storage": "tracked-provenance",
+      "load": "Component traceability first; no blanket inventory read",
+      "migration": "Do not relocate while current audits/exporters bind these paths"
+    },
+    {
+      "id": "planning-history",
+      "kind": "historical-task-plans",
+      "paths": [
+        "docs/research/archive"
+      ],
+      "entry": "docs/research/archive/README.md",
+      "storage": "tracked-history",
+      "load": "Current tasks are in TASKS.md; old counters are not current work",
+      "migration": "Links may be adapted in non-frozen planning documents with provenance"
+    },
+    {
+      "id": "web-runtime-retention",
+      "kind": "primary-evidence-with-compacted-intermediates",
+      "paths": [
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31"
+      ],
+      "entry": "docs/research/analyses/WEB-RUNTIME-2026-10-31/RETENTION-2026-12-02.md",
+      "storage": "primary-evidence-kept-intermediates-compacted",
+      "load": "Read retention notice and final result; do not assume every preflight is a standalone replay",
+      "migration": "Replacement hashes and consciously retired detail outputs are recorded in archives/retention.json"
+    }
+  ],
+  "historicalContexts": [
+    {
+      "prefix": "docs/libraries/frozen/example-active-ux-03",
+      "originalPrefix": "libraries/example"
+    },
+    {
+      "prefix": "docs/libraries/frozen/example-selection-01",
+      "originalPrefix": "libraries/example"
+    },
+    {
+      "prefix": "docs/libraries/frozen/example-v1",
+      "originalPrefix": "components"
+    },
+    {
+      "prefix": "docs/research/analyses/AGENT-WORKFLOW-2026-10-31/before",
+      "originalPrefix": ""
+    }
+  ],
+  "legacySourcePrefixes": {
+    "components/": "docs/libraries/frozen/example-v1/"
+  },
+  "resolutionScope": "Navigation only; source revision and hash must be checked before using a rule",
+  "legacySourceContexts": [
+    "docs/research/",
+    "docs/libraries/frozen/",
+    "examples/autocomplete/reproducibility/"
+  ],
+  "retentionManifest": "archives/retention.json"
+}

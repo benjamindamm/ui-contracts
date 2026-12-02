@@ -141,3 +141,7 @@ Aus Design/Code gewonnene Teildefinitionen können fehlende Domänen zunächst a
 Eine ausdrücklich migrierte Bibliothek kann im Index `componentConvention: "semantic-component/1"` festlegen. Der normale Komponentencheck verlangt diese Deklaration für jede Komponente mit Status `complete`; Weglassen der Komponenten-Deklaration umgeht die semantischen Teil-/Fixture-/Tokenprüfungen dann nicht. Noch nicht migrierte Komponenten dürfen weiterhin Draft bleiben. Historische Bibliotheken ohne diese Festlegung behalten ihren bisherigen begrenzten Prüfumfang.
 
 Bei wiederholten Teilen kann ein modellierter `steps`-Eintrag mit `index` einen konkreten, nullbasierten Treffer der stabilen Teilbindung wählen. Nicht vorhandene oder nicht ganzzahlige Indizes und Fokus auf `hidden`-Elementen bzw. ihren Nachfahren sind Fehler. Dies modelliert die Fixture-Struktur; tatsächliche Browserbedienung bleibt ein eigener Nachweis.
+
+## Quellen und Herkunft gezielt laden
+
+`manage.py list/show` liest nur Bibliotheksindizes und benötigt kein Archiv. Originalquellen und historische ZIP-Belege werden ausschließlich bei tatsächlichem Bedarf explizit bereitgestellt; [Archivkatalog](../archives/CATALOG.md). Für normale Autorenarbeit zuerst Komponentenvertrag, führende Domänen und nötige gemeinsame Tokens lesen. Große Figma-/Upstream-Inventare sind Herkunftsbelege, keine pauschale Startlektüre. Vor einer Quellenprüfung oder einem vollständigen Export den benötigten lokalen Quellenumfang ausdrücklich festlegen.

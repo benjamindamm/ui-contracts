@@ -1,0 +1,592 @@
+{
+  "head": "9a7abd5119f04ae9a91b888eaacf9373b6de6f30",
+  "tracked": 4908,
+  "untracked": 30,
+  "existingFiles": 4938,
+  "fileBytes": 155492668,
+  "trackedBytes": 155351722,
+  "markdownLinksChecked": 5062,
+  "missingTargets": 184,
+  "directories": {
+    ".github": {
+      "files": 2,
+      "bytes": 1533
+    },
+    ".github/workflows": {
+      "files": 2,
+      "bytes": 1533
+    },
+    "apps": {
+      "files": 253,
+      "bytes": 4858100
+    },
+    "apps/android-test-host": {
+      "files": 6,
+      "bytes": 16406
+    },
+    "apps/android-test-host/cases": {
+      "files": 2,
+      "bytes": 11544
+    },
+    "apps/angular-starter": {
+      "files": 11,
+      "bytes": 214448
+    },
+    "apps/angular-starter/src": {
+      "files": 4,
+      "bytes": 2065
+    },
+    "apps/html-smoke": {
+      "files": 3,
+      "bytes": 1236
+    },
+    "apps/ios-test-host": {
+      "files": 4,
+      "bytes": 8724
+    },
+    "apps/ios-test-host/cases": {
+      "files": 1,
+      "bytes": 5102
+    },
+    "apps/shadcn-react": {
+      "files": 20,
+      "bytes": 223076
+    },
+    "apps/shadcn-react/src": {
+      "files": 7,
+      "bytes": 17658
+    },
+    "apps/shadcn-reference-lab": {
+      "files": 112,
+      "bytes": 516515
+    },
+    "apps/shadcn-reference-lab/src": {
+      "files": 93,
+      "bytes": 367725
+    },
+    "apps/shadcn-reference-lab/tests": {
+      "files": 13,
+      "bytes": 51714
+    },
+    "apps/workshop-pilot": {
+      "files": 95,
+      "bytes": 3874126
+    },
+    "apps/workshop-pilot/examples": {
+      "files": 22,
+      "bytes": 83869
+    },
+    "apps/workshop-pilot/pilot": {
+      "files": 37,
+      "bytes": 420153
+    },
+    "apps/workshop-pilot/public": {
+      "files": 14,
+      "bytes": 2955409
+    },
+    "apps/workshop-pilot/scripts": {
+      "files": 1,
+      "bytes": 3330
+    },
+    "apps/workshop-pilot/src": {
+      "files": 14,
+      "bytes": 79695
+    },
+    "archives": {
+      "files": 4,
+      "bytes": 6073
+    },
+    "archives/shadcn": {
+      "files": 1,
+      "bytes": 183
+    },
+    "docs": {
+      "files": 2643,
+      "bytes": 54555610
+    },
+    "docs/fonts": {
+      "files": 6,
+      "bytes": 306895
+    },
+    "docs/libraries": {
+      "files": 138,
+      "bytes": 2370233
+    },
+    "docs/libraries/frozen": {
+      "files": 133,
+      "bytes": 2346527
+    },
+    "docs/research": {
+      "files": 2484,
+      "bytes": 51726650
+    },
+    "docs/research/analyses": {
+      "files": 632,
+      "bytes": 31766465
+    },
+    "docs/research/archive": {
+      "files": 12,
+      "bytes": 149749
+    },
+    "docs/research/decisions": {
+      "files": 3,
+      "bytes": 14686
+    },
+    "docs/research/experiments": {
+      "files": 1437,
+      "bytes": 12983105
+    },
+    "docs/research/maintenance": {
+      "files": 1,
+      "bytes": 4821
+    },
+    "docs/research/protocols": {
+      "files": 2,
+      "bytes": 19943
+    },
+    "docs/research/runs": {
+      "files": 25,
+      "bytes": 386958
+    },
+    "docs/research/studies": {
+      "files": 337,
+      "bytes": 4680452
+    },
+    "docs/skills": {
+      "files": 7,
+      "bytes": 89012
+    },
+    "docs/ux": {
+      "files": 2,
+      "bytes": 7226
+    },
+    "docs/validation": {
+      "files": 1,
+      "bytes": 5321
+    },
+    "examples": {
+      "files": 190,
+      "bytes": 10071708
+    },
+    "examples/autocomplete": {
+      "files": 175,
+      "bytes": 9867185
+    },
+    "examples/autocomplete/output": {
+      "files": 19,
+      "bytes": 843650
+    },
+    "examples/autocomplete/reproducibility": {
+      "files": 146,
+      "bytes": 8896989
+    },
+    "examples/autocomplete/review": {
+      "files": 7,
+      "bytes": 118117
+    },
+    "examples/charts": {
+      "files": 8,
+      "bytes": 132399
+    },
+    "examples/charts/pie-chart": {
+      "files": 8,
+      "bytes": 132399
+    },
+    "examples/fonts": {
+      "files": 7,
+      "bytes": 72124
+    },
+    "examples/fonts/example": {
+      "files": 7,
+      "bytes": 72124
+    },
+    "libraries": {
+      "files": 1342,
+      "bytes": 71764038
+    },
+    "libraries/example": {
+      "files": 59,
+      "bytes": 1162671
+    },
+    "libraries/example/assets": {
+      "files": 5,
+      "bytes": 1062556
+    },
+    "libraries/example/components": {
+      "files": 47,
+      "bytes": 72645
+    },
+    "libraries/shadcn": {
+      "files": 1281,
+      "bytes": 70582671
+    },
+    "libraries/shadcn/assets": {
+      "files": 18,
+      "bytes": 4403833
+    },
+    "libraries/shadcn/components": {
+      "files": 1104,
+      "bytes": 49763975
+    },
+    "libraries/shadcn/figma": {
+      "files": 11,
+      "bytes": 10699651
+    },
+    "libraries/shadcn/patterns": {
+      "files": 8,
+      "bytes": 349508
+    },
+    "libraries/shadcn/sources": {
+      "files": 4,
+      "bytes": 1333701
+    },
+    "libraries/shadcn/validation": {
+      "files": 130,
+      "bytes": 3804101
+    },
+    "skills": {
+      "files": 24,
+      "bytes": 96707
+    },
+    "skills/ui-contracts": {
+      "files": 24,
+      "bytes": 96707
+    },
+    "skills/ui-contracts/agents": {
+      "files": 1,
+      "bytes": 254
+    },
+    "skills/ui-contracts/assets": {
+      "files": 2,
+      "bytes": 1382
+    },
+    "skills/ui-contracts/references": {
+      "files": 18,
+      "bytes": 62281
+    },
+    "skills/ui-contracts/scripts": {
+      "files": 2,
+      "bytes": 29566
+    },
+    "tools": {
+      "files": 473,
+      "bytes": 14097156
+    },
+    "tools/charts": {
+      "files": 6,
+      "bytes": 19871
+    },
+    "tools/completeness": {
+      "files": 22,
+      "bytes": 76497
+    },
+    "tools/completeness/examples": {
+      "files": 17,
+      "bytes": 17297
+    },
+    "tools/design-review": {
+      "files": 7,
+      "bytes": 33573
+    },
+    "tools/figma-reader": {
+      "files": 11,
+      "bytes": 106848
+    },
+    "tools/fonts": {
+      "files": 4,
+      "bytes": 22413
+    },
+    "tools/libraries": {
+      "files": 18,
+      "bytes": 145179
+    },
+    "tools/libraries/schemas": {
+      "files": 2,
+      "bytes": 3476
+    },
+    "tools/openpencil": {
+      "files": 21,
+      "bytes": 201364
+    },
+    "tools/openpencil/templates": {
+      "files": 1,
+      "bytes": 607
+    },
+    "tools/research": {
+      "files": 6,
+      "bytes": 16595
+    },
+    "tools/shadcn": {
+      "files": 102,
+      "bytes": 1244258
+    },
+    "tools/skill-tests": {
+      "files": 20,
+      "bytes": 640267
+    },
+    "tools/skill-tests/ui-contracts": {
+      "files": 20,
+      "bytes": 640267
+    },
+    "tools/ux": {
+      "files": 17,
+      "bytes": 109407
+    },
+    "tools/ux/contexts": {
+      "files": 2,
+      "bytes": 6209
+    },
+    "tools/validation": {
+      "files": 218,
+      "bytes": 11418630
+    },
+    "tools/validation/browser": {
+      "files": 7,
+      "bytes": 27478
+    },
+    "tools/validation/evidence": {
+      "files": 184,
+      "bytes": 11165680
+    },
+    "tools/validation/schemas": {
+      "files": 10,
+      "bytes": 98951
+    },
+    "tools/web": {
+      "files": 18,
+      "bytes": 51145
+    },
+    "tools/web/browseros": {
+      "files": 6,
+      "bytes": 5632
+    }
+  },
+  "duplicateGroupsOver1KiB": 134,
+  "redundantBytesOver1KiB": 20679752,
+  "largestFiles": [
+    {
+      "path": "libraries/shadcn/figma/source-inventory.json",
+      "bytes": 3759160
+    },
+    {
+      "path": "libraries/shadcn/figma/existing-family-supplements/button.json",
+      "bytes": 3164265
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/scxml.js",
+      "bytes": 2883362
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/scxml.js",
+      "bytes": 2883362
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/scxml.js",
+      "bytes": 2883362
+    },
+    {
+      "path": "libraries/shadcn/components/button-group/figma/figma-observations.json",
+      "bytes": 2105981
+    },
+    {
+      "path": "libraries/shadcn/components/attachment/attachment.fig",
+      "bytes": 1999211
+    },
+    {
+      "path": "libraries/shadcn/figma/token-observations.json",
+      "bytes": 1870358
+    },
+    {
+      "path": "docs/research/experiments/2026-10-25/openpencil-projection-origin/tool-inventory.json",
+      "bytes": 1572532
+    },
+    {
+      "path": "libraries/shadcn/components/toggle-group/figma/figma-observations.json",
+      "bytes": 1466198
+    },
+    {
+      "path": "docs/research/experiments/2026-10-25/zag-ark-references/tool-inventory.json",
+      "bytes": 1283687
+    },
+    {
+      "path": "libraries/shadcn/sources/manifest.json",
+      "bytes": 1149118
+    },
+    {
+      "path": "libraries/shadcn/components/message/message.fig",
+      "bytes": 1127859
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/clean-sealed-suites/static-countercases.json",
+      "bytes": 1080555
+    },
+    {
+      "path": "docs/research/analyses/AGENT-WORKFLOW-2026-10-31/evidence/regressions/static-countercases.json",
+      "bytes": 1080545
+    },
+    {
+      "path": "docs/research/analyses/INDEPENDENT-AUDIT-FIXES-2026-10-31/tests/static-countercases.json",
+      "bytes": 1080545
+    },
+    {
+      "path": "docs/research/analyses/REVERSE-COVERAGE-2026-11-06/tests/static-countercases.json",
+      "bytes": 1080545
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/complete-suites/static-countercases.json",
+      "bytes": 1080545
+    }
+  ],
+  "duplicateExamples": [
+    {
+      "sha256": "2bba0e29892550ac1790fdd3a8cf1103aaa1b2c1f4f0111734e35c53e56ee8aa",
+      "bytesEach": 2883362,
+      "copies": 3,
+      "redundantBytes": 5766724,
+      "paths": [
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/scxml.js",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/scxml.js",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/scxml.js"
+      ]
+    },
+    {
+      "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "bytesEach": 420428,
+      "copies": 8,
+      "redundantBytes": 2942996,
+      "paths": [
+        "docs/libraries/frozen/example-active-ux-03/assets/fonts/Inter-Bold.ttf",
+        "docs/libraries/frozen/example-selection-01/assets/fonts/Inter-Bold.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Bold.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Bold.ttf",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-01/prior-library/libraries/example/assets/fonts/Inter-Bold.ttf",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/candidate-library/libraries/example/assets/fonts/Inter-Bold.ttf",
+        "libraries/example/assets/fonts/Inter-Bold.ttf"
+      ]
+    },
+    {
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "bytesEach": 411640,
+      "copies": 8,
+      "redundantBytes": 2881480,
+      "paths": [
+        "docs/libraries/frozen/example-active-ux-03/assets/fonts/Inter-Regular.ttf",
+        "docs/libraries/frozen/example-selection-01/assets/fonts/Inter-Regular.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Regular.ttf",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Regular.ttf",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-01/prior-library/libraries/example/assets/fonts/Inter-Regular.ttf",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/candidate-library/libraries/example/assets/fonts/Inter-Regular.ttf",
+        "libraries/example/assets/fonts/Inter-Regular.ttf"
+      ]
+    },
+    {
+      "sha256": "4349aea0b05f9d6860d70445186e63928a809ce6c032c6ed584a1eb657e3fcc2",
+      "bytesEach": 617937,
+      "copies": 3,
+      "redundantBytes": 1235874,
+      "paths": [
+        "tools/validation/evidence/browser-2026-10-26-run01/host/vendor/scxml.js",
+        "tools/validation/evidence/browser-2026-10-26-run02/host/vendor/scxml.js",
+        "tools/validation/evidence/browser-2026-10-26-run03/host/vendor/scxml.js"
+      ]
+    },
+    {
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea",
+      "bytesEach": 114840,
+      "copies": 9,
+      "redundantBytes": 918720,
+      "paths": [
+        "docs/libraries/frozen/example-active-ux-03/assets/fonts/Inter-Bold.woff2",
+        "docs/libraries/frozen/example-selection-01/assets/fonts/Inter-Bold.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Bold.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Bold.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-01/prior-library/libraries/example/assets/fonts/Inter-Bold.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/candidate-library/libraries/example/assets/fonts/Inter-Bold.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/outputs/a/Inter-Bold.woff2",
+        "libraries/example/assets/fonts/Inter-Bold.woff2"
+      ]
+    },
+    {
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "bytesEach": 111268,
+      "copies": 9,
+      "redundantBytes": 890144,
+      "paths": [
+        "docs/libraries/frozen/example-active-ux-03/assets/fonts/Inter-Regular.woff2",
+        "docs/libraries/frozen/example-selection-01/assets/fonts/Inter-Regular.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Regular.woff2",
+        "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Regular.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-01/prior-library/libraries/example/assets/fonts/Inter-Regular.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/candidate-library/libraries/example/assets/fonts/Inter-Regular.woff2",
+        "docs/research/studies/UX-RULES-01/studies/SELECTION-02/outputs/a/Inter-Regular.woff2",
+        "libraries/example/assets/fonts/Inter-Regular.woff2"
+      ]
+    }
+  ],
+  "missingLinkExamples": [
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/README.md",
+      "ref": "../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/README.md",
+      "ref": "../../tools/ux/README.md",
+      "target": "docs/libraries/tools/ux/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/README.md",
+      "ref": "../../docs/ux/AUTOCOMPLETE.md",
+      "target": "docs/libraries/docs/ux/AUTOCOMPLETE.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/README.md",
+      "ref": "../../docs/research/analyses/ACTIVE-UX-2026-10-31/README.md",
+      "target": "docs/libraries/docs/research/analyses/ACTIVE-UX-2026-10-31/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/components/autocomplete/README.md",
+      "ref": "../../../../docs/ux/AUTOCOMPLETE.md",
+      "target": "docs/libraries/docs/ux/AUTOCOMPLETE.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/components/input/README.md",
+      "ref": "../../../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/components/select-with-search/README.md",
+      "ref": "../../../../docs/ux/AUTOCOMPLETE.md",
+      "target": "docs/libraries/docs/ux/AUTOCOMPLETE.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/components/select-with-search/README.md",
+      "ref": "../../../../tools/ux/README.md",
+      "target": "docs/libraries/tools/ux/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-active-ux-03/components/select/README.md",
+      "ref": "../../../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-selection-01/README.md",
+      "ref": "../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-selection-01/components/input/README.md",
+      "ref": "../../../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    },
+    {
+      "from": "docs/libraries/frozen/example-selection-01/components/select/README.md",
+      "ref": "../../../../docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md",
+      "target": "docs/libraries/docs/research/studies/UX-RULES-01/studies/SELECTION-01/README.md"
+    }
+  ]
+}

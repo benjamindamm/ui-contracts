@@ -1,6 +1,6 @@
 # Entwicklung des Frameworks
 
-**Stand: 31. Oktober 2026.** [Aktuelle Arbeitswege](README.md) · [Frameworkstand](STATUS.md). Die Entwicklungsschritte erklären die Herkunft; normale Aufträge müssen diese Geschichte nicht vorher lesen.
+**Stand: 2. Dezember 2026.** [Aktuelle Arbeitswege](README.md) · [Frameworkstand](STATUS.md). Die Entwicklungsschritte erklären die Herkunft; normale Aufträge müssen diese Geschichte nicht vorher lesen.
 
 Seit **Oktober 2026** wächst UI Contracts von der Standardsuche zu einem erprobbaren Arbeitsablauf. Die Schritte bauen aufeinander auf; jeder Nachweis hat seinen eigenen begrenzten Umfang.
 
@@ -17,3 +17,8 @@ Zwei [Originalklärungen zu Google DESIGN.md und OpenUI](../docs/research/OPEN-Q
 
 
 8. **Handlungsessenz vor Detailwissen.** [Paket 4](research/analyses/AGENT-WORKFLOW-2026-10-31/README.md) konsolidiert die neueren UX-Aufträge mit dem bestehenden Übergabevertrag und verkürzt den Skillkern. Ein abschliessender Abdeckungsplan verbindet die Teilprüfungen. [RD-002](research/decisions/RD-002-AGENT-WORKFLOW-SCOPE.md) hält Modellvergleiche als optionale Forschung fest.
+
+9. **Vorhandenes zurückführen, Lücken sichtbar halten.** [Rückwege und Coverage](research/decisions/RD-003-REVERSE-COVERAGE.md) trennen Design-/Codebeobachtung, belegte Regel und unbekannte Entscheidung. Später ergänzt die verbindliche [Komponentenstruktur](../libraries/README.md#komponentenordner) semantische Teile und Fixtures.
+10. **Weitere Ziele und Bibliotheken erproben.** Der [native Autocomplete-Pilot](research/analyses/AUTOCOMPLETE-NATIVE-2026-11-11/README.md) und die [69-Familien-Shadcn-Referenz](../libraries/shadcn/COMPLETION.md) erweitern den dokumentierten Umfang. Ihre Grenzen bleiben getrennt; die Chronik ist kein neuer Prüflauf.
+11. **Gemeinsame Workshops ausprobieren.** Die [Agentenruns vom November](research/runs/README.md) und das [Workbench-Konzept](WORKBENCH-CONCEPT.md) untersuchen das Zusammenwirken von Fachbereich, Design und Entwicklung. Die aktuelle App wird weiterentwickelt.
+12. **Aktive Arbeit und Archive ordnen.** Seit dem 2. Dezember liegen ZIP-Nutzdaten vorerst nur lokal. Ein [Bestandskatalog](../archives/CATALOG.md), lesende Bibliotheksentdeckung und gezielte historische Navigation halten die Nachweise erreichbar, ohne sie in jeden Einstieg zu laden.

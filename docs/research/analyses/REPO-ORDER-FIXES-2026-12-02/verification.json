@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "baselineHead": "9a7abd5119f04ae9a91b888eaacf9373b6de6f30",
+  "commonSuites": {
+    "count": 14,
+    "overall": "PASS_LIMITED",
+    "scope": "unit-only before final retention extension; latest targeted cases checked afterward"
+  },
+  "finalFocused": {
+    "researchPolicyCatalogTests": 23,
+    "contextTests": 12,
+    "libraryRegressionTests": 118
+  },
+  "entrypoints": {
+    "agentsCharacters": 1785,
+    "agentsBudget": 1800,
+    "coreCharacters": 3174,
+    "coreBudget": 3200
+  },
+  "retention": {
+    "filesRemoved": 36,
+    "bytesRemoved": 9203506,
+    "identicalReplacements": 22,
+    "summaryOnlyFiles": 14,
+    "originalOutcomeInventoriesNotRewritten": true
+  },
+  "preservation": {
+    "pendingAppAndRootReadmeUnchanged": true,
+    "activeLibraryDefinitionsUnchanged": true,
+    "allDeletedPathsMatchDeclaredRetention": true,
+    "otherExistingFilesChanged": [
+      "AGENTS.md",
+      "TASKS.md",
+      "archives/README.md",
+      "docs/EVOLUTION.md",
+      "docs/README.md",
+      "docs/STATUS.md",
+      "docs/research/DOCUMENT-INDEX.md",
+      "docs/research/README.md",
+      "docs/research/archive/README.md",
+      "docs/skills/ISSUES.md",
+      "libraries/README.md",
+      "tools/libraries/manage.py",
+      "tools/libraries/test_libraries.py",
+      "tools/shadcn/README.md",
+      "tools/skill-tests/ui-contracts/check_entrypoints.py",
+      "tools/skill-tests/ui-contracts/test_context.py",
+      "tools/test.py"
+    ]
+  },
+  "localDocLinksChecked": 424,
+  "sourceHashes": {
+    ".ignore": "9b36ce82974cd1f2be79fbc5e2aa47ab27acb63efa37732eb7e8f461b84f34ef",
+    "AGENTS.md": "f1be3bdba11c9c2865dfa2b7c704fe563dbb9e7d373facbcb517efd62eb56218",
+    "TASKS.md": "0e7ccc46966bdc7a917cc959306dfb5e84a484cacb593b3c9c3c73afd2e9a0a2",
+    "archives/CATALOG.md": "e16447aa9a8cd015511e94c95dfbfe74afae13451c9c292b7d17ee16a91280f2",
+    "archives/README.md": "18675843608ecc3f859beef1f3e52e4960d9f197c6439ad916742c10a56b6868",
+    "archives/RETENTION.md": "ff08da1864c9fc90dc1449b30d20191ceb5becda9bfdaa3b4450cdfe741999c1",
+    "archives/catalog.json": "70a2f59999638bdcdf56862cf3befa534378b9ad4c6945043b8ae16f3978edaf",
+    "archives/retention.json": "2f7b1d7e072db997961c5098c15daf2cb533237b4e0ff2389040e93e8794823b",
+    "docs/EVOLUTION.md": "4fd1ba3d4fe167683b2a29e7e83bec05c523e54cb92c3b6a4f269c329d734d56",
+    "docs/README.md": "575db415fea9df8f137f91fa2eca380d831cc34173072d81110c1a8ee5ede098",
+    "docs/STATUS.md": "a79bc1c8c2afe5abf7d4dc799c05d8ced28018d7c21a6c3373aa54c02cb8888e",
+    "docs/research/DOCUMENT-INDEX.md": "e7102c77d587250b2248a53f28cfbc08fdd5f9307ea89d8888f2c6f451798f13",
+    "docs/research/README.md": "eac2de6f57847eabe74f8ccd67d47b21a251289e5cb55dbc52eb8548d5976086",
+    "docs/research/archive/README.md": "9f037ad8c5137f90ad3834487eb0970e3b556cf7a8608ad10fa6320a72bfbd9f",
+    "docs/research/archive/TASKS-PRE-ORDER-2026-12-02.md": "f950a99f8ed9e63c7b5063f86e3ec5405806a9b1c7edfb44250b755c985ed74f",
+    "docs/skills/ISSUES.md": "8a90e36873fdcb872f5cfc2c19bf1ff49af550a6235895eda4d3a24af0bca2fc",
+    "libraries/README.md": "0ab48f906c66e35f4a52b4c3cc3a2ebd46d5f14af1bf9c9c51a28ad997dd81aa",
+    "tools/README.md": "f73711bad967723de41bcb8dbaf1aafcf23fdc8a48aca68f2e1f6aaa7e2545f3",
+    "tools/libraries/README.md": "97e873028c06f8ad797543e942bfc5b42d952c1de6bb38e6cf446d514ac31102",
+    "tools/libraries/manage.py": "33cad920a795cc80d81df6042e3c6c4d4e510fd9724877cd0d96aceeaf414fec",
+    "tools/libraries/test_libraries.py": "b30ddd70d8b899a3e174854765f2f41a066d1c4988ed54ad9eff0ad8d7e02ce4",
+    "tools/research/README.md": "487c4daa77d1644185b0033060cc16afcbe42cd2a819415716c7df41d6881d0e",
+    "tools/research/catalog.py": "171d57401a9cf78fa633796820824d2f7c80f92e7451de26015d748935dd47e3",
+    "tools/research/test_catalog.py": "9aa88113331004e47b7390dba400084986529ff1238b4b3ea7df151847d3435b",
+    "tools/shadcn/README.md": "0db50cef0f4baa7321e67e81beea84d69db77d732e2113a0d6c0a4bfe2f2513a",
+    "tools/skill-tests/README.md": "96e938d26169a32be822864be2b8a4aaae53a888b8e84a0d686b2860ef72c246",
+    "tools/skill-tests/ui-contracts/check_entrypoints.py": "6c0bf2a0d993ff937b397079047a9968aa0f87718d9df93df4ff2a6c1692e51f",
+    "tools/skill-tests/ui-contracts/test_context.py": "f82922e222695b091f176c7038d81fdf88b2eff69e6a348af9be640f03df1e94",
+    "tools/test.py": "019ce34328dd80d823b59411ead04920908cd43e94f4ba9f4285c420df67716c"
+  },
+  "coldDiscovery": {
+    "exit": 0,
+    "overall": "READY",
+    "id": "shadcn",
+    "fixtureFiles": [
+      "archives/shadcn/evidence.json",
+      "libraries/shadcn/library.json"
+    ],
+    "noFilesCreated": true
+  },
+  "historicalNavigation": {
+    "locatedOldOccurrences": 106,
+    "notInferred": 78,
+    "normalUseGate": false
+  },
+  "rawEvidence": {
+    "location": ".runtime/repo-order-fixes-2026-12-02",
+    "storage": "local-only; no repeated full raw report copies in repository"
+  },
+  "notChecked": [
+    "New BrowserOS/Screenreader/Simulator acceptance",
+    "Independent model obedience",
+    "Remote CI status",
+    "All external links and global anchors",
+    "Full replay of retired preliminary snapshots"
+  ],
+  "commitAndPushPerformed": false
+}

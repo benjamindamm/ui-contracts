@@ -1,0 +1,461 @@
+{
+  "format": "ui-contracts-retention/1",
+  "date": "2026-12-02",
+  "decision": "User requested usefulness-based retention, not complete derivation from every historic intermediate state",
+  "retired": [
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/scxml.js",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/scxml.js",
+      "bytes": 2883362,
+      "sha256": "2bba0e29892550ac1790fdd3a8cf1103aaa1b2c1f4f0111734e35c53e56ee8aa",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/polyfill.js",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/polyfill.js",
+      "bytes": 99276,
+      "sha256": "0cfe60c763e1913c287406bb509ffcfe9959794334cfc6c2b9c1c6e97cfc7e4e",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/licenses/babel-polyfill.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/babel-polyfill.txt",
+      "bytes": 1106,
+      "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/licenses/regenerator-runtime.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/regenerator-runtime.txt",
+      "bytes": 1080,
+      "sha256": "51887a3d47051ac2fce1210562e5b9fe0830a8a8fabeb272c2d586eeb18a05fd",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/licenses/core-js.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/core-js.txt",
+      "bytes": 1064,
+      "sha256": "4003e24135fde907d7069bb73aad64092cfe662b26914296f2f7f1e16e1f15a6",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/vendor/licenses/scxml.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/scxml.txt",
+      "bytes": 609,
+      "sha256": "bf86257ee0d1c34ae1c1bd5c8de0c7f241ed43ea0ec2e0d00a6579e87dc31ccb",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Regular.woff2",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.woff2",
+      "bytes": 111268,
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Bold.ttf",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.ttf",
+      "bytes": 420428,
+      "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Regular.ttf",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.ttf",
+      "bytes": 411640,
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/Inter-Bold.woff2",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.woff2",
+      "bytes": 114840,
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-01/sources/assets/fonts/LICENSE.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/LICENSE.txt",
+      "bytes": 4380,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/scxml.js",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/scxml.js",
+      "bytes": 2883362,
+      "sha256": "2bba0e29892550ac1790fdd3a8cf1103aaa1b2c1f4f0111734e35c53e56ee8aa",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/polyfill.js",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/polyfill.js",
+      "bytes": 99276,
+      "sha256": "0cfe60c763e1913c287406bb509ffcfe9959794334cfc6c2b9c1c6e97cfc7e4e",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/licenses/babel-polyfill.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/babel-polyfill.txt",
+      "bytes": 1106,
+      "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/licenses/regenerator-runtime.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/regenerator-runtime.txt",
+      "bytes": 1080,
+      "sha256": "51887a3d47051ac2fce1210562e5b9fe0830a8a8fabeb272c2d586eeb18a05fd",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/licenses/core-js.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/core-js.txt",
+      "bytes": 1064,
+      "sha256": "4003e24135fde907d7069bb73aad64092cfe662b26914296f2f7f1e16e1f15a6",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/vendor/licenses/scxml.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/vendor/licenses/scxml.txt",
+      "bytes": 609,
+      "sha256": "bf86257ee0d1c34ae1c1bd5c8de0c7f241ed43ea0ec2e0d00a6579e87dc31ccb",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Regular.woff2",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.woff2",
+      "bytes": 111268,
+      "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Bold.ttf",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.ttf",
+      "bytes": 420428,
+      "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Regular.ttf",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Regular.ttf",
+      "bytes": 411640,
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/Inter-Bold.woff2",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/Inter-Bold.woff2",
+      "bytes": 114840,
+      "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/browser-05/sources/assets/fonts/LICENSE.txt",
+      "replacement": "docs/research/analyses/WEB-RUNTIME-2026-10-31/evidence/browser/sources/assets/fonts/LICENSE.txt",
+      "bytes": 4380,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "decision": "single-retained-copy",
+      "reason": "Byte-identical dependency/font copy in superseded preliminary snapshot; one complete final snapshot remains"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/01.log",
+      "replacement": null,
+      "bytes": 134,
+      "sha256": "c3c74e649ad3c89eeff7157e70c6d43eda8e4a03c52fd786b0a7bc9c913d4b50",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/02.log",
+      "replacement": null,
+      "bytes": 130,
+      "sha256": "498de41e0e9eafb77b16b483d39515f115fc5e1b70747485aacea6343563c515",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/03.log",
+      "replacement": null,
+      "bytes": 120,
+      "sha256": "2f39d7e51090d3e803ef33327397ec629b35f2d7db146dd2686aabe284621393",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/04.log",
+      "replacement": null,
+      "bytes": 118,
+      "sha256": "ce65385333ad7186df3a94e82af5b3467540e76e40bfdf2fa022b7478250f3ba",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/05.log",
+      "replacement": null,
+      "bytes": 101,
+      "sha256": "199ba496f288116d36c62f29346d4fbf0bd75745a1c893abfcbdaa4c6d5b1033",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/06.log",
+      "replacement": null,
+      "bytes": 2035,
+      "sha256": "b841c5ff7b5aa4f4304e284dd40cc12f1c365df334a524739ba974adda8baf32",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/07.log",
+      "replacement": null,
+      "bytes": 136,
+      "sha256": "0ee358ab54c7f26d3c2cd6a5a0ba0973303cbea981a1501353784a6c68e648a7",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/08.log",
+      "replacement": null,
+      "bytes": 107,
+      "sha256": "f796061d345189362aaaf9cf93f258df25e7c5425f735b4e09aad7502bf52d14",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/09.log",
+      "replacement": null,
+      "bytes": 1163,
+      "sha256": "f9119f26256702f99430fdcc32ebf377e92556fd6d85db34ff44e307442b1ed5",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/10.log",
+      "replacement": null,
+      "bytes": 1480,
+      "sha256": "ab9b8253dd3143d377e0127e2aab88c63d793525c2cd1ac721a96f6e835c81dd",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/11.log",
+      "replacement": null,
+      "bytes": 808,
+      "sha256": "7eeb79daf310592c0d9116dc33ffd3f8743b438da51286a2865270a4e468eb05",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/browser.json",
+      "replacement": null,
+      "bytes": 14009,
+      "sha256": "f9a828465c9be49b73c28c0a6083f9ac4f0a6d3993fce6d583da6858f263a854",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/handoffs.json",
+      "replacement": null,
+      "bytes": 4514,
+      "sha256": "23e8d030f7e17687fa5ddc19c6f09fa26fb859331cca368e752eafe9d900142b",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/static-countercases.json",
+      "replacement": null,
+      "bytes": 1080545,
+      "sha256": "6a361996c31ffc5256afba36eda618b59fa9035f5c91508e2826f3e7ba6d8539",
+      "decision": "summary-only",
+      "reason": "Superseded successful intermediate regression run before source-layout hardening; first failure and final accepted run remain"
+    },
+    {
+      "path": "tools/shadcn/author-charts.py",
+      "sha256": "eaf7c988bff37438e4e966108c1d500f661603e2dd7dcec2cba61a2fc8d6d40d",
+      "bytes": 13233,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-content.py",
+      "sha256": "9182f39d2e63b9bcc044cbb17c1b351e4d95471f3e38277b8508383928ee1070",
+      "bytes": 23234,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-core-controls.py",
+      "sha256": "8198fad45359b486bba651e7b1e4710597482de93d2a1056198553a5d12dce57",
+      "bytes": 17210,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-dates.py",
+      "sha256": "ea391ad8237fda24bb9c0d4860e58ba03811289d68faf045ce1b0afa67f2ac66",
+      "bytes": 10680,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-feedback-content.py",
+      "sha256": "55a1bd3d3b9ec8ac51cfe3f66944c9fe36c2a3cab93143de8d7a04aefb77a701",
+      "bytes": 15330,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-final-compositions.py",
+      "sha256": "0fb47cf548f3f5a9de2fd2c56340a21d34e0b85634ba9bb3ed22e6ddad5f4f34",
+      "bytes": 22558,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-layers.py",
+      "sha256": "905f1e79c740ba8c0bd84cf59b27a33dd6f2bebf05ecf3f046d7601f7e9d69fd",
+      "bytes": 25630,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-menus.py",
+      "sha256": "fcbcf4c56a45c5504ee0a6c2837dfe90118867dc5fc27fa08b81b8b60f0a8be2",
+      "bytes": 18749,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-native-navigation.py",
+      "sha256": "fc302b41989bc32811dfb2a97f404c087f2cadc4f4922522a5cd0d91f5b8d3a3",
+      "bytes": 18280,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-overlays.py",
+      "sha256": "de03688918c89a89267dafe4f7971350b1efc2a4e4a2c4b17757f5b0b2748daa",
+      "bytes": 28685,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-pickers.py",
+      "sha256": "d7591125cd97322692d80bb7488414cd21a250aa53e0a7f31ca38490f9b3d564",
+      "bytes": 24475,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-selection.py",
+      "sha256": "cf3d3af5d2a099026c0844c07cd324a1f0dd682f68fba54a2a2faa870085235e",
+      "bytes": 18869,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/author-utilities.py",
+      "sha256": "22a55fd120625d9889cb7af1f82b0c43b85763cb4ea9d12ade5b5e350610bc68",
+      "bytes": 19582,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/specific.py",
+      "sha256": "6c5bd09bc8d291a465a08678c68dbd5bdad5dc0cdb0e7be93432cc0da3628260",
+      "bytes": 3948,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/migrate-semantic-tokens.py",
+      "sha256": "4d942b65e7af6873ded39352b9364063dc6d8699059daba1aa363a853530cca9",
+      "bytes": 2379,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/shadcn/relocate-semantic-provenance.py",
+      "sha256": "342d2d0038934a76e7c52750b0290727ec8f4dccb1c09e0e7af32e8a5b3968ff",
+      "bytes": 1727,
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "decision": "retired-tool",
+      "reason": "Obsolete non-semantic author generation or completed one-time migration; current reference suite and source/semantic audits pass without these scripts"
+    },
+    {
+      "path": "tools/figma-reader/shadcn-progress.py",
+      "replacement": null,
+      "summary": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "bytes": 6183,
+      "sha256": "7ff0cbaaf113c036eb27c41a7b7ea3260888df8dcbc8ca66bfc7a64030b5718e",
+      "decision": "retired-tool",
+      "reason": "Still-recommended generator demonstrably restores obsolete migration narrative in the current complete library README"
+    }
+  ],
+  "keptSummaries": [
+    {
+      "path": "docs/research/analyses/WEB-RUNTIME-2026-10-31/preflight/runner-before-source-layout/results.json",
+      "sha256": "7e64602a0ea18352a6c00e98c51760d8fffb7f3c1e4790d773504f8e4e559ade"
+    },
+    {
+      "path": "docs/research/analyses/REPO-ORDER-SECOND-PASS-2026-12-02/INDEPENDENT-SHADCN-TOOLS-REVIEW.md",
+      "sha256": "94074ac77d18c39c08642c02787a9f9fa74b5a8d1b4a3aa9d7a85293d3ffbb5d"
+    }
+  ],
+  "scope": "Original manifests remain historical inventories; superseded snapshots are no longer complete standalone replays",
+  "bytesRemoved": 9474258,
+  "filesRemoved": 53
+}

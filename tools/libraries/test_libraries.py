@@ -19,6 +19,36 @@ class LibrariesTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(); self.addCleanup(self.temp.cleanup)
         self.repo = Path(self.temp.name).resolve()
+    def test_index_discovery_does_not_require_local_archive(self):
+        manage.create(self.repo,'shadcn')
+        descriptor=self.repo/'archives/shadcn/evidence.json'
+        descriptor.parent.mkdir(parents=True)
+        descriptor.write_text(json.dumps({'format':'ui-contracts-evidence/1','library':'shadcn','sha256':'0'*64,'files':1}))
+        self.assertEqual(manage.describe(self.repo,'shadcn')['id'],'shadcn')
+        run=subprocess.run(['python3',str(ROOT/'tools/libraries/manage.py'),'--repo',str(self.repo),'list'],capture_output=True,text=True)
+        self.assertEqual(run.returncode,0,run.stdout)
+        self.assertEqual(json.loads(run.stdout)['data'][0]['id'],'shadcn')
+        self.assertFalse((descriptor.parent/'evidence.zip').exists())
+
+    def test_discovery_never_silently_restores_even_if_archive_exists(self):
+        import evidence
+        manage.create(self.repo,'shadcn')
+        source=self.repo/'libraries/shadcn/sources/upstream/LICENSE'
+        source.parent.mkdir(parents=True);source.write_text('original')
+        evidence.pack(self.repo,'shadcn');source.unlink()
+        self.assertEqual(manage.describe(self.repo,'shadcn')['id'],'shadcn')
+        self.assertFalse(source.exists())
+        self.assertEqual(evidence.restore(self.repo,'shadcn')['restored'],1)
+        self.assertEqual(source.read_text(),'original')
+
+    def test_explicit_evidence_restore_still_blocks_missing_bytes(self):
+        import evidence
+        manage.create(self.repo,'shadcn')
+        descriptor=self.repo/'archives/shadcn/evidence.json'
+        descriptor.parent.mkdir(parents=True);descriptor.write_text('{}')
+        with self.assertRaisesRegex(ValueError,'Local evidence ZIP missing'):
+            evidence.restore(self.repo,'shadcn')
+
     def test_empty_library_has_no_example_components_or_tokens(self):
         manage.create(self.repo,'example'); manage.create(self.repo,'my-app','My App')
         self.assertEqual(json.loads((self.repo/'libraries/my-app/library.json').read_text())['components'],{})

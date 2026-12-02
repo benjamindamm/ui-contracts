@@ -1,0 +1,30 @@
+{
+  "overall": "FAIL",
+  "errors": [
+    "AGENTS.md exceeds local startup-file budget",
+    "AGENTS.md missing target: libraries/README.md#komponentenordner"
+  ],
+  "startupFiles": {
+    "AGENTS.md": {
+      "characters": 2361,
+      "utf8Bytes": 2393,
+      "sha256": "f3297558b44dc43b8da0b370e9fa0b8091b77b83d1da8688e83024d2d4fd9b88"
+    },
+    "CLAUDE.md": {
+      "characters": 321,
+      "utf8Bytes": 323,
+      "sha256": "4029ef5de3061c333eb4aeb8c29f859a031755634aa82cc1014d3e3ab76c19d9"
+    },
+    "GEMINI.md": {
+      "characters": 321,
+      "utf8Bytes": 323,
+      "sha256": "489a100d7837f9922d50f39123500c74557ec9182f3550de26e7a27df51c66d7"
+    }
+  },
+  "core": {
+    "characters": 3174,
+    "utf8Bytes": 3224,
+    "sha256": "363717fb522204f5ef136a7d881766d31b1de6d867b32ea486d25ae3edd80df6",
+    "characterBudget": 3200
+  }
+}

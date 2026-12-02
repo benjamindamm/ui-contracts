@@ -1,0 +1,11 @@
+{
+  "scenario": "Index-only discovery with tracked index and archive descriptor, without ignored ZIP",
+  "exit": 2,
+  "stdout": "{\"overall\": \"BLOCKED\", \"release\": false, \"diagnostic\": \"Local evidence ZIP missing; see archives/README.md and tools/research/evidence_policy.py restore\"}\n",
+  "stderr": "",
+  "fixtureFiles": [
+    "libraries/shadcn/library.json",
+    "archives/shadcn/evidence.json"
+  ],
+  "source": "tools/libraries/manage.py"
+}
