@@ -1,0 +1,1117 @@
+{
+  "date": "2026-12-02",
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "families": 69,
+  "pairedPresentationBlocks": 98,
+  "lightBlocks": 98,
+  "darkBlocks": 98,
+  "scope": "All current registered component previews; not a claim that every semantic story has a separate card",
+  "baselineTag": "v0.1.0",
+  "components": {
+    "accordion": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "accordion.fig": "baa59cb18c5ca457ecd5285fade4faf10967cc63ab6ebc5ec36d8f80361e388d",
+        "preview.png": "32df84b988cdfe6cd9e48404408ec48b5248c6a67007e50c7df239957cd8a217"
+      },
+      "pngSize": [
+        2001,
+        3879
+      ],
+      "receiptSha256": "21bd930ab781eca75e45838ab5a8cb00018a0f889b3172e736e17a855ba223ec",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/accordion/preview.png"
+    },
+    "alert": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "alert.fig": "3af99c172785e2e7d871df5d6f896ee0bee90d0b5ad4d8e770d10a70ff8aeaf3",
+        "preview.png": "4e7da57a3cf85fd77cd4a93f1d209def36b19094ed7c8a7f458219b4b49fe322"
+      },
+      "pngSize": [
+        2001,
+        2025
+      ],
+      "receiptSha256": "d27f555d06e3886787f6e893012492ecd31c8d5b6ead22d3b0aa49c9b2561b8b",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/alert/preview.png"
+    },
+    "alert-dialog": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "alert-dialog.fig": "ceda6701832d46f7053906502d0d5ec10d41249ab621c43bcf3677f34431af40",
+        "preview.png": "209a85f4a6856e08044b31df25194b765cb693cc26cd4b3766ea6a5bd314aa5f"
+      },
+      "pngSize": [
+        2001,
+        3476
+      ],
+      "receiptSha256": "d21f0eb71f028df2f634bb18e5b3378de9c77de3e2ec58a1a27085440a3fcc1f",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/alert-dialog/preview.png"
+    },
+    "aspect-ratio": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "aspect-ratio.fig": "d203038f18668cfabde3a895ff3f6b0c2546d00da9cb3a255ffd2aa308c8450d",
+        "preview.png": "89e2751574d9bbaffd3401e8a3840c9b453e1d4319992cd8a3c5868e0f8437a2"
+      },
+      "pngSize": [
+        1352,
+        2104
+      ],
+      "receiptSha256": "2ca807b8aa44ee26e96f9b8ac56d5d061b2fca3ddb9fcd98e326985c4f624ddd",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/aspect-ratio/preview.png"
+    },
+    "attachment": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "attachment.fig": "c7b476b01c23c4996869a5815de2d38f90b6509bd046d42d91bd41ceb1961bd2",
+        "preview.png": "90e8ea8020791117d70155fa9210fdd2886237304a615d09c13c5a0baf0a551f"
+      },
+      "pngSize": [
+        2000,
+        3052
+      ],
+      "receiptSha256": "ba7b8e47945ec72e578bb0a9a1c4fceebd569b948fa3a3b8816cc5f6fe1abf32",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/attachment/preview.png"
+    },
+    "avatar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "avatar.fig": "710a7cd495d9d2044497be75554c0859e624be5a7260666ab1eed0c910def951",
+        "preview.png": "8ed61a953bad8848b7bd49c323a8178f6099fcbb3968c12415f89fea21993a58"
+      },
+      "pngSize": [
+        1240,
+        5024
+      ],
+      "receiptSha256": "8d91dcbc7453d20a1415c6719348be80e063390118eff15bf24a4409e5eb52a3",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/avatar/preview.png"
+    },
+    "badge": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "badge.fig": "01875fbbadc9d7be6c6617d3161e478a46c33ac767f728ab64ad3cfd21fc6c9d",
+        "preview.png": "fe15f7595ccdf47db39a8b3b930862130d917600af1942813f76d35b8d4a5914"
+      },
+      "pngSize": [
+        1352,
+        2560
+      ],
+      "receiptSha256": "a0507b3c4b268c0987aa9fa3f34bb83f30b2cbd76b1f9bcd220b6cce8dcf9b25",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/badge/preview.png"
+    },
+    "breadcrumb": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "breadcrumb.fig": "f5d53cfcd97e1380aa63dcd6b1f52c03c046566987d8814f35032c6702f243d0",
+        "preview.png": "228534b1048ef41c0e874b91afbebc9a43b572e73a0fdbc4e4315f3f8805cc27"
+      },
+      "pngSize": [
+        1192,
+        3104
+      ],
+      "receiptSha256": "5f1db1576f041b78c04592c791570e47a54891a6f94fdbf4b182d78112cac845",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/breadcrumb/preview.png"
+    },
+    "bubble": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "bubble.fig": "c7e084277607d44a4e09b945b4df5da28b5c36bc80b2df08038eebec02fccf6b",
+        "preview.png": "fa3708792b3c7fe01c97cacafc22e05cc19e9eb2b5861076d8a37b0c6ed962e5"
+      },
+      "pngSize": [
+        1368,
+        6000
+      ],
+      "receiptSha256": "6dd730aacd7f353e4c8aae595dbd8e5d3e6bd3a17e2e7a251a99a962c0e70ba5",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/bubble/preview.png"
+    },
+    "button": {
+      "pairs": 8,
+      "light": 8,
+      "dark": 8,
+      "outputs": {
+        "button.fig": "afb7a954e3ac39a742491bf2f1d601b02d81e2c1a15172b84912cbc52158c98f",
+        "preview.png": "776b0c868e9f297879bf279df5740b2587c082b72a628a59f13f92e565d2e843"
+      },
+      "pngSize": [
+        888,
+        1400
+      ],
+      "receiptSha256": "aabe0fabb8cc0f5274f3584357173054f0f8731ab2ce34f435657c32a23e34ce",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/button/preview.png"
+    },
+    "button-group": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "button-group.fig": "67a44190cacb31c62be0f56a50cc449c6a757ef3e7ae79ee94db5251fe201d6c",
+        "preview.png": "25ba64940e9bc26ca8c82b13475dfdcab0fbd0eefc984a8a2bb68904d097cfcd"
+      },
+      "pngSize": [
+        2000,
+        4916
+      ],
+      "receiptSha256": "093c48e7d8e2f6771a58b38c7a21cea48b8dc481c728d2873b68a1112227a68f",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/button-group/preview.png"
+    },
+    "calendar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "calendar.fig": "2a41c7cd5e9877a7cb6cf25babe2cbcd70228427d6027e0623cb235de011a17d",
+        "preview.png": "0ddc21a81cba2157694b96771328762024845cf94ad7c08c55b0fc1d072dc537"
+      },
+      "pngSize": [
+        2001,
+        3897
+      ],
+      "receiptSha256": "b03c70e8fd263e7f5dbbe755473efc9782ecd6b4e953a0f02be49bf200d3b1f0",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/calendar/preview.png"
+    },
+    "card": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "card.fig": "d0890c696bbe5b7b82f9248efc2c1358910cd003bcfbf2f2c85f0e40bbc1b0cb",
+        "preview.png": "0f29a96485b54592feb20d016bac69781004f260db677c57a843cae2cfedcc02"
+      },
+      "pngSize": [
+        2000,
+        1653
+      ],
+      "receiptSha256": "0008bdefe5aabeac1b894eedcf498245cdce6aa9bfb2a690b9543172e41bb6b4",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/card/preview.png"
+    },
+    "carousel": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "carousel.fig": "bc441ab2305c6b449372b16afd5fcd55d033331ebc760e4fefb48e9211b2e804",
+        "preview.png": "0c3b118477cd2576d1635de59415912bc23c4ae504eebfd8f8a3f77360a90a54"
+      },
+      "pngSize": [
+        1576,
+        3104
+      ],
+      "receiptSha256": "5469920c01765f44c84516ec46e87efaf7b189a1cb5249c9a51c52bb920e499b",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/carousel/preview.png"
+    },
+    "chart": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart.fig": "e25d6854c40a71efc71afe1c09be7fd83c3ce3495cf15d770a9dbaec1786985d",
+        "preview.png": "11693edb19aac7159967361284e5c773fade9e3c7b2cf9d416311a8f5630b434"
+      },
+      "pngSize": [
+        1752,
+        960
+      ],
+      "receiptSha256": "5707c0699a66e57f142467547bac7444f189b2e2b85b172382d5d63be8d06e55",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart/preview.png"
+    },
+    "chart-area": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-area.fig": "be5613a2b72c8b8e845e6b66c5baa0d0148df8b3eb425d55286e505ae0d08c4e",
+        "preview.png": "d60d1cae2d1b6433136d463d95ac1549f121d778b34d79551b94a167ef844179"
+      },
+      "pngSize": [
+        2000,
+        1564
+      ],
+      "receiptSha256": "a0004640f075bf526630b914cf70fafca81b0728b94bbeb473bc96d847b322f1",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-area/preview.png"
+    },
+    "chart-bar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-bar.fig": "cd7f8579969714afe394f799ffe5aa7ca568e2e28f8255bfffb1bb7b92d69fdd",
+        "preview.png": "ab4c4e0e673ad47d04ea2242e08ab151d13eeea479191be1d950faf73928342f"
+      },
+      "pngSize": [
+        2000,
+        1556
+      ],
+      "receiptSha256": "158a53a41a2e0af6a0eb97e08fd0410d2d991d06b79cb6ed2848cf1d5d3feb80",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-bar/preview.png"
+    },
+    "chart-line": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-line.fig": "d4ab06b3e3811fab177108e3c5e04c281354f6f90618160b755b2a8b3ffde34e",
+        "preview.png": "9218ca6f04015351e9a66fd8195da50a29fa440c5eacef1d4ed7b563a51b9198"
+      },
+      "pngSize": [
+        2000,
+        1564
+      ],
+      "receiptSha256": "dd19f5743d058d24aacee033e1c5866ae47fdbe07fdc4ca2226bb554483160e4",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-line/preview.png"
+    },
+    "chart-pie": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-pie.fig": "dd224969dc85e39638e25fb20ff0ef0234bcb161e538293bb826fcd0726198ef",
+        "preview.png": "cfaa319abde6f57427ac0fff779500a0ff178483602e43d92e6c4f6ba266e3aa"
+      },
+      "pngSize": [
+        2000,
+        1628
+      ],
+      "receiptSha256": "282ff9429d0b16114e21e0e761717fb602f91c76c7feacd0cc660af05b5f11b4",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-pie/preview.png"
+    },
+    "chart-radar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-radar.fig": "e7ef8816e32fa9ae1e366eae7e546eca377ef825e3511cf6ac1c9dd9e9beb4b7",
+        "preview.png": "104897d736e9d88d32b5b78a2610cb0b1186413e88e35b00f497feb636147241"
+      },
+      "pngSize": [
+        2000,
+        1711
+      ],
+      "receiptSha256": "8163e764d9f33f2580bdb3eb6a5ce4b85ed7d666efc3e646c103175048eb32eb",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-radar/preview.png"
+    },
+    "chart-radial": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-radial.fig": "e2982b923cc3044a9081f0573efe7f745396dccefa33475a2de6315f254f11df",
+        "preview.png": "978c4e71e9d4e4e8eae8df7a8bfed9c7ff2eb19cf8b32950a0c2f2e0d3ba730f"
+      },
+      "pngSize": [
+        2000,
+        967
+      ],
+      "receiptSha256": "6d78dffffdf8aefa1c3bfe6c7bb6294072c4f8ee02455f1e2e9c3c4fff656036",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-radial/preview.png"
+    },
+    "chart-tooltip": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "chart-tooltip.fig": "62ff0b644f01397bd01dac52021cebee7c247f5658302519c36277acf20a808c",
+        "preview.png": "6b57a5f0404154557347cc2e2e600a7b07b3c104954ca05f75dfcc2507bd8dde"
+      },
+      "pngSize": [
+        2000,
+        1106
+      ],
+      "receiptSha256": "fb7f744fabf05d2ad9f964d37ece2637040443b556f5254c497b7f50227abb8e",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/chart-tooltip/preview.png"
+    },
+    "checkbox": {
+      "pairs": 6,
+      "light": 6,
+      "dark": 6,
+      "outputs": {
+        "checkbox.fig": "60f70de49213b7bd7c67ea74d2c04e5e23d9de2578ac083dedc5d7273409884e",
+        "preview.png": "9e88ae4f0fe97147a9be077e1a8402d08c5046a8860a53490d18819765e4ded5"
+      },
+      "pngSize": [
+        888,
+        1016
+      ],
+      "receiptSha256": "4ce16bb024c9c3b9ec3e92ad7b8007cefeedc6b27a5c13c052e0a1731acfd7a5",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/checkbox/preview.png"
+    },
+    "code-block": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "code-block.fig": "3ccd615be30a898101dcff891bbb3330d5a5b3ef06bd1683316219f8ff31e0b8",
+        "preview.png": "77db2bd76e0fe0e76fd5be5999f85e70eb2895fe0e63eb3faec7f0d7cbc55f98"
+      },
+      "pngSize": [
+        1209,
+        6000
+      ],
+      "receiptSha256": "4b52bbad083cdd8292e8d0630791b42d0da831f07dfc6e09b3c00dd88667cdb8",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/code-block/preview.png"
+    },
+    "collapsible": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "collapsible.fig": "23852330d5bdd8eadbc3add544b3248988a2a00d77c664e10b58b6b8545541e2",
+        "preview.png": "5be69b7572cec692ffac468034f1d6a3658e6bea59f8430424913581e150addc"
+      },
+      "pngSize": [
+        2000,
+        2775
+      ],
+      "receiptSha256": "dfcb8124814364fde7c253e9508391f85504cb86ffc1639a74296f8a07bd7482",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/collapsible/preview.png"
+    },
+    "combobox": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "combobox.fig": "7ec66d800cb2a638ec652dbeb484ebd3a30a1289167b02d9c1d80692fd373271",
+        "preview.png": "256900274dfef884c7a8deee8b37c4e7dec7388db21f9c170b46b410ecf5380c"
+      },
+      "pngSize": [
+        1911,
+        6000
+      ],
+      "receiptSha256": "d6da7164ff633687953f6bbc9ad231f6bff41c4aeb0352db4e23d97d11cc8604",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/combobox/preview.png"
+    },
+    "command": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "command.fig": "709d2f6f0a03842d8e88a88993407c75e3a36791eb991562f6ccd4b99eb8412a",
+        "preview.png": "c3bf44f856227b6c78bec2c97ed528eb869f22713c21db9735befe64cbc123f2"
+      },
+      "pngSize": [
+        2000,
+        2862
+      ],
+      "receiptSha256": "9a272b2fb4d874452a71b8b1b6462180ba60aec05d94c639539b4099bf47ec13",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/command/preview.png"
+    },
+    "context-menu": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "context-menu.fig": "1fd9889ce2fca0d82a47d99d4a09f0a02515636e6012c1c9018a6311772e9477",
+        "preview.png": "51a4c2755fa90c4cb1e8f9a97c53ee9197dd0fb5e9281196734ac35f93ed381e"
+      },
+      "pngSize": [
+        1816,
+        5008
+      ],
+      "receiptSha256": "3acf5dc62a262f345d3b6722685bb6efabe74e410e327e443c812bf4f6a4f6e2",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/context-menu/preview.png"
+    },
+    "data-table": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "data-table.fig": "ad7218f34b7adf9921447780a00762ab44d0019f7c0191fe8f3a1ef8cece3cb7",
+        "preview.png": "fefbe3f8f59b3474016605f3362f19c8a736d96b14e71cf3d7e45c642b5269b7"
+      },
+      "pngSize": [
+        1528,
+        968
+      ],
+      "receiptSha256": "4c98e407a4e801124d04cdfc4b889ffdc73afdec593b4b2ec089590e3a632f3c",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/data-table/preview.png"
+    },
+    "date-picker": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "date-picker.fig": "9b6ca6c3f48ae26f18ba499f4baa8d43d94bed6e73f89165e3279521c75ae958",
+        "preview.png": "1c61a0dbde60a01e284f977edf80a7d5f332bd53bdc8de8449e005b22e94db69"
+      },
+      "pngSize": [
+        1624,
+        4528
+      ],
+      "receiptSha256": "bc1f095f77a6860bd3cf7e7ad3e2e68a983eac2661d8357af53269e8a329cf4c",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/date-picker/preview.png"
+    },
+    "dialog": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "dialog.fig": "096721645b05a2142be57c1988037ab17a2459a3b4714a9ff3b6d14acfa49f0d",
+        "preview.png": "8dd34bc36dae8759654c89e764cfdbccd6a72f0934db8f121ba0259bc222f5f8"
+      },
+      "pngSize": [
+        2000,
+        3866
+      ],
+      "receiptSha256": "48ae6e85306773c88a237bc82ff707c409b44ae7d4ec8951f003546bc62e607a",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/dialog/preview.png"
+    },
+    "drawer": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "drawer.fig": "fd9567b62fbaa0fe8b7aa557ab79540cbab9905041b2e5f7f0d73ea24bdee337",
+        "preview.png": "4bde31420d287e3dde506779953d1ac06511f2f043bb02d7aae001dc9b4229d2"
+      },
+      "pngSize": [
+        2000,
+        2940
+      ],
+      "receiptSha256": "6046cbfecb5af7855280ff754e96efb00918f6eebbc9c7b076cb01846ec90098",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/drawer/preview.png"
+    },
+    "dropdown-menu": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "dropdown-menu.fig": "fc7a30f230f28b9697ffe593bf4e8c9cdb574c0514837a8cc2f714b5b02e378e",
+        "preview.png": "050bd1127656a29ace7e9e416ef55e3dac5f8b2f62b2f968c01be7af6f58c157"
+      },
+      "pngSize": [
+        1074,
+        6000
+      ],
+      "receiptSha256": "3710f680541e2cb711f766d957ad32da5624da92336c730b0e958d65107a4665",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/dropdown-menu/preview.png"
+    },
+    "empty": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "empty.fig": "2eac8ebb7a9362ef5427d787f31994816d8b39795096a143c11057d66f5d1333",
+        "preview.png": "0e5f488f1c2047d471d30413abc518acd2b4d0c85cc453b7bdf48d811631178a"
+      },
+      "pngSize": [
+        1848,
+        3528
+      ],
+      "receiptSha256": "21e221ed067c85362ac343c344c363b548cd5071d12ec491280eb69a135f85a9",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/empty/preview.png"
+    },
+    "field": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "field.fig": "327a53e3ba0fcc4bc311018c94a04021a012b382495fe642d77f95c19a0609b8",
+        "preview.png": "e50b913132bc0b55b64e21aae8939d3d9f08ca2c73503f843794e83193541ba0"
+      },
+      "pngSize": [
+        1608,
+        5896
+      ],
+      "receiptSha256": "a713577173e62a6aaa38171401d6738d6ebf6f97622c0520715f48282a848900",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/field/preview.png"
+    },
+    "hover-card": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "hover-card.fig": "a687bdc813a0d322a232cec52e109488402e3bbcb2eac3d56194e39d2fbd849f",
+        "preview.png": "919368dac86712f07c6bf70693409ee5a9f5a26500e40c14fa9f8f5237d3a3ee"
+      },
+      "pngSize": [
+        1896,
+        2312
+      ],
+      "receiptSha256": "8dc74c008a6dd33962e31dceb6c26b50ab36edeaa12838523e4ad5c4625f98a8",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/hover-card/preview.png"
+    },
+    "input": {
+      "pairs": 7,
+      "light": 7,
+      "dark": 7,
+      "outputs": {
+        "input.fig": "c246ebfb2c8dba5cfdfbc51bba98efc12eb22a0be0da8d7aca86224a9d1fe8d1",
+        "preview.png": "678a48a729107379170ea70def4e58df61f1fb01f391fbd101a4253248d5987a"
+      },
+      "pngSize": [
+        888,
+        1264
+      ],
+      "receiptSha256": "6f26e7e0d576f7d358326ffe13c9fb0746717f94baddd96302a8b6c32dcc7b3b",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/input/preview.png"
+    },
+    "input-group": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "input-group.fig": "0d52a241bebfa9d9655b628657e4fcc2f31cd8efca9b0fff6f6f677cbee7b0d5",
+        "preview.png": "5986d50834ae37d303a32a5e221ed2d7de84141ca0d870cfb8a8931103eb682a"
+      },
+      "pngSize": [
+        1406,
+        6000
+      ],
+      "receiptSha256": "c618870b2730cf092d28b42c86b3b6b431507712108583421bc85662c392936c",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/input-group/preview.png"
+    },
+    "input-otp": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "input-otp.fig": "69294eb09ce0083947b486d80b2467aee2b0c1349d9126d97e091911d49fa999",
+        "preview.png": "ed4fd5ecc03a72986d57a55bc11c031621e42c63a5f5696b9ab0c6a2610a0b07"
+      },
+      "pngSize": [
+        1304,
+        3736
+      ],
+      "receiptSha256": "e7cbb7dbde0b353e67ab184b6a59c49a61b161574709947b9876f0dc229b3c26",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/input-otp/preview.png"
+    },
+    "item": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "item.fig": "87f3723c9c686ef269086aceb120ba78d50a4c1d4dbde9c7b46e4e090bee556a",
+        "preview.png": "ead97f32ca97302654e1495068f210fc856ebe45c95ab4d02b048abbd6db24e6"
+      },
+      "pngSize": [
+        2001,
+        3760
+      ],
+      "receiptSha256": "0d44bc24f08a35f84469a106a837e750997529bc630b07e76a7de52dbb3cfadd",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/item/preview.png"
+    },
+    "kbd": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "kbd.fig": "90bf2b2e00da7fb519c9267d810b777cac41e375c8c18600bb79ac57e3f725c4",
+        "preview.png": "3591bacefc4636f6fc450a2301ea85858cac23e16c6763624148163d8a591605"
+      },
+      "pngSize": [
+        1224,
+        2280
+      ],
+      "receiptSha256": "b5f5aabb158d6d4d566417ae796a7d4dec3685ab7b2022505bc5d137e374a877",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/kbd/preview.png"
+    },
+    "label": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "label.fig": "c68906df1bb1d56d78a9b7465df6951490c2d5df95899027571b93fc13d81e73",
+        "preview.png": "cf6cc7e5502f9d4192c744e685f7e5e4140b35176326bc00ee2ccef8491cba7a"
+      },
+      "pngSize": [
+        1480,
+        1736
+      ],
+      "receiptSha256": "93b9d72caac3ffb19eac5144118a900803ed2f65aa4f950397dcf54c85446918",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/label/preview.png"
+    },
+    "marker": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "marker.fig": "552ac65ad96d18b85ee1df9e9f3593e3c9ef9915396d0c84ff736c3f5bddcf92",
+        "preview.png": "713e224dc0c7b3fe8e943fe45a71367b618c4cfc80819510face8444d6fafeb5"
+      },
+      "pngSize": [
+        1288,
+        3520
+      ],
+      "receiptSha256": "a62563a7c26f2ac4ed1cb62548da0e1069d75f8b1dcc4c141c7619b52879b172",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/marker/preview.png"
+    },
+    "menubar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "menubar.fig": "8fc38a6e9642f913f084459992363c731e4ce3d2c51a3644d0f5f54aa4bb79fd",
+        "preview.png": "b9960f7db42b383ddca1842c2b63dd04e1430da30e457d5d0ecef81642363027"
+      },
+      "pngSize": [
+        1256,
+        3488
+      ],
+      "receiptSha256": "057cf35d643125efd70c6b3c4f7928c6983ab6ba5752e473e1d378d15bddfcd2",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/menubar/preview.png"
+    },
+    "message": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "message.fig": "1d8db29e0bd0cb80ddeaa97d1ab8a7a7e18cb18e598bd4dcea063c6b3761c370",
+        "preview.png": "5a00ee916a375a90a30b8cc6fed213fdfe4e7fdc731451ef986978019b67dff0"
+      },
+      "pngSize": [
+        1288,
+        3616
+      ],
+      "receiptSha256": "dd42889551a42c63b5d940d116acdae2ce8e334384c9cc6ed48c13f40def15be",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/message/preview.png"
+    },
+    "message-scroller": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "message-scroller.fig": "82d3bdc4d850bae51f8d65d018bc1349d0ee6048a55be0dd81e944c069ffc739",
+        "preview.png": "c524338b09b553f09b61f4de92aeff0601e931745a2b1e0d377b6a4b9bca995b"
+      },
+      "pngSize": [
+        882,
+        6001
+      ],
+      "receiptSha256": "2eb6e6fc356ace97815195b8a9d4499a85d9ecbc5d6d8e2aaf2ea1d0cdc46a8e",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/message-scroller/preview.png"
+    },
+    "native-select": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "native-select.fig": "bdc17495f22241228f32021a0ad149dee91541a0ab9832536cfb5e9a9044d6fd",
+        "preview.png": "431a7e76a8763130ac58f304ad3e804dedc824290fb1122ca2d1ff08327df903"
+      },
+      "pngSize": [
+        1544,
+        3376
+      ],
+      "receiptSha256": "fe0cff25ce6ccdffd9aeabecdfa791d4182859741d28cf401fb28301f2345072",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/native-select/preview.png"
+    },
+    "navigation-menu": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "navigation-menu.fig": "89d8218442eaccf9311e69dd8601fe9f3e0070e8f809642504d3c5d03d36367e",
+        "preview.png": "8ca447aa876a09fad0370aba116d8627f924f0f9e6bf222aa781879b14941f78"
+      },
+      "pngSize": [
+        1928,
+        2000
+      ],
+      "receiptSha256": "050584952ce47b537ffb4d55579625b70a0680ea62fba3b69b1c3a45f537fbf0",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/navigation-menu/preview.png"
+    },
+    "pagination": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "pagination.fig": "d4a1d6075d45fbdbcf971fb8dc0b1ff45c691e5d997c7ce6ad4e498a30709755",
+        "preview.png": "2043b9e68e3efd540ecc06919e213cca1dde0ab02b9d7aab62c3a26c704f8f12"
+      },
+      "pngSize": [
+        1288,
+        1480
+      ],
+      "receiptSha256": "e562db575d536be8ccda67749116978be96deca597f284484df35a3e13b42e26",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/pagination/preview.png"
+    },
+    "popover": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "popover.fig": "06112d766d00052af4d3fb08984b6dceada9408cf98618008a42cbfcea52e5cf",
+        "preview.png": "82deda95cc86a2f386a810e39b57e16165bcc1d09c78d8958dc70bdc9865fb20"
+      },
+      "pngSize": [
+        2000,
+        2224
+      ],
+      "receiptSha256": "e2003bbd9b0f231f82be3097ad11921c45fdb8e87b23968b95bdde85c891b64e",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/popover/preview.png"
+    },
+    "progress": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "progress.fig": "259624b12e5d39a3dd91e9e1a81c763c572e9b719eab226c80219f4b97785486",
+        "preview.png": "604b791a1fca97a33cddb7f4fc4246a6c0c3f51a51b66314e6ac183e3bc67353"
+      },
+      "pngSize": [
+        1288,
+        1504
+      ],
+      "receiptSha256": "1893416d4ebbd0606a9674a3235d7606ff6226e981e3c6c8edf34d17596a08fb",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/progress/preview.png"
+    },
+    "questionnaire": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "questionnaire.fig": "eb87ed9ddd6c4c712666cde42d7d062f5483efafe0bea2ba8f04b3ca220897a6",
+        "preview.png": "c74c6a9c3229361d8dc04f442b469686ad4f8e9b1c4a0baa48db5d9c8dd65cdf"
+      },
+      "pngSize": [
+        1857,
+        6000
+      ],
+      "receiptSha256": "860fdc9ef53f7101f5005ff01024a2e32e84e3c29f230aea249382aaea816aa6",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/questionnaire/preview.png"
+    },
+    "radio-group": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "radio-group.fig": "bc33bc55cc06e5b39ec51dc5a216fa3c7c07b16e5964d3438cbb4ab53c89f7b7",
+        "preview.png": "3f3d597805aebac292566c1aa8e95301540cdb4957587df300443dca4164b959"
+      },
+      "pngSize": [
+        1832,
+        3912
+      ],
+      "receiptSha256": "826e562b005f89f91426edcfb9a6631d786aadbb4f1210fef43f9e293b8d44c4",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/radio-group/preview.png"
+    },
+    "scroll-area": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "scroll-area.fig": "9a9a4ec063b399ece6606c3be7a77d9bffe58fb6fea40bf30f4a07f08be0b3da",
+        "preview.png": "d3cb39cc72dd6370ba898e23ce99bf07125cb224827ffb829ba6743bb0fc5f17"
+      },
+      "pngSize": [
+        1832,
+        1976
+      ],
+      "receiptSha256": "3890e92829f377cd134ee4a210cd89f923057a97adff8a3a0661acfd54e66595",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/scroll-area/preview.png"
+    },
+    "select": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "select.fig": "d5484b254454cd9f278f79a4f9b8a121b6aa605a1d2da40d1b536c7c02b35f35",
+        "preview.png": "8f0e755757014bc17716537c0cf6a72aa5e1caeef09fa02380c314b0aa7f56c7"
+      },
+      "pngSize": [
+        1272,
+        3248
+      ],
+      "receiptSha256": "e23662aec9fdf31ffa0a6b8d87d92d02610428b9c5779d5717629cb140f1599d",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/select/preview.png"
+    },
+    "separator": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "separator.fig": "e8326f880142019a8c77657b0facc83169d2c95430b7708a69cbcfce5d9f7399",
+        "preview.png": "de0bb163bb01b24102910da90f69f022e1a6a42db78fbd74397cdd8c57f7d16a"
+      },
+      "pngSize": [
+        1288,
+        2320
+      ],
+      "receiptSha256": "5654eeb891eb2651e4d36bee41512c91b6fe7fd078aa502e517a02c3ac080a4b",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/separator/preview.png"
+    },
+    "sheet": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "sheet.fig": "88ae3e642570fb177f858fe9ec88ed6ee9ae44eb707088cc983d0d9df1325fc1",
+        "preview.png": "a60030f4af918abb1877476c29d964bb45ee79a4d1ea9224a3568e23285c06df"
+      },
+      "pngSize": [
+        2000,
+        2761
+      ],
+      "receiptSha256": "306ae06d2d7977bcb26cb13e99fe34ae60a02df3c1f280b2b2b90e46f8447309",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/sheet/preview.png"
+    },
+    "sidebar": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "sidebar.fig": "056af58c95c788ace922d1205754fe021095573f00a6363d17f2d30d18701abd",
+        "preview.png": "7934cc2cdecea9cc1bac1824ba07f14b61fa0569427fa114a6941e6a8553f1c7"
+      },
+      "pngSize": [
+        1960,
+        3064
+      ],
+      "receiptSha256": "cb3ecc52d25ae137d17093a0e4c6d288316fe8f5d2b3bb9a33c76817036d10f1",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/sidebar/preview.png"
+    },
+    "skeleton": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "skeleton.fig": "476e9f87ae39efb6a1ecd1df98c83af3d6a1e0b7ef9fb6374350557d640d924e",
+        "preview.png": "c5fedf127a556436f1515f0e0359b10c6f9794dde59af2ada1e863804c09f977"
+      },
+      "pngSize": [
+        1352,
+        3056
+      ],
+      "receiptSha256": "8076832202661fc0554a2f91ece7d704c80856b5cd57b987593aea5aba000859",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/skeleton/preview.png"
+    },
+    "slider": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "slider.fig": "dfd88a2932784ae034f0be4adbe93a92953de6753394ed41af914553d69fee03",
+        "preview.png": "7cd4ffec2f5a3e66e1362913002a1fd8664b354e6c458acee94abd8954b1f1c8"
+      },
+      "pngSize": [
+        1288,
+        3504
+      ],
+      "receiptSha256": "cb26c114114c6bee201b2943114009ff44ed31c0a159069d702ec0ec4e01d971",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/slider/preview.png"
+    },
+    "spinner": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "spinner.fig": "0a9c4450f174be6d9469ec73820b7a56911f8e2647cee2fa88b317de7a2d4a3b",
+        "preview.png": "42c2c248add1c2af4da41e695505bd9694d6a54fa89e071dc673013f42928d1a"
+      },
+      "pngSize": [
+        1480,
+        3408
+      ],
+      "receiptSha256": "a66efed04e1be4cb90e3b2f05230556da45e9d70374a3b6d6d45500cdf55d538",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/spinner/preview.png"
+    },
+    "switch": {
+      "pairs": 12,
+      "light": 12,
+      "dark": 12,
+      "outputs": {
+        "switch.fig": "c9922854bb277e38763236155f8269865825a7f9e6fbb7e0bbd0b16bc9c20a96",
+        "preview.png": "72cbb7baa782fc78f36889f3f8e4f58dbfcaada7c870a8d1678b92430ccea661"
+      },
+      "pngSize": [
+        888,
+        1784
+      ],
+      "receiptSha256": "e0eb6348c0ebde3fe4943c165b22f5d96954cba51d3099c907dd5c360ea1544a",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/switch/preview.png"
+    },
+    "table": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "table.fig": "0a3f0b9b86dd198006d98d034844adaea35c4b9f58921f1154c5f115f1009d9f",
+        "preview.png": "d9a008c81b27c9cde7579149cb8a708f4d8475a88c5818b13a3dfdfb07500f9f"
+      },
+      "pngSize": [
+        1688,
+        2800
+      ],
+      "receiptSha256": "c7a013b71595ad6836c2c9a19ae4ca5c86d3b45448debf6ded3262c3171fee09",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/table/preview.png"
+    },
+    "tabs": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "tabs.fig": "8e5295c0cf6c81389c4a4118ceec8ac3fbbde4cdc194e747c9bbf6e06de60680",
+        "preview.png": "dea205e25e40ca46ee33d3ca18ec9ed516a0bab67189b407d603e502d1081868"
+      },
+      "pngSize": [
+        1720,
+        2840
+      ],
+      "receiptSha256": "812cf6506130b331b90d13ffee824019236dea3200c1a79dcf74e131aa532ffa",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/tabs/preview.png"
+    },
+    "textarea": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "textarea.fig": "c84c4de1c395dea8604f2f02bc89b7ef347bdb2c01115e56727361280b588a1c",
+        "preview.png": "d9eb9f98917b8d4c864aadf63db7559fe4bb51ac248686081c62e057c898ed12"
+      },
+      "pngSize": [
+        2000,
+        2780
+      ],
+      "receiptSha256": "c3de4bed4dd6a925f907ed2d7b5b08991922a5f95e76729d2a61403b4d16230f",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/textarea/preview.png"
+    },
+    "toast": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "toast.fig": "fa55e9ff5f477373e5c74fc95081316c0e66f98e9e235626940d39e5d10a43da",
+        "preview.png": "fe6ca842195e6ca0213ff106423fd34a61b16fc042105a33e23d48093d443677"
+      },
+      "pngSize": [
+        1288,
+        2552
+      ],
+      "receiptSha256": "5b56f32e3b3269c396cb68c91496a5bfbf271cea54f450467fd2c1297f3f0963",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/toast/preview.png"
+    },
+    "toggle-group": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "toggle-group.fig": "8711eb69bedc920c8110696809b3d438f6a9f11e6b0171f9292975e2c58e5419",
+        "preview.png": "99799ae73d3997491a03d6a94aff476055832f9db93f2f54183b0aa5003f3104"
+      },
+      "pngSize": [
+        2000,
+        3533
+      ],
+      "receiptSha256": "dd7e235dd143a19dffb5b6ec38c9a9f08e8a002ea6e597c609c5632441b22a57",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/toggle-group/preview.png"
+    },
+    "tooltip": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "tooltip.fig": "e2a9f330f180b334f9089861e62816be1ad2583ed555078a83ac557d12b88b49",
+        "preview.png": "458339d0227beecd47f77efa06e112c1aaf12b06d2bf6c435c80297d682b4d5f"
+      },
+      "pngSize": [
+        2000,
+        1562
+      ],
+      "receiptSha256": "9b6abddea2905804ada7e2b12f2b31ea94b91019798dd3cc9d816d525551b33f",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/tooltip/preview.png"
+    },
+    "trace": {
+      "pairs": 1,
+      "light": 1,
+      "dark": 1,
+      "outputs": {
+        "trace.fig": "4585e3888edff010ef95a48e9b2d1431899e0aea5204b1d69ab3dbe52f45496d",
+        "preview.png": "5f2a3893b3c9ab21571ef364aead6592970b076d88bf68a4a805de69b41e73bd"
+      },
+      "pngSize": [
+        1560,
+        6000
+      ],
+      "receiptSha256": "54569e938d904e7dfa2d13222fdaed6288caf282f1ef7bf3735f37ad28a0cfcd",
+      "pairScope": "native-source-matrix",
+      "previewPath": "libraries/shadcn/components/trace/preview.png"
+    }
+  }
+}

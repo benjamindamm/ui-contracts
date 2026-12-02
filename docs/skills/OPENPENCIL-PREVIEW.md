@@ -1,6 +1,6 @@
 # Einheitliches Layout für preview.png
 
-Stand: 29. Oktober 2026. Ein gemeinsames Layout-Werkzeug setzt bereits erzeugte Komponenten in ein einheitliches natives OpenPencil-Dokument. **Zentrale Vorlage:** [presentation.json](../../tools/openpencil/templates/presentation.json) enthält Raster, Abstände, Kartenfarben und Typografie. Das ist eine interne, versionierte Konfiguration unseres Renderers und kein neuer Komponentenstandard. OpenPencil liest das JSON nicht selbst; das Werkzeug erzeugt daraus native `.fig`-Elemente. Die Komponenten-Contracts bleiben davon getrennt.
+Stand: 2. Dezember 2026. Ein gemeinsames Layout-Werkzeug setzt bereits erzeugte Komponenten in ein einheitliches natives OpenPencil-Dokument. **Zentrale Vorlage:** [presentation.json](../../tools/openpencil/templates/presentation.json) enthält Raster, Abstände, Kartenfarben und Typografie. Das ist eine interne, versionierte Konfiguration unseres Renderers und kein neuer Komponentenstandard. OpenPencil liest das JSON nicht selbst; das Werkzeug erzeugt daraus native `.fig`-Elemente. Die Komponenten-Contracts bleiben davon getrennt.
 
 ## Darstellung
 
@@ -90,3 +90,32 @@ Qualifiziert ist die mitgelieferte Standardvorlage. Änderungen an Raster oder T
 ## Sichtbares Beispiel
 
 [Autocomplete der example-Bibliothek in Light und Dark](../../examples/autocomplete/output/openpencil/theme-preview/README.md): ready und disabled nebeneinander. Da example bisher keinen Darkmode definiert, bleiben die vorgeschlagenen Dark-Farben separat; die Bibliothek und historischen Artefakte sind unverändert.
+
+## Verbindliche Light-/Dark-Paare für Complete
+
+Jeder dargestellte Zustand und jede dargestellte Variante muss in beiden Modi vorkommen: gleiche Identität, Beschriftung, Reihenfolge und Anordnung; links Light, rechts Dark. Der Kartengrund kommt aus dem ausdrücklich gewählten Hintergrundtoken. Ein lediglich gleicher Gesamtzähler reicht nicht.
+
+Für neue Präsentationen die Zustände einmal in `stories.json` führen. Die Eingabe-FIG enthält für jeden davon zwei eigenständig korrekt gestaltete Gruppen. Die explizite `--case-themes`-Datei verknüpft Gruppennamen, fachliche Zustands-ID und die tatsächlich vorhandenen Tokens der gewählten Bibliothek, beispielsweise:
+
+```json
+{
+  "closed/light": {"caseId": "closed", "mode": "light", "backgroundToken": "theme.light.background"},
+  "closed/dark": {"caseId": "closed", "mode": "dark", "backgroundToken": "theme.dark.background"}
+}
+```
+
+Für alle weiteren Stories dieselben Gegenstücke ergänzen. Tokenpfade sind bibliotheksspezifisch. `preview.mjs` ordnet die Gruppen in Definitionsreihenfolge an und erzeugt native Karten mit gemeinsamen Zustandsnamen und Mode-Zusatz. Es erzeugt keine fehlende Dark-Gestaltung aus einer Beschriftung.
+
+`preview-check.json.themePairing` bindet die Gruppen. Der Complete-Check startet `verify-theme-pairs.mjs`: Die tatsächliche FIG muss je Fall genau zwei sichtbare Gegenstücke, passende Kartengründe, gleiche innere Inhalte/Geometrie und passende native Beschriftungen besitzen. Zusätzliche, fehlende, vertauschte oder falsch benannte Fälle scheitern. Ausgewählte Geometriewerte erlauben maximal 0,005 Szeneneinheiten Codec-Rundung; Texte, Identitäten und Reihenfolge bleiben exakt. Eine Behauptung `PASS` im Builderbericht wird nicht übernommen. Ungeprüfte neutrale/draft Präsentationen bleiben weiterhin möglich, berechtigen aber nicht zu `complete`.
+
+Für die 69 bestehenden Shadcn-Ausgaben gibt es einen eigenen, quellgebundenen Migrationsweg: `rebuild-theme-pairs.mjs` erzeugt neue Kandidaten unter `.runtime/` aus dem unveränderten Tag `v0.1.0`. Er verwendet die dort tatsächlich dargestellte Matrix; große Quellübersichten erscheinen vollständig auf beiden Seiten. Der Prüfer leitet die erwarteten Inhalte erneut aus der gebundenen Ausgangsdatei und den originalen Quellenrahmen ab. Das behauptet keine zusätzliche Vorschau jeder semantischen Story. Ein normaler vollständiger Clone enthält den benötigten Tag; fehlt seine Historie, blockiert der Nachweis.
+
+[Durchgeführte Migration, Einzelzahlen und Grenzen](../research/analyses/LIGHT-DARK-PARITY-2026-12-02/README.md). Forschungsdateien und veröffentlichte Release-Tags werden nicht nachträglich verändert.
+
+## Einheitliche Richtung in Vorschauen
+
+Die zentrale Vorlage verwendet `directionPresentation: ltr-only/1`. Aktuelle Vorschauen führen keine separaten LTR-/RTL-Spalten, Richtungsbeschriftungen oder zusätzlichen RTL-Beispiele mehr. Es bleibt eine Darstellung pro fachlichem Fall und Farbmodus. Funktionale RTL-Regeln und Originalbeobachtungen werden dadurch nicht aus den Contractquellen gelöscht.
+
+Der native Bestandsrenderer wählt diese Ansicht deterministisch aus dem gebundenen Original: ausdrücklich als RTL markierte Varianten/Instanzen und RTL-Beispielabschnitte entfallen; Richtungslabel und zugehörige Trenner verschwinden. Dabei werden nachfolgende separate Beispielrahmen berücksichtigt, nicht nur deren Überschrift. Verbleibende Anordnung wird anhand der gespeicherten Layoutinformationen verdichtet. Normale fremdsprachige Nutzdaten sind kein Löschkriterium.
+
+Neue Eingaben für `preview.mjs` müssen diese einheitliche Ansicht bereits bereitstellen. Ausdrücklich als RTL deklarierte Zusatz-Stories werden nicht als weitere Vorschaukarten verlangt. Der unabhängige FIG-Check verlangt die Richtlinienbindung und lehnt verbliebene separate Richtungsausprägungen ab. Der Quellenvergleich erfolgt gegen die ausdrücklich ausgewählte LTR-Projektion, nicht gegen eine behauptete unveränderte Gesamtansicht des Originals.

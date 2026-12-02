@@ -1,0 +1,183 @@
+{
+  "format": "skill-load-routes/1",
+  "scope": "Declared typical skill-only loading phases; excludes task, domain data, repository instructions and host/system/tool context. Optional details remain reachable, not automatically loaded.",
+  "coreBudget": 2000,
+  "roleBudget": 2200,
+  "cardBudget": 3000,
+  "cardFiles": [
+    "references/authoring.md",
+    "references/validation.md",
+    "references/workflow.md",
+    "references/forward-design.md",
+    "references/native-output.md",
+    "references/design-properties.md",
+    "references/authoring/bindings.md",
+    "references/domains/visual.md",
+    "references/domains/accessibility.md",
+    "references/domains/behavior.md",
+    "references/domains/interface.md",
+    "references/validation/library.md",
+    "references/validation/web.md",
+    "references/validation/native.md",
+    "references/validation/helper.md"
+  ],
+  "routes": {
+    "interface": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/authoring.md",
+        "references/domains/interface.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "visual": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/authoring.md",
+        "references/domains/visual.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "behavior": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/authoring.md",
+        "references/domains/behavior.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "accessibility": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/authoring.md",
+        "references/domains/accessibility.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "native-design": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/forward-design.md",
+        "references/native-output.md",
+        "references/design-properties.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "library-check": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/validation.md",
+        "references/validation/library.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "native-check": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/validation.md",
+        "references/validation/native.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "web-check": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/validation.md",
+        "references/validation/web.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "ux-selection": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/ux.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "reverse-design": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/reverse.md",
+        "references/reverse-design.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "reverse-code": {
+      "start": [
+        "SKILL.md"
+      ],
+      "work": [
+        "references/reverse.md",
+        "references/reverse-code.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 10500
+    },
+    "assigned-builder": {
+      "start": [
+        "references/roles/builder.md"
+      ],
+      "work": [
+        "references/native-output.md",
+        "references/forward-design.md",
+        "references/design-properties.md"
+      ],
+      "finish": [
+        "references/integration-review.md"
+      ],
+      "maxTotalCharacters": 11000
+    }
+  }
+}

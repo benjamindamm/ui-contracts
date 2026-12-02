@@ -21,7 +21,7 @@ def main():
  suites.append(('handoffs',[str(py),'tools/skill-tests/ui-contracts/test_handoffs.py','--output',str(a.out.resolve()/'handoffs.json')]))
  if a.browser_run:suites.append(('tools/web/test_web.py',[str(py),'-m','unittest','discover','-s','tools/web','-p','test_web.py']))
  else:suites.append(('adapter-source-bindings',[str(py),'-m','unittest','discover','-s','tools/web','-p','test_web.py','-k','AdapterBindingTests']))
- for file in ['tools/charts/test_pie.mjs','tools/openpencil/test_layout.mjs','tools/openpencil/test_themes.mjs']:suites.append((file,['node','--test',file]))
+ for file in ['tools/charts/test_pie.mjs','tools/openpencil/test_layout.mjs','tools/openpencil/test_themes.mjs','tools/openpencil/test_theme_pairs.mjs','tools/openpencil/test_direction_projection.mjs']:suites.append((file,['node','--test',file]))
  results=[]
  for i,(name,cmd) in enumerate(suites):
   start=time.monotonic()

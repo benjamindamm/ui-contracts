@@ -16,7 +16,7 @@ Ein Kreis pro Datenwert ist kein Pie-Segment. Ein optisch ähnliches Bild ersetz
 
 ## Werkzeug gezielt nutzen
 
-Im gefundenen UI-Contracts-Repository liegt [tools/charts/README.md](../../../tools/charts/README.md). Nur diese Anleitung und die benötigte API laden; Beispielresultate und Forschungsläufe sind keine notwendigen Eingaben. In unabhängigen Läufen gelten weiterhin deren Zugriffsgrenzen. `d3-shape` ist die isolierte Rechenbibliothek; sie liefert Geometrie ohne vorgegebenes Chartlayout, Achsen oder Legende. Kein zusätzliches Komponenten-Beschreibungsformat wird eingeführt.
+Im gefundenen UI-Contracts-Repository liegt `tools/charts/README.md` (vom gewählten Repositoryroot auflösen, nicht vom installierten Skillordner). Nur diese Anleitung und die benötigte API laden; Beispielresultate und Forschungsläufe sind keine notwendigen Eingaben. In unabhängigen Läufen gelten weiterhin deren Zugriffsgrenzen. `d3-shape` ist die isolierte Rechenbibliothek; sie liefert Geometrie ohne vorgegebenes Chartlayout, Achsen oder Legende. Kein zusätzliches Komponenten-Beschreibungsformat wird eingeführt.
 
 1. Führende Definition/Daten und Einheiten bestimmen. Fehlende Werte oder visuelle Regeln als offene Entscheidungen behandeln. Eingabedaten und Generator beim neuen Ergebnis nachvollziehbar ablegen.
 2. Pie-Geometrie mit `pieGeometry(data, {radius, innerRadius})` erzeugen; `sectorsSvg(...)` liefert eine Gruppe einzelner SVG-Pfade. Eingabe-IDs sind eindeutig und XML-sicher, Werte endlich und nicht negativ, Gesamtsumme positiv, Farben sechsstellige HEX-Werte in Grossbuchstaben. Nullwerte erzeugen keine sichtbaren Segmente. Die Reihenfolge bleibt erhalten, Werte werden zur Gesamtsumme normalisiert.

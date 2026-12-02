@@ -1,0 +1,201 @@
+{
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "scope": "Static routing/link/character guard for core skill and one-role-at-a-time entrypoints",
+  "errors": [],
+  "loadRoutes": {
+    "errors": [],
+    "routes": {
+      "interface": {
+        "phases": {
+          "start": 1895,
+          "work": 2532,
+          "finish": 2493
+        },
+        "totalCharacters": 6920,
+        "budget": 10500
+      },
+      "visual": {
+        "phases": {
+          "start": 1895,
+          "work": 3929,
+          "finish": 2493
+        },
+        "totalCharacters": 8317,
+        "budget": 10500
+      },
+      "behavior": {
+        "phases": {
+          "start": 1895,
+          "work": 2608,
+          "finish": 2493
+        },
+        "totalCharacters": 6996,
+        "budget": 10500
+      },
+      "accessibility": {
+        "phases": {
+          "start": 1895,
+          "work": 2638,
+          "finish": 2493
+        },
+        "totalCharacters": 7026,
+        "budget": 10500
+      },
+      "native-design": {
+        "phases": {
+          "start": 1895,
+          "work": 6110,
+          "finish": 2493
+        },
+        "totalCharacters": 10498,
+        "budget": 10500
+      },
+      "library-check": {
+        "phases": {
+          "start": 1895,
+          "work": 2604,
+          "finish": 2493
+        },
+        "totalCharacters": 6992,
+        "budget": 10500
+      },
+      "native-check": {
+        "phases": {
+          "start": 1895,
+          "work": 2507,
+          "finish": 2493
+        },
+        "totalCharacters": 6895,
+        "budget": 10500
+      },
+      "web-check": {
+        "phases": {
+          "start": 1895,
+          "work": 2671,
+          "finish": 2493
+        },
+        "totalCharacters": 7059,
+        "budget": 10500
+      },
+      "ux-selection": {
+        "phases": {
+          "start": 1895,
+          "work": 2670,
+          "finish": 2493
+        },
+        "totalCharacters": 7058,
+        "budget": 10500
+      },
+      "reverse-design": {
+        "phases": {
+          "start": 1895,
+          "work": 4847,
+          "finish": 2493
+        },
+        "totalCharacters": 9235,
+        "budget": 10500
+      },
+      "reverse-code": {
+        "phases": {
+          "start": 1895,
+          "work": 4706,
+          "finish": 2493
+        },
+        "totalCharacters": 9094,
+        "budget": 10500
+      },
+      "assigned-builder": {
+        "phases": {
+          "start": 1262,
+          "work": 6110,
+          "finish": 2493
+        },
+        "totalCharacters": 9865,
+        "budget": 11000
+      }
+    },
+    "scope": "Declared typical skill-only loading phases; excludes task, domain data, repository instructions and host/system/tool context. Optional details remain reachable, not automatically loaded."
+  },
+  "sharedEntrypoints": {
+    "scope": "Static repository entrypoint guard; no host startup/runtime test",
+    "passed": true,
+    "errors": [],
+    "files": {
+      "AGENTS.md": {
+        "characters": 1785,
+        "utf8Bytes": 1807,
+        "sha256": "f1be3bdba11c9c2865dfa2b7c704fe563dbb9e7d373facbcb517efd62eb56218"
+      },
+      "CLAUDE.md": {
+        "characters": 321,
+        "utf8Bytes": 323,
+        "sha256": "4029ef5de3061c333eb4aeb8c29f859a031755634aa82cc1014d3e3ab76c19d9"
+      },
+      "GEMINI.md": {
+        "characters": 321,
+        "utf8Bytes": 323,
+        "sha256": "489a100d7837f9922d50f39123500c74557ec9182f3550de26e7a27df51c66d7"
+      }
+    },
+    "limitsInCharacters": {
+      "AGENTS.md": 1800,
+      "CLAUDE.md": 500,
+      "GEMINI.md": 500
+    },
+    "combinedCharacters": 2427,
+    "actualHostRecognitionVerified": false,
+    "globalMemoryInspected": false
+  },
+  "skillFiles": {
+    "SKILL.md": {
+      "characters": 1895,
+      "utf8Bytes": 1921,
+      "sha256": "0986db49c7632c21cf4224040b46db5195217565df24e0e483eea0a0f7960189",
+      "characterBudget": 2000
+    },
+    "references/roles/builder.md": {
+      "characters": 1262,
+      "utf8Bytes": 1280,
+      "sha256": "7813b0060d5b913c55cf752af02502b99c46ac8b99977dc6756f41db672cf54a",
+      "characterBudget": 2200
+    },
+    "references/roles/coordinator.md": {
+      "characters": 1797,
+      "utf8Bytes": 1832,
+      "sha256": "c8dd0680d9508e5d1dd6ef9860fbbff2ed7e405cb220288c8a2beb4d2a9e487b",
+      "characterBudget": 2200
+    },
+    "references/roles/mapper.md": {
+      "characters": 1405,
+      "utf8Bytes": 1421,
+      "sha256": "2e5c9f5ac4a31e331bde6e7cccdf5533acb1b8718f888c439fd13cee988da1de",
+      "characterBudget": 2200
+    },
+    "references/roles/repair.md": {
+      "characters": 1165,
+      "utf8Bytes": 1189,
+      "sha256": "d628fc3adb488a618983728d662f0509406fbd5ec8d7e185e41621f655815c2d",
+      "characterBudget": 2200
+    },
+    "references/roles/reviewer.md": {
+      "characters": 2025,
+      "utf8Bytes": 2052,
+      "sha256": "638086cf1ff59536b0406189ce944c361cd38bf46d5bb318647e1309226552e9",
+      "characterBudget": 2200
+    }
+  },
+  "notChecked": [
+    "Actual platform/system/tool prompt",
+    "Automatic global memory",
+    "Actual initial request tokens",
+    "Whether an agent follows lazy loading",
+    "Model quality"
+  ],
+  "date": "2026-12-02",
+  "contextTests": 19,
+  "handoffTests": 37,
+  "skillFormatValidation": "PASS",
+  "independentModelRun": false,
+  "globalInstallationChanged": false
+}

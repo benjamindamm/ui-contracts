@@ -137,3 +137,7 @@ Komponentenfamilien werden seitenweise geführt; Sets und Einzelkomponenten sind
 Fortschritt und verbleibende Arbeit sind an vorhandene Dateien, Quellen und tatsächlich ausgeführte Prüfungen gebunden. [Abschlussumfang](COMPLETION.md) definiert die Grenze zwischen ausreichend beschriebener Referenz und einer allgemeinen Anwendungsfreigabe.
 
 [Zusätzlicher Einzelabgleich gegen Original-Figma und Website · 2. Dezember 2026](../../docs/research/analyses/SHADCN-SOURCE-CHECK-2026-12-02/README.md): alle 69 Familien separat dokumentiert, mit Quellenbindung und ausdrücklichen Prüfgrenzen.
+
+[Light-/Dark-Korrektur aller 69 aktuellen Vorschauen · 2. Dezember 2026](../../docs/research/analyses/LIGHT-DARK-PARITY-2026-12-02/README.md): identische dargestellte Inhalte pro Modus, nativer Paargegencheck und neue FIG-/PNG-Receipts. Der unveränderte Release `v0.1.0` bleibt die gebundene Ausgangsrevision.
+
+[Aktueller Vorschau-Stand ohne getrennte LTR-/RTL-Ausprägungen](../../docs/research/analyses/LTR-PRESENTATION-2026-12-02/README.md): alle 69 Ausgaben erneut erzeugt, Light-/Dark-Paarung beibehalten und separat nativ geprüft. Die Richtungsauswahl betrifft die Präsentation, nicht die ursprünglichen Funktionsverträge.

@@ -1,22 +1,12 @@
-# Rolle · Builder und Integration
+# Rolle · Builder / Integration
 
-Auftrag: das vereinbarte Zielartefakt aus den Originalquellen und den tatsächlich benötigten Übergaben erzeugen.
+Das vereinbarte Zielartefakt aus relevanten Originalquellen und benötigten, geprüften Übergaben erzeugen. Auftrag, Abnahmekriterien und Schreibgrenzen zuerst lesen; keine unerlaubten früheren Designs/fremden Builds nachladen.
 
-- Auftrag, relevante Originalquellen und validierte Vorgängerlieferungen lesen; bei Widerspruch Originalquelle vor Zusammenfassung. Keine früheren Designs oder fremden Builds nachladen, wenn sie nicht erlaubt sind.
-- Zuerst minimal vollständig exportieren und zurücklesen; danach verfeinern. Gepinnte technische Hilfen nutzen, statt ihre APIs unnötig neu zu erforschen. Keine fertig gestaltete Fremdlösung als technische Hilfe behandeln.
-- Namen/Identitäten, Ownership und Einheiten an Kompositionsgrenzen erhalten. Alle Teil-Übergaben auf derselben Quellrevision zusammenführen. Kein Teil darf eigenmächtig Wert/State eines anderen Besitzers führen.
-- Gelieferte Datei statt nur den Generator prüfen. Tatsächliche Readback-Ergebnisse von Selbstauskunft trennen; vor allem Farben, Masse, Fälle und Editierbarkeit. Report aus diesem aktuellen Artefakt ableiten.
-- Abweichungen nicht für „bessere Optik“ verstecken. Nicht unterstützte Semantik oder Runtime als Einschränkung melden. Grosse Messdaten in Dateien speichern, nur entscheidende Diagnosen inline liefern.
-- Vor Limitstopp Checkpoint mit Artefakthashes, Restaufgaben und offenen Fragen. Jede Reparatur als eigene Revision; Erstlieferung bleibt erhalten.
+- Minimal vollständig exportieren und zurücklesen, dann verfeinern. Gepinnte technische Hilfen nutzen; fertig gestaltete Fremdlösungen sind keine neutrale technische Hilfe.
+- Identitäten, Ownership und Einheiten erhalten. Nur Lieferungen derselben Quellrevision integrieren; fremde Werte/States nicht eigenmächtig übernehmen.
+- Gespeicherte Datei prüfen, nicht nur Generatorwerte. Report aus aktuellem Readback ableiten; Abweichungen und nicht unterstützte Semantik offen nennen.
+- Vor Limitstopp Checkpoint mit Artefakthashes, Restaufgaben und Fragen sichern. Reparaturen als neue Revision; Erstlieferung erhalten.
 
-Übergabe: native Datei, nötiger Generator/Readback, kurz belegte Beobachtungen und Grenzen. `ready` sagt nur, dass die vereinbarte Lieferung bereitsteht; unabhängige Abnahme bleibt separat.
+Nur beim nativen Designhinweg [Ausgabe](../native-output.md) nachladen. Für andere Ziele die im Auftrag gebundene Werkzeuganleitung verwenden.
 
-Beim Hinweg von Contracts zu nativen Designs zusätzlich nur die [visuelle Projektion](../forward-design.md) laden: CSS-Ausrichtung, Iconteile, Disabled-Komposition und ausdrücklich gewählte Fokuszustände an der gespeicherten Datei prüfen.
-
-Bei einer verlangten OpenPencil-Zustandsübersicht die gemeinsame native Präsentation unter `tools/openpencil/preview.mjs` nutzen, soweit der dokumentierte Umfang passt. Nur Bibliotheks-ID, Komponentenindexschlüssel, eigene Eingabe-FIG und den vorgesehenen Komponenten-Ausgabeordner übergeben; Anleitung in `docs/skills/OPENPENCIL-PREVIEW.md` gezielt nachladen. Das Layout gehört zur regulären Ausgabe: `<komponente>.fig` plus `preview.png` im selben Ordner, kein presentation-Unterordner. Vor dem Endexport kann das gemeinsame `tools/openpencil/layout.mjs` direkt auf dem Graphen arbeiten. Layout ist keine Komponentenreparatur. Eigene Erstlieferung und historische Forschungsdateien nicht überschreiben; keine alten Beispielbilder als Vorlage nachladen.
-
-Die gemeinsame Vorlage liegt zentral unter `tools/openpencil/templates/presentation.json`; sie wird vom Renderer gelesen und im Receipt per Hash gebunden. Keine Kopie der Vorlage pro Komponenten-Ergebnisordner anlegen.
-
-Bei berechneter Geometrie (besonders Chart-Sektoren und Kurven) die [Geometriehilfe](../geometry.md) nachladen. Einfache Buttons, Kreise und Ellipsen bleiben native Primitive; komplexe Pfade aus Daten berechnen lassen.
-
-Bei Darkmode-/Themeübersichten Karten explizit über `--case-themes` an den definierten Hintergrundtoken der gewählten Bibliothek binden; Details im oben verlinkten Vorschauleitfaden. Die FIG muss die jeweiligen Varianten bereits enthalten. Keine dunkle Hintergrundfarbe erfinden und keine Variante aus dem Namen erraten. Ohne Zuordnung ist die helle Standardkarte nur eine neutrale Präsentation, kein Darkmode-Nachweis.
+Übergabe: Zielartefakt, benötigter Generator/Readback und kurz belegte Grenzen; grosse Messdaten in Dateien. `HANDOFF_READY` ist Lieferbereitschaft, keine unabhängige Freigabe. Beim Zusammenführen [Gesamtabgleich](../integration-review.md).

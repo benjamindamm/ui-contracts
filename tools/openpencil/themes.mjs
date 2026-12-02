@@ -22,7 +22,7 @@ export function resolveCaseThemes(ids,mapping,tokens,style){
  return ids.map(id=>{
   if(!Object.hasOwn(mapping,id))return {mode:'unspecified',background:style.colors.surface,caption:style.colors.muted,border:style.colors.border,backgroundToken:null};
   const entry=mapping[id];
-  if(!entry||!['light','dark'].includes(entry.mode)||typeof entry.backgroundToken!=='string'||Object.keys(entry).some(k=>!['mode','backgroundToken'].includes(k)))throw Error('Explicit mode and backgroundToken required for case: '+id);
+  if(!entry||!['light','dark'].includes(entry.mode)||typeof entry.backgroundToken!=='string'||Object.keys(entry).some(k=>!['mode','backgroundToken','caseId'].includes(k)))throw Error('Explicit mode and backgroundToken required for case: '+id);
   return {mode:entry.mode,background:colorToken(tokens,entry.backgroundToken),caption:entry.mode==='dark'?style.darkCard.caption:style.colors.muted,border:entry.mode==='dark'?style.darkCard.border:style.colors.border,backgroundToken:entry.backgroundToken};
  });
 }

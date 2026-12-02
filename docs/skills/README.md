@@ -14,6 +14,12 @@
 
 **Erwartetes Ergebnis:** Ein quellengebundener Entwurf mit nachvollziehbarer Komponentenwahl, offenen Fragen und ausgewiesener Prüfung. Der Skill führt durch die Arbeit; eine vollständig richtige Ausgabe ist dadurch nicht garantiert.
 
+## Kleine Kontexte, gezielte Regeln
+
+Der Skill startet mit einer kurzen Aufgabenauswahl. Bei Contractarbeit folgt nur die betroffene Domänenkarte (CEM, DTCG/CSS, SCXML oder HTML/ARIA); bei Prüfungen nur der passende Zielprüfweg. Werkzeugdetails, Forschungsbelege und grosse Quelldateien bleiben erreichbar und werden bei Bedarf nachgeladen. Beim Abschluss werden die betroffenen Domänen und ihre Verbindungen gemeinsam abgeglichen.
+
+Dies sind Arbeitskarten eines installierbaren Skills, keine automatisch parallel gestarteten Agenten. [Aufbau und geprüfte Ladewege](../research/analyses/SKILL-REFACTOR-2026-12-02/README.md).
+
 ## Nur den passenden Arbeitsweg laden
 
 Der Skill bündelt Schnittstelle, Gestaltung, Verhalten und Barrierefreiheit. UX-Eignung unterstützt die Komponentenwahl. Ein Worker mit Rollenauftrag beginnt stattdessen mit seiner Taskdatei und Rollenkarte; Detailquellen folgen nach Bedarf.

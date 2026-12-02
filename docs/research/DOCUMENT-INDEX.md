@@ -8,6 +8,9 @@ Die Stammübersicht und Zähler der Kandidatenrecherche gehören zum Abschlussst
 
 | Dokument | Inhalt |
 | --- | --- |
+| [Vorschauen ohne LTR-/RTL-Aufteilung](analyses/LTR-PRESENTATION-2026-12-02/README.md) | Aktueller Nachfolgestand: 69 neu erzeugte und nativ geprüfte Light-/Dark-Ausgaben |
+| [Skill-Längen und Kontextlast](analyses/SKILL-CONTEXT-REVIEW-2026-12-02/README.md) | Statischer Überblick, große Nachladeketten und Vorschläge zur Aufteilung; noch keine Skill-Umstrukturierung |
+| [Light-/Dark-Paarung · alle aktuellen Vorschauen](analyses/LIGHT-DARK-PARITY-2026-12-02/README.md) | Verbindliche native Abnahme und 69 korrigierte FIG-/PNG-Ausgaben |
 | [Shadcn · Einzelabgleich mit Figma und Website](analyses/SHADCN-SOURCE-CHECK-2026-12-02/README.md) | 69 individuelle Prüfblätter, direkt neu gelesene Figma-Beobachtungen und aktuelle Base-UI-Dokumentation |
 | [Shadcn · alle 69 Contracts geprüft](analyses/SHADCN-COMPLETE-2026-12-02/README.md) | Vollständigkeitsabgleich, Referenztests, Quellenbindung und bereinigte Werkzeuge |
 | [Zweiter unabhängiger Ordnungsreview](analyses/REPO-ORDER-SECOND-PASS-2026-12-02/README.md) | Frischer Review, Befunde und nachgeprüfte Bereinigung |
@@ -178,3 +181,7 @@ Die einzelnen Berichte sind hier zusätzlich vollständig nach Pfad auffindbar; 
 ## Experimentordner
 
 [106 Gruppen mit direkten Links zu Berichten und Rohresultaten](experiments/INDEX.md). In den Ordnern stehen je nach Versuch Vorregistrierung, Original-/Eigenartefaktmanifest, ausführbarer Forschungszusatz und erhaltene Erst-/Korrekturläufe. Rohresultate und Code sind keine zusätzlich beschlossenen Produktformate.
+
+## Skill-Einstiege · 2. Dezember 2026
+
+[Umgesetzte Kürzung und gezielte Ladewege](analyses/SKILL-REFACTOR-2026-12-02/README.md) · Nachfolger des statischen Längenreviews; mit Datei-Metrik und aktuellen Prüfbelegen.

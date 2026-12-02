@@ -1,10 +1,13 @@
 // Shared presentation template only. No component values or internal coordinates are authored here.
 import {readFileSync} from 'node:fs';
 import {resolveCaseThemes} from './themes.mjs';
+import {pairCaption} from './theme-pairs.mjs';
 import {computeDescendantVisualBounds} from './node_modules/@open-pencil/scene-graph/dist/geometry.js';
 export const TEMPLATE_URL=new URL('./templates/presentation.json',import.meta.url);
 export function validateTemplate(value){
  if(!value||value.version!=='native-presentation/1')throw Error('Unsupported presentation template version');
+ if(value.directionPresentation!=='ltr-only/1')throw Error('Presentation must omit the LTR/RTL split');
+ if(value.themePairing?.format!=='light-dark-pairs/1'||value.themePairing.requiredForComplete!==true||JSON.stringify(value.themePairing.order)!=='["light","dark"]')throw Error('Light/Dark pairing is mandatory for Complete');
  for(const key of ['columns','margin','gap','padding','captionHeight','captionGap','headerHeight','footerHeight','minCardWidth','cardRadius','borderWeight'])if(!Number.isFinite(value[key])||value[key]<=0)throw Error('Invalid presentation template: '+key);
  if(!Number.isInteger(value.columns)||value.columns<1||value.columns>4)throw Error('Invalid column count');
  for(const key of ['background','surface','border','text','muted'])if(!/^#[0-9A-F]{6}$/.test(value.colors?.[key]))throw Error('Invalid presentation color: '+key);
@@ -52,7 +55,7 @@ export function plan(bounds,columns=STYLE.columns){
  return {style:STYLE.version,columns,width:STYLE.margin*2+Math.min(columns,bounds.length)*cardWidth+(Math.min(columns,bounds.length)-1)*STYLE.gap,
  height:y-STYLE.gap+STYLE.margin+STYLE.footerHeight,cards};
 }
-export function apply(graph,cases,ids,layout,{title,subtitle,fontFamily,caseThemes=resolveCaseThemes(ids,{},null,STYLE)}){
+export function apply(graph,cases,ids,layout,{title,subtitle,fontFamily,pairs=null,caseThemes=resolveCaseThemes(ids,{},null,STYLE)}){
  if(caseThemes.length!==cases.length)throw Error('Case-theme count mismatch');
  const page=graph.getPages()[0],oldChildren=[...page.childIds],keep=new Set(cases.map(n=>n.id));
  const retained=new Set();const collect=n=>{retained.add(n.id);for(const id of n.childIds)collect(graph.getNode(id));};cases.forEach(collect);
@@ -65,7 +68,7 @@ export function apply(graph,cases,ids,layout,{title,subtitle,fontFamily,caseThem
  cases.forEach((node,i)=>{
   const c=layout.cards[i],theme=caseThemes[i];const card=graph.createNode('FRAME',board.id,{name:'Case / '+ids[i],x:c.x,y:c.y,width:c.width,height:c.height,
    fills:[solid(theme.background)],strokes:[{...solid(theme.border),weight:STYLE.borderWeight,align:'INSIDE'}],cornerRadius:STYLE.cardRadius,clipsContent:false,layoutMode:'NONE'});
-  text(card.id,'presentation/caption',STYLE.padding,STYLE.padding,c.width-STYLE.padding*2,STYLE.captionHeight,`${String(i+1).padStart(2,'0')}  ${ids[i]}`,STYLE.typography.captionSize,400,theme.caption);
+  text(card.id,'presentation/caption',STYLE.padding,STYLE.padding,c.width-STYLE.padding*2,STYLE.captionHeight,pairs?pairCaption(pairs[Math.floor(i/2)].caseId,i%2?'dark':'light',Math.floor(i/2)):`${String(i+1).padStart(2,'0')}  ${ids[i]}`,STYLE.typography.captionSize,400,theme.caption);
   graph.reparentNode(node.id,card.id);graph.updateNode(node.id,{x:c.componentX,y:c.componentY});
  });
  text(board.id,'presentation/footer',STYLE.margin,layout.height-STYLE.margin-24,layout.width-STYLE.margin*2,24,`Statisches Design · Originalgrösse 1:1 · ${STYLE.version}`,STYLE.typography.footerSize,400,STYLE.colors.muted);

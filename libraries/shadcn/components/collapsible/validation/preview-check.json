@@ -1,87 +1,227 @@
 {
-  "format": "shadcn-native-preview-check/1",
-  "source": {
-    "path": ".figma-pool/shadcn.fig",
-    "sha256": "ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5",
-    "page": "72:2724"
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "scope": "native-source-matrix-light-dark-parity",
+  "style": "native-presentation/1",
+  "themePairing": {
+    "format": "light-dark-pairs/1",
+    "directionPolicy": "ltr-only/1",
+    "scope": "native-source-matrix",
+    "source": {
+      "commit": "2b72f6169d058b8a2a094e466e25f132c71dfabf",
+      "path": "libraries/shadcn/components/collapsible/collapsible.fig",
+      "sha256": "b51730a82c86982f3da8e6f2a47382dace29dd775e6cf701c2cf4a1e683654c7"
+    },
+    "cases": [
+      {
+        "caseId": "Collapsible",
+        "light": {
+          "nodeName": "pair-0/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-0/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      }
+    ],
+    "check": {
+      "format": "light-dark-pairs/1",
+      "overall": "PASS_LIMITED",
+      "pairs": 1,
+      "rows": [
+        {
+          "caseId": "Collapsible",
+          "lightNode": "0:9",
+          "darkNode": "0:357"
+        }
+      ],
+      "notChecked": [
+        "Semantic correctness of the component colors and internal state",
+        "Pixel or accessibility equivalence"
+      ]
+    }
   },
-  "inputs": {
-    "libraries/shadcn/components/collapsible/component.json": "4bf0df6dd91990bd646b0de675ca1a30ee84286c3c141dcca05d8846edc76368",
-    "libraries/shadcn/components/collapsible/figma/figma-observations.json": "53423fd033cc672b472aa5418862dbac64f1cd3624957f23eea8f2d28f054ede",
-    "libraries/shadcn/components/collapsible/stories.json": "55cae47985f25ff1d6a129a718265f1b77cf7a28a06c037fea215d7151fb4a9c",
-    "apps/shadcn-react/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "tools/openpencil/export-shadcn-families.mjs": "b73ff3c503cc051d2343181d924aec4b4a9c0dd0b2ba2a8d0c7e53c8a950f76e"
+  "directionProjection": [
+    {
+      "caseId": "Collapsible",
+      "mode": "light",
+      "removedRoots": 12,
+      "reasons": [
+        {
+          "id": "0:3589",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3592",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3599",
+          "name": "Dir=RTL",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3612",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3615",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3629",
+          "name": "Dir=RTL, Variant=Key-value",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3634",
+          "name": "Dir=RTL, Variant=Title-description",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3677",
+          "name": "Frame 11",
+          "reason": "dedicated-rtl-example"
+        },
+        {
+          "id": "0:3681",
+          "name": "Component preview",
+          "reason": "example-following-rtl-heading"
+        },
+        {
+          "id": "0:3682",
+          "name": "RTL",
+          "reason": "explicit-rtl-variant-or-section"
+        }
+      ]
+    },
+    {
+      "caseId": "Collapsible",
+      "mode": "dark",
+      "removedRoots": 12,
+      "reasons": [
+        {
+          "id": "0:3589",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3592",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3599",
+          "name": "Dir=RTL",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3612",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3615",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3629",
+          "name": "Dir=RTL, Variant=Key-value",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3634",
+          "name": "Dir=RTL, Variant=Title-description",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:3677",
+          "name": "Frame 11",
+          "reason": "dedicated-rtl-example"
+        },
+        {
+          "id": "0:3681",
+          "name": "Component preview",
+          "reason": "example-following-rtl-heading"
+        },
+        {
+          "id": "0:3682",
+          "name": "RTL",
+          "reason": "explicit-rtl-variant-or-section"
+        }
+      ]
+    }
+  ],
+  "changedPaintNodes": 172,
+  "nativeModeResolution": true,
+  "materializedInstances": true,
+  "layout": {
+    "style": "native-presentation/1",
+    "columns": 2,
+    "width": 2232,
+    "height": 3096,
+    "cards": [
+      {
+        "index": 0,
+        "x": 32,
+        "y": 144,
+        "width": 1072,
+        "height": 2872,
+        "componentX": 24,
+        "componentY": 64
+      },
+      {
+        "index": 1,
+        "x": 1128,
+        "y": 144,
+        "width": 1072,
+        "height": 2872,
+        "componentX": 24,
+        "componentY": 64
+      }
+    ]
+  },
+  "rasterScale": 0.8960573476702509,
+  "fontInputs": {
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
+    "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+  },
+  "previewRevision": {
+    "method": "New native materialized Light/Dark readback; original editable source bound by Git commit and SHA-256",
+    "pngSize": [
+      2000,
+      2775
+    ],
+    "renderScale": 0.8960573476702509
   },
   "outputs": {
-    "collapsible.fig": "b51730a82c86982f3da8e6f2a47382dace29dd775e6cf701c2cf4a1e683654c7",
-    "preview.png": "d8a049385a892205e8c7f4c84f22f1195ba872d1874cb2630a657d5aa061fb5d"
+    "collapsible.fig": "78b3b986f225053d65f433d6442aaf0289b64391ee32391f8292e3d8cf70feed",
+    "preview.png": "fa70a8bc1456eb8e5d53e84553c615e83f6bf61e21008376468f050529f5a243"
   },
-  "checks": {
-    "nativeExtract": true,
-    "editableReadbackFrames": [
-      {
-        "sourceNode": "1947:1199",
-        "importedNode": "0:14659",
-        "readbackNode": "0:3575",
-        "name": "Collapsible",
-        "width": 1024,
-        "height": 2777,
-        "children": 11
-      }
-    ],
-    "nodeCount": 4729,
-    "sourceFrameIds": [
-      "1947:1199"
-    ],
-    "importedFrameIds": [
-      "0:14659"
-    ],
-    "pngSize": [
-      1024,
-      2777
-    ],
-    "renderScale": 1
-  },
-  "limitations": [
-    "Static native import, not a running UI.",
-    "PNG is a scaled documentation overview, not a pixel fidelity comparison.",
-    "Source images and variable dependencies are retained where the importer resolves them.",
-    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit.",
-    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit."
+  "notChecked": [
+    "Every semantic/runtime story: this matrix covers all cases displayed in the bound native baseline",
+    "Pixel identity with browser or Figma",
+    "Interactivity, accessibility or contrast certification",
+    "Reusable imported instance linkage: descendants are materialized to avoid ambiguous source addresses"
   ],
-  "previewRevision": {
-    "method": "Exported FIG readback with local fonts and Arabic fallback",
-    "inputs": {
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
-      "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
-      "tools/openpencil/refresh-shadcn-previews.mjs": "39f44ee3560af5fff853c6be97665db4dccc73fe9db0634043b15232a1f9b0c6",
-      "tools/openpencil/shadcn-rendering.mjs": "c5ce0a1c9b7988593203728aeb349fe61b0b729ff2755ee4587058493274910b",
-      "tools/openpencil/render-isolated.mjs": "c660038bff9c59feb0353907874bb678abae99d356dc933c1c7dd2314f1356b1"
-    },
-    "sourceFrames": [
-      {
-        "sourceNode": "1947:1199",
-        "readbackNode": "0:3575",
-        "sourceSize": [
-          1024,
-          2777
-        ],
-        "readbackSize": [
-          1024,
-          2777
-        ],
-        "geometryMatch": true
-      }
-    ],
-    "pngSize": [
-      1024,
-      2777
-    ],
-    "renderScale": 1,
-    "arabicFallback": "Noto Naskh Arabic"
+  "validationTools": {
+    "tools/openpencil/verify-theme-pairs.mjs": "ae1154ad9c85606af81c1dfba49f0386269ac5ad9899952547a9ff0641f64a0d",
+    "tools/openpencil/theme-pairs.mjs": "1b6558c66b5bdcc4d424adf8be7420b646d416fabab1d4a80cfc2dbbbf47536b",
+    "tools/openpencil/native-pair-source.mjs": "18a5c01609f1b9bef451373e19fd0c1550777d25446a6f86f0fe0cd4e8826e6d",
+    "tools/openpencil/direction-projection.mjs": "98264d9384952d4bfa7768aafa1c795b3ee8465a32677db482e65c01d9226ca1"
+  },
+  "presentationInputs": {
+    "tools/openpencil/templates/presentation.json": "625a9cb0129e6c08f297ac3d3ba49162fd39eb17de9dda443df012a4e9377426",
+    "libraries/shadcn/tokens.json": "cad8d352106522b66f01a3ea2105de5b04e29dc40da925e6d13947270534255a"
   }
 }

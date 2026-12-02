@@ -5,6 +5,8 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {resolveCaseThemes} from './themes.mjs';
+import {pairedCases,inspectPairs} from './theme-pairs.mjs';
+import {presentationStoryIds,DIRECTION_POLICY} from './direction-projection.mjs';
 import {snapshot,selectCases,caseBounds,plan,apply,assertContained,STYLE,TEMPLATE_URL} from './layout.mjs';
 import * as core from './node_modules/@open-pencil/core/dist/index.js';
 import * as headless from './node_modules/@open-pencil/core/dist/io/formats/raster/headless.js';
@@ -19,7 +21,8 @@ async function boundFile(base,rel){if(typeof rel!=='string'||rel.startsWith('/')
 const indexPath=await boundFile(lib,'library.json'),index=JSON.parse(await readFile(indexPath));
 const cp=await boundFile(lib,index.components[opt['--component']]);const component=JSON.parse(await readFile(cp));
 const storiesPath=await boundFile(dirname(cp),component.stories),stories=JSON.parse(await readFile(storiesPath));
-const ids=stories.stories.map(s=>s.id);
+const storyIds=presentationStoryIds(stories);
+let ids=storyIds;
 const themeBindings=[];let themeMapping={},themeTokens=null;
 if(opt['--case-themes']){
  const themePath=await realpath(resolve(opt['--case-themes'])),tokensPath=await boundFile(lib,'tokens.json');
@@ -27,6 +30,8 @@ if(opt['--case-themes']){
  themeMapping=JSON.parse(themeBytes);themeTokens=JSON.parse(tokenBytes);
  themeBindings.push({path:relative(repo,themePath),sha256:sha(themeBytes)},{path:relative(repo,tokensPath),sha256:sha(tokenBytes)});
 }
+const pairs=pairedCases(storyIds,themeMapping);
+if(pairs)ids=pairs.flatMap(p=>[p.light.nodeName,p.dark.nodeName]);
 const caseThemes=resolveCaseThemes(ids,themeMapping,themeTokens,STYLE);
 const input=await realpath(resolve(opt['--input']));let output=resolve(opt['--output']);
 let ancestor=output;while(true){try{output=resolve(await realpath(ancestor),relative(ancestor,output));break;}catch(e){if(e.code!=='ENOENT')throw e;ancestor=dirname(ancestor);}}
@@ -40,13 +45,13 @@ for(const name of [figName,'preview.png','preview-check.json']){
 }
 const source=await readFile(input),sourceHash=sha(source);const graph=await core.parseFigFile(source.buffer.slice(source.byteOffset,source.byteOffset+source.byteLength),{populate:'all'});
 const cases=selectCases(graph,ids);const before=cases.map(n=>snapshot(graph,n));
-const layout=plan(cases.map(n=>caseBounds(graph,n)),STYLE.columns);
+const layout=plan(cases.map(n=>caseBounds(graph,n)),pairs?2:STYLE.columns);
 if(layout.width>16384||layout.height>16384||layout.width*layout.height>32000000)throw Error('Presentation exceeds bounded raster size; split into separate pages/runs');
 const localFonts=JSON.parse(execFileSync('python3',[join(repo,'tools/fonts/check.py'),'--repo',repo,'--library',opt['--library']],{encoding:'utf8'}));
 if(localFonts.overall!=='PASS_LIMITED')throw Error('A validated local fonts.json is required for reproducible rendering');
 const family=localFonts.faces[0].family;
 if(!localFonts.faces.some(f=>f.family===family&&f.weight===400)||!localFonts.faces.some(f=>f.family===family&&f.weight===700))throw Error('Presentation captions require local regular 400 and bold 700 faces');
-apply(graph,cases,ids,layout,{title:opt['--component'],subtitle:`${opt['--library']} · Definition ${opt['--definition-revision']??'nicht mitgeliefert'} · ${ids.length} Zustände`,fontFamily:family,caseThemes});
+apply(graph,cases,ids,layout,{title:opt['--component'],subtitle:`${opt['--library']} · Definition ${opt['--definition-revision']??'nicht mitgeliefert'} · ${pairs?pairs.length+' Zustände · Light / Dark':ids.length+' Zustände'}`,fontFamily:family,caseThemes,pairs});
 const stable=v=>JSON.stringify(v),assertSame=(g,ns,stage)=>{for(let i=0;i<ns.length;i++)if(stable(before[i])!==stable(snapshot(g,ns[i])))throw Error('Component invariant changed at '+stage+': '+ids[i]);assertContained(g,ns,layout,caseThemes);};
 assertSame(graph,cases,'presentation composition');
 let networkAttempts=0;globalThis.fetch=async()=>{networkAttempts++;throw Error('Network disabled: fonts must be local');};
@@ -62,6 +67,7 @@ const fig=await core.exportFigFile(graph);await writeFile(join(output,figName),f
 const parsed=await core.parseFigFile(fig.buffer.slice(fig.byteOffset,fig.byteOffset+fig.byteLength),{populate:'all'});
 const outCases=ids.map(id=>{const found=[...parsed.getAllNodes()].filter(n=>n.name===cases[ids.indexOf(id)].name&&['FRAME','GROUP','COMPONENT','INSTANCE'].includes(n.type));if(found.length!==1)throw Error('Ambiguous roundtrip case '+id);return found[0];});
 assertSame(parsed,outCases,'FIG readback');
+const themePairCheck=pairs?inspectPairs(parsed,pairs,caseThemes):null;
 const page=parsed.getPages()[0],png=await headless.headlessRenderNodes(parsed,page.id,page.childIds,{scale:1,format:'PNG'});
 if(!png||networkAttempts)throw Error('Render failed or attempted network access');assertSame(parsed,outCases,'PNG rendering');
 for(const f of localFonts.faces){const a=f.assets.find(a=>a.format==='truetype');if(core.fontManager.loadedFontSource(f.family,f.openpencilStyle)!=='library-asset:'+a.sha256)throw Error('Font source changed');}
@@ -73,6 +79,7 @@ const receipt={overall:'PASS_LIMITED',release:false,scope:'native-presentation-a
  input:{path:relative(repo,input),sha256:sourceHash},definitionRevision:opt['--definition-revision']??null,
  selectedLibrary:opt['--library'],component:component.id,bindings:[indexPath,cp,storiesPath].map(p=>({path:relative(repo,p)})),
  caseThemes:ids.map((id,i)=>({id,...caseThemes[i]})),themeBindings,
+ themePairing:pairs?{format:'light-dark-pairs/1',directionPolicy:DIRECTION_POLICY,cases:pairs,check:themePairCheck}:null,
  layout,presentationTemplate:{path:relative(repo,fileURLToPath(TEMPLATE_URL)),sha256:sha(await readFile(TEMPLATE_URL))},networkAttempts,licenseEvidence:localFonts.licenseEvidence,
  cases:ids.map((id,i)=>({id,nodes:count(before[i]),beforeSha256:sha(stable(before[i])),afterSha256:sha(stable(snapshot(parsed,outCases[i]))),unchanged:true})),
  comparedProperties:'All own native properties recursively except node ids, parent/child id bookkeeping, root x/y, source/import metadata and documented renderer caches; child order and relative descendant x/y retained',

@@ -1,6 +1,13 @@
 {
   "version": "native-presentation/1",
   "columns": 2,
+  "directionPresentation": "ltr-only/1",
+  "themePairing": {
+    "format": "light-dark-pairs/1",
+    "requiredForComplete": true,
+    "order": ["light", "dark"],
+    "identity": "stories.stories[].id"
+  },
   "margin": 32,
   "gap": 24,
   "padding": 24,

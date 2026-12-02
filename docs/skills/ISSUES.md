@@ -254,3 +254,21 @@ Der Einzelabgleich aller 69 Familien gegen Original-Figma und Website fand einen
 ## 2026-12-02 · Preview als Pflicht für Complete
 
 Der Ordnercheck behandelte das gesamte Preview-/FIG-/Receiptpaket bisher als optional und akzeptierte vollständige Coverage auch ohne Vorschau. `complete` ohne `preview.png` wird nun mit `COMPLETE_PREVIEW_REQUIRED` abgelehnt. Vorhandene Ausgaben benötigen weiterhin FIG, PNG-Signatur und übereinstimmende Hashes im Preview-Receipt. Drafts dürfen ohne Ausgaben bleiben. Regressionen prüfen vollständig zugeordnete Contracts ohne Preview, den positiven vollständigen Fall und eine leere PNG trotz aktualisiertem Hash. Die Prüfung belegt Ablage/Format/Integrität; sie bewertet nicht die Bildgestaltung. [Verbindliche Ordnerstruktur](../../libraries/README.md#komponentenordner).
+
+## 2026-12-02 · Light-/Dark-Parität für Complete
+
+Gleiche Zustandsidentitäten in Light/Dark waren bislang nicht verpflichtend. Der Complete-Check verlangt nun native Gegenstücke mit passender Beschriftung, Geometrie und Hintergrundtoken. Alle 69 aktuellen Shadcn-Ausgaben sind neu erzeugt und gegengeprüft. Aufgetretene Auswahl-/Importprobleme (Abhängigkeitsseite statt Primärrahmen; kollidierende Instanzadressen) sowie Codec-Vergleichsgrenzen sind mit Ursache, Reparatur und Gegenfällen dokumentiert. [Einzelzahlen, Nachweise und Grenzen](../research/analyses/LIGHT-DARK-PARITY-2026-12-02/README.md).
+
+## 2026-12-02 · Vorschauen ohne getrennte Richtungsvarianten
+
+Die gewünschte LTR-only-Präsentation benötigt mehr als das Entfernen der Richtungsüberschrift: Im Figma-Quellmodell stehen Überschrift/Beschreibung und das eigentliche RTL-Beispiel teilweise als Geschwisterrahmen nebeneinander. Die Projektion entfernt den zusammengehörigen Abschnitt, ausdrücklich markierte RTL-Varianten und Richtungslabel samt Trennern. Native Paarprüfung und Quellenvergleich verwenden dieselbe ausdrücklich deklarierte Auswahlregel; normale fremdsprachige Nutzdaten bleiben erhalten. Eigene Gegenfälle sichern getrennte Überschrift/Beispielrahmen und dekorierte Richtungsspalten. [Aktueller Projektionsnachweis](../research/analyses/LTR-PRESENTATION-2026-12-02/README.md).
+
+## 2026-12-02 · Zu breite Nachladekarten und nicht portable Skillverweise
+
+**Beleg:** Kern 3.174, Autorenreferenz 5.807, Prüfkarte 7.987 und Builderrolle 3.409 Zeichen; bisheriger Guard begrenzte keine deklarierte Nachladekette. Drei relative Repo-Markdownlinks lagen bei separater Skillinstallation ausserhalb des Skillpakets. Das sind strukturelle Fehlerquellen, kein Nachweis eines konkreten Modellfehlers.
+
+**Ursache:** Mehrere Arbeitswege und Adapterdetails wurden zusammen geladen; die Repositoryposition des Skills wurde bei Verweisen vorausgesetzt.
+
+**Reparatur:** Kurzer Router, vier gezielte Domänenkarten, getrennte Zielprüfungen und native Ausgabe; Bootstrap-/Übergabedetails nur für Koordination. Repo-Werkzeuge ausdrücklich vom gewählten Repository auflösen. Bestehende Einstiegspfade und Gesamtabgleich bleiben erhalten.
+
+**Regression:** Kontextguard prüft tiefe interne Verweise, portable Links und deklarierte kumulative Ladebudgets. 19 Kontext- sowie 37 Übergabetests bestanden. [Revision und Grenzen](../research/analyses/SKILL-REFACTOR-2026-12-02/README.md). Keine globale Installation überschrieben, keine Modellqualität behauptet.

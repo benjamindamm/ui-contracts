@@ -6,6 +6,8 @@ import tempfile
 import unittest
 import base64
 from zipfile import ZipFile
+from unittest.mock import patch
+from types import SimpleNamespace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -97,14 +99,40 @@ class ComponentLayoutTests(unittest.TestCase):
         self.definition['status'] = 'complete'
         self.write_component_and_record(mapped=True)
         self.add_preview()
-        self.assertEqual(self.inspect()['overall'], 'PASS_LIMITED')
+        # Native FIG behavior is exercised independently in test_theme_pairs.mjs.
+        with patch.object(check_layout.subprocess, 'run', return_value=SimpleNamespace(returncode=0,stdout='{"overall":"PASS_LIMITED"}',stderr='')) as verifier:
+            self.assertEqual(self.inspect()['overall'], 'PASS_LIMITED')
+            self.assertIn('verify-theme-pairs.mjs', verifier.call_args.args[0][1])
 
     def add_preview(self):
         (self.component / 'preview.png').write_bytes(base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aR1sAAAAASUVORK5CYII='))
         with ZipFile(self.component / 'choice.fig', 'w') as archive:
             archive.writestr('test-fixture', 'Only the existing ZIP format gate is exercised here')
         outputs = {name: check_layout.digest(self.component / name) for name in ['choice.fig', 'preview.png']}
-        (self.validation / 'preview-check.json').write_text(json.dumps({'outputs': outputs}))
+        (self.validation / 'preview-check.json').write_text(json.dumps({'outputs': outputs,'themePairing':{'format':'light-dark-pairs/1'}}))
+
+    def test_complete_without_native_pairing_is_rejected(self):
+        self.definition['status'] = 'complete'
+        self.write_component_and_record(mapped=True)
+        self.add_preview()
+        p = self.validation / 'preview-check.json'
+        record = json.loads(p.read_text());record['themePairing'] = None
+        p.write_text(json.dumps(record))
+        self.assert_error('PREVIEW_THEME_PAIRING_REQUIRED')
+
+    def test_complete_with_failed_native_pairing_is_rejected(self):
+        self.definition['status'] = 'complete'
+        self.write_component_and_record(mapped=True)
+        self.add_preview()
+        with patch.object(check_layout.subprocess, 'run', return_value=SimpleNamespace(returncode=2,stdout='{"overall":"FAIL","detail":"missing native dark state"}',stderr='')):
+            self.assert_error('PREVIEW_THEME_PAIRING_INVALID')
+
+    def test_native_verifier_unavailable_blocks_complete(self):
+        self.definition['status'] = 'complete'
+        self.write_component_and_record(mapped=True)
+        self.add_preview()
+        with patch.object(check_layout.subprocess, 'run', side_effect=OSError('node unavailable')):
+            self.assert_error('PREVIEW_THEME_PAIRING_BLOCKED')
 
     def test_complete_without_preview_is_rejected_even_with_full_coverage(self):
         self.definition['status'] = 'complete'

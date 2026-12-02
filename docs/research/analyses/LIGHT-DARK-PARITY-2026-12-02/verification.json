@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "overall": "PASS_LIMITED",
+  "checks": {
+    "libraryRegressionTests": {
+      "passed": 123
+    },
+    "presentationRegressionTests": {
+      "passed": 35
+    },
+    "completeGate": {
+      "families": 69,
+      "pairs": 98,
+      "result": "PASS_LIMITED",
+      "receiptSha256": "eda3597376e1b4b1d845d5b62d628500f8dbe87d52d8831a49425bbb536ef74d"
+    },
+    "sourceCoverageIsolated": {
+      "result": "PASS_LIMITED",
+      "families": 69,
+      "errors": [],
+      "receiptSha256": "aad77ad66cb7adc2a0f1948a4712d6ea28cfa8460203c5433d158d3c2167f708"
+    },
+    "visualContactSheets": {
+      "reviewed": 4,
+      "scope": "Thumbnail-level comparison, plus detailed Button and Accordion inspection; not pixel equivalence"
+    },
+    "pairedRefreshIsolated": {
+      "component": "button",
+      "result": "PASS_LIMITED",
+      "pngByteIdentical": true
+    },
+    "preservation": {
+      "changedCurrentOutputFiles": 207,
+      "fourDomainDefinitionsUnchanged": true,
+      "releaseTagAndManifestUnchanged": true,
+      "preexistingRootReadmeAndAppFilesUnchanged": 254,
+      "noNewEvidenceArchives": true
+    }
+  },
+  "tools": {
+    "tools/libraries/check_layout.py": "2c11e90563bff18c41e36296ddd4eaaf00fba8287fc6d5bac4894f8e7c7f8e32",
+    "tools/openpencil/templates/presentation.json": "1f67d53a5ede37b86b491309f85a932b434caba556dfa9a1131862a022a11117",
+    "tools/openpencil/layout.mjs": "755f9130b2db1f8a50cdac310c6f61d83856e82eb7ff252ce250894dca151821",
+    "tools/openpencil/themes.mjs": "62c8babe3e871538508ec1dbd727c87e86026a4431abd0e2f7cf27238876f15c",
+    "tools/openpencil/theme-pairs.mjs": "8be391dd1d223ff0c39a988a4021d51e56c5c2f381fc62ca2a7333f818e666e1",
+    "tools/openpencil/native-pair-source.mjs": "18a5c01609f1b9bef451373e19fd0c1550777d25446a6f86f0fe0cd4e8826e6d",
+    "tools/openpencil/verify-theme-pairs.mjs": "d84ba54bdf6f573c3f259cab60f8d57d2358085f2a3d71a3766d3ea2a2d3f5d8",
+    "tools/openpencil/rebuild-theme-pairs.mjs": "c4bd5d7641f247b726dd222434f80728acd840d724cf66eefb0a93947d2ede30",
+    "tools/openpencil/refresh-shadcn-previews.mjs": "822d54105d10544702b1fc1a7200bccf16481a61869583cff09397500db891d3"
+  },
+  "notChecked": [
+    "Every semantic runtime story rendered as its own native case",
+    "Preservation of all imported component/instance linkage",
+    "Live OpenPencil GUI, browser interactions, screenreader or contrast certification",
+    "Pixel equality with Figma or the original single-theme PNGs"
+  ]
+}

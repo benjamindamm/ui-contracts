@@ -1,87 +1,207 @@
 {
-  "format": "shadcn-native-preview-check/1",
-  "source": {
-    "path": ".figma-pool/shadcn.fig",
-    "sha256": "ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5",
-    "page": "72:2720"
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "scope": "native-source-matrix-light-dark-parity",
+  "style": "native-presentation/1",
+  "themePairing": {
+    "format": "light-dark-pairs/1",
+    "directionPolicy": "ltr-only/1",
+    "scope": "native-source-matrix",
+    "source": {
+      "commit": "2b72f6169d058b8a2a094e466e25f132c71dfabf",
+      "path": "libraries/shadcn/components/calendar/calendar.fig",
+      "sha256": "291a5daadc032a92910a7185605ce91302a1b881ed59f29b18650d58e5fa754e"
+    },
+    "cases": [
+      {
+        "caseId": "Calendar",
+        "light": {
+          "nodeName": "pair-0/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-0/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      }
+    ],
+    "check": {
+      "format": "light-dark-pairs/1",
+      "overall": "PASS_LIMITED",
+      "pairs": 1,
+      "rows": [
+        {
+          "caseId": "Calendar",
+          "lightNode": "0:9",
+          "darkNode": "0:1590"
+        }
+      ],
+      "notChecked": [
+        "Semantic correctness of the component colors and internal state",
+        "Pixel or accessibility equivalence"
+      ]
+    }
   },
-  "inputs": {
-    "libraries/shadcn/components/calendar/component.json": "9dac4536fe462cd9a89f2886a7bca9fcbc09553de570e97931714180ca43321d",
-    "libraries/shadcn/components/calendar/figma/figma-observations.json": "3b96a3ea409ffb59157181b6f2e7448a294c0e1cd30c82a1ec4227b7d277b9c1",
-    "libraries/shadcn/components/calendar/stories.json": "a4fdd687a00d4c5d8bbc3869939e7d9428ee1b0ea59f02c79bc82083d381a1c3",
-    "apps/shadcn-react/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    "tools/openpencil/export-shadcn-families.mjs": "b73ff3c503cc051d2343181d924aec4b4a9c0dd0b2ba2a8d0c7e53c8a950f76e"
+  "directionProjection": [
+    {
+      "caseId": "Calendar",
+      "mode": "light",
+      "removedRoots": 9,
+      "reasons": [
+        {
+          "id": "0:2501",
+          "name": "Dir=RTL, Type=MonthYear",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2509",
+          "name": "Dir=RTL, Type=Month",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2519",
+          "name": "Dir=RTL, Type=Year",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2525",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:2528",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3002",
+          "name": "Frame 47",
+          "reason": "dedicated-rtl-example"
+        },
+        {
+          "id": "0:3006",
+          "name": "Component preview",
+          "reason": "example-following-rtl-heading"
+        },
+        {
+          "id": "0:4177",
+          "name": "Calendar header",
+          "reason": "explicit-rtl-variant-or-section"
+        }
+      ]
+    },
+    {
+      "caseId": "Calendar",
+      "mode": "dark",
+      "removedRoots": 9,
+      "reasons": [
+        {
+          "id": "0:2501",
+          "name": "Dir=RTL, Type=MonthYear",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2509",
+          "name": "Dir=RTL, Type=Month",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2519",
+          "name": "Dir=RTL, Type=Year",
+          "reason": "explicit-rtl-variant-or-section"
+        },
+        {
+          "id": "0:2525",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:2528",
+          "name": "Label",
+          "reason": "direction-column-label"
+        },
+        {
+          "id": "0:3002",
+          "name": "Frame 47",
+          "reason": "dedicated-rtl-example"
+        },
+        {
+          "id": "0:3006",
+          "name": "Component preview",
+          "reason": "example-following-rtl-heading"
+        },
+        {
+          "id": "0:4177",
+          "name": "Calendar header",
+          "reason": "explicit-rtl-variant-or-section"
+        }
+      ]
+    }
+  ],
+  "changedPaintNodes": 791,
+  "nativeModeResolution": true,
+  "materializedInstances": true,
+  "layout": {
+    "style": "native-presentation/1",
+    "columns": 2,
+    "width": 3560,
+    "height": 6936,
+    "cards": [
+      {
+        "index": 0,
+        "x": 32,
+        "y": 144,
+        "width": 1736,
+        "height": 6712,
+        "componentX": 24,
+        "componentY": 64
+      },
+      {
+        "index": 1,
+        "x": 1792,
+        "y": 144,
+        "width": 1736,
+        "height": 6712,
+        "componentX": 24,
+        "componentY": 64
+      }
+    ]
+  },
+  "rasterScale": 0.5617977528089888,
+  "fontInputs": {
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
+    "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+  },
+  "previewRevision": {
+    "method": "New native materialized Light/Dark readback; original editable source bound by Git commit and SHA-256",
+    "pngSize": [
+      2001,
+      3897
+    ],
+    "renderScale": 0.5617977528089888
   },
   "outputs": {
-    "calendar.fig": "291a5daadc032a92910a7185605ce91302a1b881ed59f29b18650d58e5fa754e",
-    "preview.png": "09c259d253bc7430c6e483a71c6c333b9f1eaa941fd92014951878c194110c16"
+    "calendar.fig": "38f3bd873df6816568b7a3b8adaa6023d4ef05bee40339e950f50c34581b197f",
+    "preview.png": "73a2622b86bb2596de624c0302c276835fe26c83c13aa0f7a093ce049cd81d3e"
   },
-  "checks": {
-    "nativeExtract": true,
-    "editableReadbackFrames": [
-      {
-        "sourceNode": "1891:4154",
-        "importedNode": "0:9727",
-        "readbackNode": "0:2482",
-        "name": "Calendar",
-        "width": 1684,
-        "height": 6620.7998046875,
-        "children": 23
-      }
-    ],
-    "nodeCount": 4647,
-    "sourceFrameIds": [
-      "1891:4154"
-    ],
-    "importedFrameIds": [
-      "0:9727"
-    ],
-    "pngSize": [
-      916,
-      3600
-    ],
-    "renderScale": 0.5437409536913069
-  },
-  "limitations": [
-    "Static native import, not a running UI.",
-    "PNG is a scaled documentation overview, not a pixel fidelity comparison.",
-    "Source images and variable dependencies are retained where the importer resolves them.",
-    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit.",
-    "Local Inter and Geist plus Noto Naskh Arabic fallback are supplied. Other source font families may fall back. Native source and readback dimensions are compared in previewRevision; importer layout changes remain explicit."
+  "notChecked": [
+    "Every semantic/runtime story: this matrix covers all cases displayed in the bound native baseline",
+    "Pixel identity with browser or Figma",
+    "Interactivity, accessibility or contrast certification",
+    "Reusable imported instance linkage: descendants are materialized to avoid ambiguous source addresses"
   ],
-  "previewRevision": {
-    "method": "Exported FIG readback with local fonts and Arabic fallback",
-    "inputs": {
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
-      "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
-      "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
-      "tools/openpencil/refresh-shadcn-previews.mjs": "39f44ee3560af5fff853c6be97665db4dccc73fe9db0634043b15232a1f9b0c6",
-      "tools/openpencil/shadcn-rendering.mjs": "c5ce0a1c9b7988593203728aeb349fe61b0b729ff2755ee4587058493274910b",
-      "tools/openpencil/render-isolated.mjs": "c660038bff9c59feb0353907874bb678abae99d356dc933c1c7dd2314f1356b1"
-    },
-    "sourceFrames": [
-      {
-        "sourceNode": "1891:4154",
-        "readbackNode": "0:2482",
-        "sourceSize": [
-          1684,
-          6620.8
-        ],
-        "readbackSize": [
-          1684,
-          6620.7998046875
-        ],
-        "geometryMatch": true
-      }
-    ],
-    "pngSize": [
-      916,
-      3600
-    ],
-    "renderScale": 0.5437409536913069,
-    "arabicFallback": "Noto Naskh Arabic"
+  "validationTools": {
+    "tools/openpencil/verify-theme-pairs.mjs": "ae1154ad9c85606af81c1dfba49f0386269ac5ad9899952547a9ff0641f64a0d",
+    "tools/openpencil/theme-pairs.mjs": "1b6558c66b5bdcc4d424adf8be7420b646d416fabab1d4a80cfc2dbbbf47536b",
+    "tools/openpencil/native-pair-source.mjs": "18a5c01609f1b9bef451373e19fd0c1550777d25446a6f86f0fe0cd4e8826e6d",
+    "tools/openpencil/direction-projection.mjs": "98264d9384952d4bfa7768aafa1c795b3ee8465a32677db482e65c01d9226ca1"
+  },
+  "presentationInputs": {
+    "tools/openpencil/templates/presentation.json": "625a9cb0129e6c08f297ac3d3ba49162fd39eb17de9dda443df012a4e9377426",
+    "libraries/shadcn/tokens.json": "cad8d352106522b66f01a3ea2105de5b04e29dc40da925e6d13947270534255a"
   }
 }

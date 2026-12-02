@@ -42,4 +42,28 @@ class ContextTests(unittest.TestCase):
   (self.repo/'libraries/README.md').write_text('## Komponentenordner\n## Komponentenordner\n')
   p=self.repo/'AGENTS.md';p.write_text(p.read_text().replace('#komponentenordner)','#komponentenordner-1)'))
   self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'PASS_LIMITED')
+ def test_missing_deep_work_card_is_detected(self):
+  (self.skill/'references/domains/visual.md').unlink()
+  self.assertEqual(guard.inspect(self.repo,self.skill)['overall'],'FAIL')
+ def test_broken_deep_link_is_detected(self):
+  p=self.skill/'references/validation/native.md';p.write_text(p.read_text()+'\n[Missing](missing.md)\n')
+  self.assertTrue(any('missing internal route' in e for e in guard.inspect(self.repo,self.skill)['errors']))
+ def test_inflated_work_card_is_detected(self):
+  p=self.skill/'references/domains/visual.md';p.write_text(p.read_text()+'x'*3001)
+  self.assertTrue(any('work-card budget' in e for e in guard.inspect(self.repo,self.skill)['errors']))
+ def test_cumulative_route_budget_is_enforced(self):
+  import json
+  p=self.skill/'assets/context-routes.json';d=json.loads(p.read_text());d['routes']['visual']['maxTotalCharacters']=1;p.write_text(json.dumps(d))
+  self.assertTrue(any('cumulative load-route budget' in e for e in guard.inspect(self.repo,self.skill)['errors']))
+ def test_default_route_does_not_include_all_domains(self):
+  import json
+  d=json.loads((self.skill/'assets/context-routes.json').read_text())
+  self.assertEqual(d['routes']['visual']['work'],['references/authoring.md','references/domains/visual.md'])
+  self.assertNotIn('references/workflow-details.md',sum([d['routes']['visual'][phase] for phase in ['start','work','finish']],[]))
+ def test_installed_skill_does_not_depend_on_repo_relative_links(self):
+  p=self.skill/'references/domains/visual.md';p.write_text(p.read_text()+'\n[Repo](../../../../libraries/README.md)\n')
+  self.assertTrue(any('nonportable' in e for e in guard.inspect(self.repo,self.skill)['errors']))
+ def test_eager_deep_import_is_detected(self):
+  p=self.skill/'references/validation/native.md';p.write_text(p.read_text()+'\n@other.md\n')
+  self.assertTrue(any('eager file import' in e for e in guard.inspect(self.repo,self.skill)['errors']))
 if __name__=='__main__':unittest.main()

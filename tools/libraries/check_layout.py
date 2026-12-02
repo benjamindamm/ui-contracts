@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 import re
 import sys
+import subprocess
+import json
 from zipfile import is_zipfile
 
 from lxml import etree
@@ -61,6 +63,7 @@ def check_preview(folder, files, validation):
 
 
 def component_layout(repo, library, root, ref):
+    pair_result = None
     folder = (root / ref).parent
     design = {folder.name + '.fig', 'preview.png'}
     local_sources = set(SOURCES.values()) - {'../../tokens.json'}
@@ -113,9 +116,24 @@ def component_layout(repo, library, root, ref):
         raise Invalid('INCOMPLETE_COMPONENT_MUST_BE_DRAFT', ', '.join(row['id'] for row in result['questions']))
     if status == 'complete' and 'preview.png' not in files:
         raise Invalid('COMPLETE_PREVIEW_REQUIRED', 'complete requires preview.png and the bound FIG/preview-check.json bundle')
+    if status == 'complete':
+        preview_record = folder / 'validation/preview-check.json'
+        pairing = strict(preview_record).get('themePairing')
+        if not isinstance(pairing, dict) or pairing.get('format') != 'light-dark-pairs/1':
+            raise Invalid('PREVIEW_THEME_PAIRING_REQUIRED', 'Every story requires an explicit native Light/Dark pair')
+        try:
+            checked = subprocess.run(['node', str(ROOT / 'tools/openpencil/verify-theme-pairs.mjs'),
+                str(folder / (folder.name + '.fig')), str(preview_record), str(folder / 'stories.json'),
+                str(root / 'tokens.json')], capture_output=True, text=True, timeout=90)
+            pair_result = json.loads(checked.stdout)
+        except (OSError, subprocess.TimeoutExpired, ValueError) as error:
+            raise Invalid('PREVIEW_THEME_PAIRING_BLOCKED', str(error))
+        if checked.returncode or pair_result.get('overall') != 'PASS_LIMITED':
+            raise Invalid('PREVIEW_THEME_PAIRING_INVALID', pair_result.get('detail', checked.stderr[-500:]))
     missing = [name for name, binding in coverage.sources(component).items() if name != 'ux' and not binding]
     return {'status': status, 'missingBindings': missing,
-            'coverage': result['overall'], 'questions': result['questions'], 'semanticContract': semantic}
+            'coverage': result['overall'], 'questions': result['questions'], 'semanticContract': semantic,
+            'previewThemePairing': pair_result}
 
 
 def inspect(repo, library):

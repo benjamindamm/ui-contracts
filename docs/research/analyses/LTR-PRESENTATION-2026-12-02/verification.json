@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "overall": "PASS_LIMITED",
+  "scope": "Presentation selection, native Light/Dark parity and bounded source projection",
+  "libraryTests": 123,
+  "presentationTests": 41,
+  "nativeCompleteFamilies": 69,
+  "pairedBlocks": 98,
+  "sourceCoverageIsolated": {
+    "overall": "PASS_LIMITED",
+    "errors": []
+  },
+  "completeGateSha256": "9853dedef86fef41f0c9048cddc26ea9b12ffc056ac2baf6236aee7f96ab1904",
+  "affectedByDirectionRemoval": 48,
+  "originalContractsAndReleaseUnchanged": true,
+  "tools": {
+    "tools/openpencil/direction-projection.mjs": "98264d9384952d4bfa7768aafa1c795b3ee8465a32677db482e65c01d9226ca1",
+    "tools/openpencil/templates/presentation.json": "625a9cb0129e6c08f297ac3d3ba49162fd39eb17de9dda443df012a4e9377426",
+    "tools/openpencil/rebuild-theme-pairs.mjs": "924e7454d1f141d33e435e3953844427b238adf0bf79cf28febfc9036138f23b",
+    "tools/openpencil/verify-theme-pairs.mjs": "ae1154ad9c85606af81c1dfba49f0386269ac5ad9899952547a9ff0641f64a0d",
+    "tools/openpencil/theme-pairs.mjs": "1b6558c66b5bdcc4d424adf8be7420b646d416fabab1d4a80cfc2dbbbf47536b",
+    "tools/libraries/check_layout.py": "2c11e90563bff18c41e36296ddd4eaaf00fba8287fc6d5bac4894f8e7c7f8e32"
+  }
+}

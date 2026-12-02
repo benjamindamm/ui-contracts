@@ -20,3 +20,9 @@ Der [visuelle Bericht](../../libraries/shadcn/validation/visual-review.json) nen
 
 
 Die vier historischen shadcn-Rekonstruktionsexporte lesen die unveränderten nativen Tokenbeobachtungen unter `libraries/shadcn/figma/token-observations.json` und die getrennten `figma/source-specimens.json`. Das hält statische FIG-Belege unabhängig von semantischen Laufzeit-Tokens und nutzbaren Contract-Fixtures. Der gemeinsame native Familienexport verwendet ebenfalls das erhaltene Quellmuster-Inventar, wenn es getrennt vorliegt. Bestehende FIG/PNG/Receipts bleiben erhalten.
+
+## Light-/Dark-Abnahme
+
+Die [zentrale Präsentationsregel](../../docs/skills/OPENPENCIL-PREVIEW.md#verbindliche-light-dark-paare-für-complete) verlangt für Complete identische dargestellte Fälle in beiden Modi. `theme-pairs.mjs` prüft Identitäten/Inhalte/Anordnung; `verify-theme-pairs.mjs` liest die tatsächliche FIG unabhängig zurück. Die normale Python-Ordnerprüfung ruft diesen Gegencheck auf. `test_theme_pairs.mjs` enthält native positive Fälle und Gegenfälle mit gleichen Zählern, aber falschen Identitäten.
+
+`rebuild-theme-pairs.mjs NEUER_RUNTIME_ORDNER [slug ...]` ist der ausdrücklich gewählte Shadcn-Migrationsweg ab `v0.1.0`, kein allgemeiner neuer Autorenstandard. Er schreibt nur neue Kandidaten. Aktuelle Quellenrahmen werden über ihren gebundenen Namen und ihre Maße gewählt; die erste importierte Seite kann lediglich eine Abhängigkeit enthalten. Die Materialisierung bewahrt editierbare Formen/Texte, aber nicht sämtliche importierten Master-/Instanzverknüpfungen. Der Originalstand bleibt unter dem gebundenen Git-Commit erhalten. [Migration und tatsächliche Nachweise](../../docs/research/analyses/LIGHT-DARK-PARITY-2026-12-02/README.md).

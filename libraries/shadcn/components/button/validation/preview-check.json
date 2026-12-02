@@ -1,17 +1,447 @@
 {
-  "inputs": {
-    "libraries/shadcn/tokens.json": "48088adaddb7e092573bce15d9adebeaa07e44287197cc8056c36ea7f61c17af",
-    "apps/shadcn-react/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-    ".figma-pool/shadcn.fig": "ccbe95f20f501389a322d0f6de2c90ca79126a33355f1b31e2b1dcc7c8e2b3d5",
-    "libraries/shadcn/components/button/figma/figma-observations.json": "2db8505a4df7d50f03f8f9f4c0c1432ec235e76d66bec051c1208deb57466258"
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "scope": "native-source-matrix-light-dark-parity",
+  "style": "native-presentation/1",
+  "themePairing": {
+    "format": "light-dark-pairs/1",
+    "directionPolicy": "ltr-only/1",
+    "scope": "native-source-matrix",
+    "source": {
+      "commit": "2b72f6169d058b8a2a094e466e25f132c71dfabf",
+      "path": "libraries/shadcn/components/button/button.fig",
+      "sha256": "6f757637c0f33c38be30a1fb241a0fbf208587df411bb3f6e7ce447fdbc5091d"
+    },
+    "cases": [
+      {
+        "caseId": "XS / 1872:3217",
+        "light": {
+          "nodeName": "pair-0/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-0/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "SM / 1872:3143",
+        "light": {
+          "nodeName": "pair-1/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-1/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "Default / 1872:3173",
+        "light": {
+          "nodeName": "pair-2/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-2/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "LG / 1872:3188",
+        "light": {
+          "nodeName": "pair-3/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-3/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "Hover / 1872:3212",
+        "light": {
+          "nodeName": "pair-4/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-4/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "Focus / 1872:3227",
+        "light": {
+          "nodeName": "pair-5/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-5/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "Disabled / 1872:3195",
+        "light": {
+          "nodeName": "pair-6/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-6/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      },
+      {
+        "caseId": "Outline / 1872:3166",
+        "light": {
+          "nodeName": "pair-7/light",
+          "backgroundToken": "theme.light.background"
+        },
+        "dark": {
+          "nodeName": "pair-7/dark",
+          "backgroundToken": "theme.dark.background"
+        }
+      }
+    ],
+    "check": {
+      "format": "light-dark-pairs/1",
+      "overall": "PASS_LIMITED",
+      "pairs": 8,
+      "rows": [
+        {
+          "caseId": "XS / 1872:3217",
+          "lightNode": "0:9",
+          "darkNode": "0:13"
+        },
+        {
+          "caseId": "SM / 1872:3143",
+          "lightNode": "0:17",
+          "darkNode": "0:21"
+        },
+        {
+          "caseId": "Default / 1872:3173",
+          "lightNode": "0:25",
+          "darkNode": "0:29"
+        },
+        {
+          "caseId": "LG / 1872:3188",
+          "lightNode": "0:33",
+          "darkNode": "0:37"
+        },
+        {
+          "caseId": "Hover / 1872:3212",
+          "lightNode": "0:41",
+          "darkNode": "0:45"
+        },
+        {
+          "caseId": "Focus / 1872:3227",
+          "lightNode": "0:49",
+          "darkNode": "0:53"
+        },
+        {
+          "caseId": "Disabled / 1872:3195",
+          "lightNode": "0:57",
+          "darkNode": "0:61"
+        },
+        {
+          "caseId": "Outline / 1872:3166",
+          "lightNode": "0:65",
+          "darkNode": "0:69"
+        }
+      ],
+      "notChecked": [
+        "Semantic correctness of the component colors and internal state",
+        "Pixel or accessibility equivalence"
+      ]
+    }
+  },
+  "directionProjection": [
+    {
+      "caseId": "XS / 1872:3217",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "XS / 1872:3217",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "SM / 1872:3143",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "SM / 1872:3143",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Default / 1872:3173",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Default / 1872:3173",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "LG / 1872:3188",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "LG / 1872:3188",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Hover / 1872:3212",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Hover / 1872:3212",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Focus / 1872:3227",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Focus / 1872:3227",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Disabled / 1872:3195",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Disabled / 1872:3195",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Outline / 1872:3166",
+      "mode": "light",
+      "removedRoots": 0,
+      "reasons": []
+    },
+    {
+      "caseId": "Outline / 1872:3166",
+      "mode": "dark",
+      "removedRoots": 0,
+      "reasons": []
+    }
+  ],
+  "changedPaintNodes": 0,
+  "nativeModeResolution": false,
+  "materializedInstances": true,
+  "layout": {
+    "style": "native-presentation/1",
+    "columns": 2,
+    "width": 888,
+    "height": 1400,
+    "cards": [
+      {
+        "index": 0,
+        "x": 32,
+        "y": 144,
+        "width": 400,
+        "height": 120,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 1,
+        "x": 456,
+        "y": 144,
+        "width": 400,
+        "height": 120,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 2,
+        "x": 32,
+        "y": 288,
+        "width": 400,
+        "height": 120,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 3,
+        "x": 456,
+        "y": 288,
+        "width": 400,
+        "height": 120,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 4,
+        "x": 32,
+        "y": 432,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 5,
+        "x": 456,
+        "y": 432,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 6,
+        "x": 32,
+        "y": 584,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 7,
+        "x": 456,
+        "y": 584,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 8,
+        "x": 32,
+        "y": 736,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 9,
+        "x": 456,
+        "y": 736,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 10,
+        "x": 32,
+        "y": 888,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 11,
+        "x": 456,
+        "y": 888,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 12,
+        "x": 32,
+        "y": 1040,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 13,
+        "x": 456,
+        "y": 1040,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 14,
+        "x": 32,
+        "y": 1192,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      },
+      {
+        "index": 15,
+        "x": 456,
+        "y": 1192,
+        "width": 400,
+        "height": 128,
+        "componentX": 27,
+        "componentY": 67
+      }
+    ]
+  },
+  "rasterScale": 1,
+  "fontInputs": {
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Regular.ttf": "a414b48aa577ef2c62ebb135341ddeef33ee26a4f5dc9f787f93c1aab08ebb50",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Medium.ttf": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-SemiBold.ttf": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/Inter-Bold.ttf": "fbe825cbfc749317f57a1433d3905aa9d3f388732fd29b8e8a36f34845e3bc3e",
+    "tools/openpencil/node_modules/@open-pencil/core/assets/NotoNaskhArabic-Regular.ttf": "c34fdbd98af4dbc45ca192a23d2eeb77032add83086f5fe32957d23b3f36b221",
+    "apps/shadcn-react/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+  },
+  "previewRevision": {
+    "method": "New native materialized Light/Dark readback; original editable source bound by Git commit and SHA-256",
+    "pngSize": [
+      888,
+      1400
+    ],
+    "renderScale": 1
   },
   "outputs": {
-    "button.fig": "6f757637c0f33c38be30a1fb241a0fbf208587df411bb3f6e7ce447fdbc5091d",
-    "preview.png": "5ae607250579230d8e8a15bbaae7cb16b361844833a444160285280abd0bff7a"
+    "button.fig": "c3fd5a4ac629e442b55c32c3c46496c3fd10d40fee2078af86110da96fbf2639",
+    "preview.png": "776b0c868e9f297879bf279df5740b2587c082b72a628a59f13f92e565d2e843"
   },
-  "samples": 16,
-  "pngSize": [
-    1616,
-    820
-  ]
+  "notChecked": [
+    "Every semantic/runtime story: this matrix covers all cases displayed in the bound native baseline",
+    "Pixel identity with browser or Figma",
+    "Interactivity, accessibility or contrast certification",
+    "Reusable imported instance linkage: descendants are materialized to avoid ambiguous source addresses"
+  ],
+  "validationTools": {
+    "tools/openpencil/verify-theme-pairs.mjs": "ae1154ad9c85606af81c1dfba49f0386269ac5ad9899952547a9ff0641f64a0d",
+    "tools/openpencil/theme-pairs.mjs": "1b6558c66b5bdcc4d424adf8be7420b646d416fabab1d4a80cfc2dbbbf47536b",
+    "tools/openpencil/native-pair-source.mjs": "18a5c01609f1b9bef451373e19fd0c1550777d25446a6f86f0fe0cd4e8826e6d",
+    "tools/openpencil/direction-projection.mjs": "98264d9384952d4bfa7768aafa1c795b3ee8465a32677db482e65c01d9226ca1"
+  },
+  "presentationInputs": {
+    "tools/openpencil/templates/presentation.json": "625a9cb0129e6c08f297ac3d3ba49162fd39eb17de9dda443df012a4e9377426",
+    "libraries/shadcn/tokens.json": "cad8d352106522b66f01a3ea2105de5b04e29dc40da925e6d13947270534255a"
+  }
 }
