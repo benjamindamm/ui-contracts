@@ -185,3 +185,11 @@ Die einzelnen Berichte sind hier zusätzlich vollständig nach Pfad auffindbar; 
 ## Skill-Einstiege · 2. Dezember 2026
 
 [Umgesetzte Kürzung und gezielte Ladewege](analyses/SKILL-REFACTOR-2026-12-02/README.md) · Nachfolger des statischen Längenreviews; mit Datei-Metrik und aktuellen Prüfbelegen.
+
+## Skill-Praxistest · 2. Dezember 2026
+
+[Frischer Agent: UX-Komponentenwahl und tatsächlich geladene Dateien](analyses/SKILL-FORWARD-TEST-2026-12-02/README.md) · Ein begrenzter Anwendungstest mit Leseprotokoll, frischem Policybeleg und getrennt dokumentierten Kontext-/Testaufbaugrenzen.
+
+## Kompakte Werkzeugbelege · 2. Dezember 2026
+
+[Optimierte UX-Werkzeuganleitung und erneuter frischer Ladeweg](analyses/SKILL-FORWARD-RETEST-2026-12-02/README.md) · Reine Belegprojektion, hashgebundene Einzelansichten und dokumentierter Vergleich zum ersten Praxistest.

@@ -1,0 +1,72 @@
+{
+  "overall": "PASS_LIMITED",
+  "agent": "/root/skill_forward_retest",
+  "forkTurns": "none",
+  "scope": "One current-library UX selection retest, source-bound compact output and observed read protocol",
+  "decision": "SelectWithSearch",
+  "workerExitCode": 0,
+  "targetValidationRequired": true,
+  "release": false,
+  "freshCoordinatorRerun": {
+    "exitCode": 0,
+    "sameParsedReport": true,
+    "sha256": "5bd8a4e0ce9a8cf67aa8b9b59d0347ab3f24cf01ff8379820f2ebef2b306c1a7",
+    "independentValidator": false
+  },
+  "protectedSourceFiles": 145,
+  "sourceChanges": [],
+  "frozenInputChanges": [],
+  "readContentErrors": [],
+  "workerArchiveByteIdentical": true,
+  "comparison": {
+    "baseline": {
+      "readCalls": 18,
+      "files": 16,
+      "fileContentCharacters": 49120,
+      "readerJsonCharacters": 60157,
+      "toolGuideCharacters": 7317,
+      "skillCharacters": 7058
+    },
+    "sameContextBytes": true,
+    "sameDecision": true,
+    "samePolicyInputs": true,
+    "samePolicyAssessment": true,
+    "sameLibraryRevision": true,
+    "retest": {
+      "readCalls": 13,
+      "files": 13,
+      "fileContentCharacters": 28662,
+      "readerJsonCharacters": 36395,
+      "toolGuideCharacters": 2155,
+      "skillCharacters": 7237,
+      "selectionSummaryCharacters": 2897
+    },
+    "fileContentReductionPercent": 41.65,
+    "comparisonLimits": [
+      "Single task, separate fresh contexts, no repeated trials",
+      "Docs, evidence presentation and temporary output root changed together",
+      "Retest also counts saved CLI summary; baseline direct CLI output not in file-reader counts",
+      "Task/instrumentation wording grew; hidden host/tool context not measured",
+      "No causal, minimum-context, total-token or cross-model proof"
+    ],
+    "baselineStudy": "../SKILL-FORWARD-TEST-2026-12-02/README.md"
+  },
+  "tests": {
+    "librariesIncludingReportReader": 131,
+    "uxRegression": 24,
+    "projectionCountercases": 4,
+    "nativeDmnEngine": 6,
+    "contextRouting": 19,
+    "selectionWorkflow": 18,
+    "total": 202
+  },
+  "testRuntime": "Project Python venv; DMN integration explicitly configured with pinned runtime and Java",
+  "testSetupNote": "An initial system-Python projection-test attempt could not import lxml; re-executed successfully using the documented project runtime.",
+  "notChecked": [
+    "Browser/AX/IME/production",
+    "Actual provider token counts and hidden context",
+    "Cross-model reliability",
+    "Causal isolation or repeated-run statistics",
+    "OS-level enforcement of reader protocol"
+  ]
+}

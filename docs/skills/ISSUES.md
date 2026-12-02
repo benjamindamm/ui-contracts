@@ -272,3 +272,19 @@ Die gewünschte LTR-only-Präsentation benötigt mehr als das Entfernen der Rich
 **Reparatur:** Kurzer Router, vier gezielte Domänenkarten, getrennte Zielprüfungen und native Ausgabe; Bootstrap-/Übergabedetails nur für Koordination. Repo-Werkzeuge ausdrücklich vom gewählten Repository auflösen. Bestehende Einstiegspfade und Gesamtabgleich bleiben erhalten.
 
 **Regression:** Kontextguard prüft tiefe interne Verweise, portable Links und deklarierte kumulative Ladebudgets. 19 Kontext- sowie 37 Übergabetests bestanden. [Revision und Grenzen](../research/analyses/SKILL-REFACTOR-2026-12-02/README.md). Keine globale Installation überschrieben, keine Modellqualität behauptet.
+
+## 2026-12-02 · Praxistest: breite Werkzeugdokumentation und geschützter Berichtspfad
+
+**Beleg:** Ein frischer Agent erreichte die richtige begrenzte UX-Auswahl über drei Skillkarten (7.058 Zeichen), las aber zusätzlich die gesamte operative UX-Anleitung (7.317 Zeichen). Ein erster Vollread wurde vom Studienleser abgewiesen. Der Testauftrag selbst wies einen aktiven Ergebnisordner unter `docs/research/` zu, den der bestehende `--output`-Schutz korrekt ablehnte.
+
+**Einordnung:** Die Berichtspfad-Reibung stammt aus dem Testaufbau, nicht aus einer fehlerhaften UX-Entscheidung. Der Worker hielt den Fehler fest und sicherte einen frischen vollständigen stdout-Bericht ohne Quell-/Prüferänderung. Künftige Studienaufträge müssen aktive Berichte in `.runtime/` schreiben und erst danach archivieren; den Schutz nicht lockern. Für die noch breite Werkzeuganleitung und Belegnavigation sind gezielte Kurzansichten als nächste Verbesserung dokumentiert, hier noch nicht umgesetzt.
+
+**Nachweis:** [Praxistest, Dateien, Abschnitte und Grenzen](../research/analyses/SKILL-FORWARD-TEST-2026-12-02/README.md). Kein Nachweis minimaler Kontextlast oder genereller Modellqualität. Workerlieferung unverändert erhalten.
+
+## 2026-12-02 · Breite Werkzeuganleitung und Belegreadbacks repariert
+
+**Beleg:** Der erste Skill-Praxistest lud 49.120 Dateiinhaltszeichen; davon 7.317 für die operative Werkzeuganleitung und 8.998 aus dem eigenen Vollbericht. Eine siebenzeilige minifizierte DMN-Datei kostete weitere 6.003 Zeichen.
+
+**Reparatur:** UX-Einstieg auf 2.155 Zeichen verdichtet; Profile, Policy, Setup und Regressionen bedarfsabhängig verlinkt. Die CLI projiziert tatsächliche Fakten, Originalurteil, Nachweisstatus und Quellbindungen in die Kurzansicht, ohne neue Rankinglogik. Ein hashgebundener JSON-Pointer-Leser hält Einzelbelege erreichbar; Fehlerstatus und unbekannte Fakten bleiben sichtbar. UX-Skill samt installierter Kopie aktualisiert. Neue Studien schreiben aktive Berichte nach `.runtime/` und archivieren erst danach; Berichtsschutz bleibt bestehen.
+
+**Regression:** 202 Projektprüfungen bestanden, einschliesslich Hash-/Pointer-/Überlauf-/Status-Gegenfällen und echter DMN-Auswertung. Ein frischer Wiederholungstest benötigte 13 Dateien und 28.662 Inhaltszeichen (−41,65 %), bei identischer Policyentscheidung und ohne Lade-/Pfadfehler. Die Statistik zählt Dateiinhalte, keine gesamten Modellkontexte; die neue Konsolenansicht ist mitgezählt. [Umsetzung, vollständige Quellen und Grenzen](../research/analyses/SKILL-FORWARD-RETEST-2026-12-02/README.md). Historischer Erstlauf und Workerlieferungen unverändert erhalten.

@@ -1,0 +1,33 @@
+{
+  "baseline": {
+    "readCalls": 18,
+    "files": 16,
+    "fileContentCharacters": 49120,
+    "readerJsonCharacters": 60157,
+    "toolGuideCharacters": 7317,
+    "skillCharacters": 7058
+  },
+  "sameContextBytes": true,
+  "sameDecision": true,
+  "samePolicyInputs": true,
+  "samePolicyAssessment": true,
+  "sameLibraryRevision": true,
+  "retest": {
+    "readCalls": 13,
+    "files": 13,
+    "fileContentCharacters": 28662,
+    "readerJsonCharacters": 36395,
+    "toolGuideCharacters": 2155,
+    "skillCharacters": 7237,
+    "selectionSummaryCharacters": 2897
+  },
+  "fileContentReductionPercent": 41.65,
+  "comparisonLimits": [
+    "Single task, separate fresh contexts, no repeated trials",
+    "Docs, evidence presentation and temporary output root changed together",
+    "Retest also counts saved CLI summary; baseline direct CLI output not in file-reader counts",
+    "Task/instrumentation wording grew; hidden host/tool context not measured",
+    "No causal, minimum-context, total-token or cross-model proof"
+  ],
+  "baselineStudy": "../SKILL-FORWARD-TEST-2026-12-02/README.md"
+}

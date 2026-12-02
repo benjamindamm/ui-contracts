@@ -1,0 +1,17 @@
+{
+  "scope": "Post-run editorial whitespace normalization before commit; original worker outputs, read log, source-before and frozen study receipts preserved",
+  "edits": [
+    {
+      "path": "tools/ux/PROFILES.md",
+      "beforeSha256": "415ed9eebf35d761cba6640a1f8a2720e259b0aa3ea7b5f4916605e0b3719c2f",
+      "afterSha256": "41ff123f3230c6893eaff8d4f88ec84fa0518a014d2d63ca7bc3f578f5d7a044",
+      "change": "Remove redundant trailing blank line after completed test; no semantic content change"
+    },
+    {
+      "path": "tools/ux/REGRESSIONS.md",
+      "beforeSha256": "a17c188561edfe20e66f822a4a9d75e733f968e9ca1d1009379481fdb3aec728",
+      "afterSha256": "b4ecb61c50e25e34807edf0a1c38c89ebbcc4785dad123963d9377937bc76637",
+      "change": "Remove redundant trailing blank line after completed test; no semantic content change"
+    }
+  ]
+}

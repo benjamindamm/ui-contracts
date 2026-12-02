@@ -4,7 +4,7 @@ Nur bei Komponentenwahl oder UX-Definition laden. Die Bibliothek steht ausdrück
 
 1. In `library.json` die optionale `selection`-Bindung und nur relevante Komponenten verfolgen. `component.json` verweist mit `ux` auf deren Fähigkeitsprofil.
 2. Führenden Wertevertrag klären: vorhandener Schlüssel oder freier Text, separate Suche oder editierbares Wertelabel. Unbekannte Fakten nicht als false behandeln. Bei entscheidenden Lücken gezielt nachfragen.
-3. Für einen nachweisgestützten Vorschlag `tools/ux/check.py` bzw. `tools/ux/choose.py` im gefundenen Repository mit dessen Projektlaufzeit ausführen. Die operative Anleitung im ausgewählten Repository unter `tools/ux/README.md` nur nach Bedarf laden. Der Skill besitzt keine zweite Fähigkeits- oder Policykopie.
+3. Für einen nachweisgestützten Vorschlag `tools/ux/check.py` bzw. `tools/ux/choose.py` im gefundenen Repository mit dessen Projektlaufzeit ausführen. Die kurze operative Anleitung in `tools/ux/README.md` nur nach Bedarf laden. Zuerst die quellengebundene Konsolenansicht nutzen; vollständige Belege nur bei konkreter Frage über `tools/ux/EVIDENCE.md` nachladen. Aktive Berichte unter `.runtime/` anlegen, erst danach archivieren. Der Skill besitzt keine zweite Fähigkeits- oder Policykopie.
 4. `declared`/`unverified` sind keine harte Erfüllung. `verified-limited` bezeichnet aktuelle Quellstruktur und native Contractfälle, keine abgenommene Browserimplementierung. Ein widersprüchlicher Claim stoppt die Empfehlung; kein altes Pass-Receipt übernehmen.
 5. Die Ausgabe mit tatsächlichen Kontextfakten, Policybezug, Einschränkungen und notwendigen Zielprüfungen begründen. Keine optimale UX oder universelle Optionsanzahl aus einem Projektprofil ableiten.
 

@@ -1,0 +1,28 @@
+{
+  "cwd": "/Users/kcnpxcp/Dev/GitHub/ui-contracts",
+  "checks": [
+    {
+      "command": "tools/validation/.venv/bin/python tools/ux/choose.py --library example --context docs/research/analyses/SKILL-FORWARD-RETEST-2026-12-02/context.json --output .runtime/skill-forward-retest-2026-12-02/worker/selection.json",
+      "exitCode": 0,
+      "stdout": "selection-summary.json",
+      "stderr": "selection-stderr.txt",
+      "report": "selection.json",
+      "scope": "fixed-choice-project-policy-with-bounded-contract-evidence"
+    }
+  ],
+  "contentReads": {
+    "mechanism": "python3 docs/research/analyses/SKILL-FORWARD-RETEST-2026-12-02/read_file.py ABSOLUTE_PATH --purpose REASON",
+    "audit": "Helper-owned reads.jsonl",
+    "notChecks": true
+  },
+  "technicalToolReads": "choose.py internally reads policy, registered profiles and contract sources; these contents were not printed into model context. Full report was generated, not loaded.",
+  "otherActions": [
+    "Created allowed output directory",
+    "Wrote requested deliverables using Python; no source changes"
+  ],
+  "notRun": [
+    "browser/AX tests",
+    "layout check (no component creation/migration)",
+    "external geographic metadata verification"
+  ]
+}

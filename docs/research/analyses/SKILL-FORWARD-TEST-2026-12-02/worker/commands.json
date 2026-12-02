@@ -1,0 +1,49 @@
+{
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 tools/validation/.venv/bin/python tools/ux/choose.py --help",
+      "exitCode": 0,
+      "kind": "CLI documentation",
+      "reportFiles": []
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 tools/validation/.venv/bin/python tools/ux/choose.py --library example --context docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/context.json --output docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/worker/selection.json",
+      "exitCode": 2,
+      "result": "Report output path rejected as source/historical directory",
+      "reportFiles": [],
+      "stderr": "usage: choose.py [-h] [--repo REPO] --library LIBRARY --context CONTEXT\n                 [--runtime RUNTIME] [--java JAVA] [--prepare-only]\n                 [--output OUTPUT] [--details]\nchoose.py: error: Report must be outside source/historical directories; use a new temporary file."
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 tools/validation/.venv/bin/python tools/ux/choose.py --library example --context docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/context.json",
+      "exitCode": 0,
+      "result": "PASS_LIMITED; SelectWithSearch; release false; targetValidationRequired true",
+      "reportFiles": []
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 tools/validation/.venv/bin/python tools/ux/choose.py --library example --context docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/context.json --details > docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/worker/selection.json",
+      "exitCode": 0,
+      "result": "Fresh full policy/source/native-contract report",
+      "reportFiles": [
+        "selection.json"
+      ]
+    }
+  ],
+  "modelContentReads": "Only instrumented read_file.py; exact calls/sections/purposes/hashes in reads.jsonl, including own report readback. One rejected oversized README read, exit 2, retried as sections.",
+  "technicalToolReads": "choose.py internally loads current contracts, schemas, policy, runtime and probes; these are not individual model-context file reads.",
+  "notRun": [
+    "browser/AX target checks",
+    "layout checker (no new or migrated component)",
+    "unit regression suite"
+  ],
+  "metadataCommands": [
+    {
+      "command": "wc -l docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/worker/selection.json",
+      "exitCode": 0
+    }
+  ],
+  "artifactValidation": {
+    "command": "python3 (JSON parse of selection.json and commands.json; assertions on actual policy result and four required nonempty deliverables)",
+    "exitCode": 0,
+    "reportFiles": []
+  }
+}

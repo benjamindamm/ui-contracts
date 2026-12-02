@@ -1,0 +1,14 @@
+{
+  "task": "Wähle für ein Personendatenformular aus der Bibliothek example die geeigneten vorhandenen Controls für Name, Ländervorwahl und lokale Telefonnummer. Prüfschwerpunkt ist die Ländervorwahl mit den 30 festen Einträgen aus context.json. Der gespeicherte Länderwert muss aus der Liste stammen; sein Label darf nicht direkt editiert werden. Eine getrennte temporäre Suche ist erlaubt, ein Filterprovider steht bereit. Keine UI implementieren.",
+  "contextFile": "docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/context.json",
+  "skill": "/Users/kcnpxcp/.codex/skills/ui-contracts/SKILL.md",
+  "deliverables": [
+    "worker/DECISION.md: knappe Empfehlung mit Quellen, tatsächlich geprüften Regeln und Grenzen; Name/Telefonnummer von der festen Länderauswahl unterscheiden",
+    "worker/selection.json: frischer tatsächlicher Policy-/Quellprüfbericht, falls unterstützt; Blockierung ehrlich dokumentieren",
+    "worker/LOAD-NOTES.md: welche Quellen für welche Entscheidung benötigt wurden, unnötige Reads, fehlende Regeln, nicht geprüfte Bereiche",
+    "worker/commands.json: tatsächlich ausgeführte Prüfkommandos, Exitcodes und Berichtsdateien; technische Toollesevorgänge von durch dich eingelesenem Inhalt trennen"
+  ],
+  "writeBoundary": "Nur docs/research/analyses/SKILL-FORWARD-TEST-2026-12-02/worker/; der Lesehelfer schreibt sein eigenes reads.jsonl. Keine Contract-, Skill-, Tool- oder Historienänderungen, kein Commit/Push, keine weiteren Agenten.",
+  "readingProtocol": "Jeden tatsächlich in deinen Modellkontext ausgegebenen Dateiinhalt mit dem bereitgestellten read_file.py lesen, auch eigene Ergebnisdateien bei Rücklesen. Abschnitte über --lines START:END wählen, --purpose mit Grund. Keine cat/sed/rg-Codeausschnitte, direkte Python-Dateiausgaben, Dateianhänge oder sonstigen Umgehungen für Dateiinhalte. Reine Pfadlisten und --help erlaubt; ausgeführte Prüfer dürfen Dateien intern lesen, ohne diese Inhalte ins Modell auszugeben. Kein Lesen fremder Forschung/Runs, anderer Skillreviews oder fremder Lieferungen. Technische Dokumentation über normale Skillverweise nachladen.",
+  "acceptance": "Begründete Komponentenwahl aus aktuellen Bibliotheksregeln, frischer begrenzter Nachweis oder ehrliche Blockierung, offene Runtime-/AX-/Geografieregeln sichtbar. Keine universelle UX-Grenze behaupten. Arbeitsweg selbst bestimmen, nicht alle Quellen vorsorglich laden."
+}

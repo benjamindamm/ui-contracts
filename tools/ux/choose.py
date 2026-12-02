@@ -137,6 +137,7 @@ def evaluate(repo, library, context, runtime=None, java=None, prepare_only=False
         raise Blocked('UX_POLICY_BINDING_INVALID', 'Candidate list and input bindings differ.')
     model = inspector.safe(root, policy['logic'], '.dmn')
     base.update(inputs=inputs, policySource={'path': str(policy_path.relative_to(repo)), 'sha256': ux.digest(policy_path)},
+                policyLogic={'path': str(model.relative_to(repo)), 'sha256': ux.digest(model)},
                 logicSha256=ux.digest(model), contextSha256=hashlib.sha256(json.dumps(context, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()).hexdigest())
     if prepare_only:
         base.update(overall='PASS_LIMITED', decisionStatus='prepared-only-not-evaluated', choice=None)
@@ -153,6 +154,25 @@ def evaluate(repo, library, context, runtime=None, java=None, prepare_only=False
     return base
 
 
+def selection_view(result):
+    """Project existing evidence; never rank candidates or reinterpret a DMN result."""
+    inputs = result.get('inputs', {})
+    verification = result.get('verification', {})
+    fields = ['fixedValuesRequired', 'queryEditingAllowed', 'selectedLabelEditingAllowed',
+              'filteringProviderAvailable', 'searchExplicitlyRequired', 'optionCount', 'searchRequiredAbove']
+    return {
+        'facts': {key: inputs[key] for key in fields if key in inputs},
+        'assessment': result.get('assessment'),
+        'componentEvidence': {name: {'status': row.get('status'), 'profile': row.get('profile'),
+            'fullReportPointer': '/verification/components/' + name.replace('~', '~0').replace('/', '~1')}
+            for name, row in verification.get('components', {}).items()},
+        'sources': {'policy': result.get('policySource'), 'logic': result.get('policyLogic'),
+                    'context': result.get('contextSource'), 'canonicalContextSha256': result.get('contextSha256')},
+        'notChecked': verification.get('notChecked', []),
+        'fullReportPointers': {'inputs': '/inputs', 'verification': '/verification', 'native': '/native'}
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo', type=Path, default=ROOT)
@@ -161,16 +181,21 @@ def main():
     parser.add_argument('--runtime', type=Path, default=os.environ.get('UX_RULE_RUNTIME'))
     parser.add_argument('--java')
     parser.add_argument('--prepare-only', action='store_true')
-    parser.add_argument('--output', type=Path)
+    parser.add_argument('--output', type=Path, help='New full report outside source/history directories, e.g. .runtime/RUN/selection.json')
     parser.add_argument('--details', action='store_true')
     args = parser.parse_args()
     try:
+        context_hash = ux.digest(args.context)
         result = evaluate(args.repo, args.library, ux.strict(args.context), args.runtime, args.java, args.prepare_only)
+        if ux.digest(args.context) != context_hash:
+            raise Blocked('UX_CONTEXT_CHANGED_DURING_EVALUATION', 'Repeat against stable context data.')
+        path = args.context.resolve()
+        result['contextSource'] = {'path': str(path.relative_to(args.repo.resolve())) if path.is_relative_to(args.repo.resolve()) else str(path), 'sha256': context_hash}
     except (Blocked, ValueError, KeyError, TypeError, OSError, subprocess.TimeoutExpired) as error:
         result = {'overall': 'BLOCKED', 'release': False,
                   'diagnostic': {'code': getattr(error, 'code', 'UX_EVALUATION_BLOCKED'), 'detail': str(error)}}
     try:
-        emit(result, args.repo, args.output, args.details)
+        emit(result, args.repo, args.output, args.details, summary_extra={'selectionEvidence': selection_view(result)})
     except (ValueError, OSError) as error:
         parser.error(str(error))
     return {'PASS_LIMITED': 0, 'FAIL': 1, 'BLOCKED': 2}[result['overall']]

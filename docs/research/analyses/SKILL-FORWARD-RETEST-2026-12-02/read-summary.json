@@ -1,0 +1,260 @@
+{
+  "scope": "Emitted file contents via instrumented reader, not full model context, attention, provider tokens or all OS reads",
+  "readCalls": 13,
+  "uniqueFiles": 13,
+  "emittedContentCharacters": 28662,
+  "emittedJsonCharacters": 36395,
+  "uniqueLineContentCharacters": 28662,
+  "overlappingContentCharacters": 0,
+  "files": [
+    {
+      "root": "repository",
+      "path": "AGENTS.md",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "purpose": [
+        "Verbindliche Repository-Anweisungen für den Praxistest lesen"
+      ],
+      "fileCharacters": 1785,
+      "emittedContentCharacters": 1785,
+      "uniqueLineContentCharacters": 1785,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "docs/research/analyses/SKILL-FORWARD-RETEST-2026-12-02/task.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "purpose": [
+        "Konkreten Auftrag und erlaubten Outputroot feststellen"
+      ],
+      "fileCharacters": 2855,
+      "emittedContentCharacters": 2855,
+      "uniqueLineContentCharacters": 2855,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "installed-skill",
+      "path": "SKILL.md",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "purpose": [
+        "Installierten benannten Skill und Auswahlworkflow laden"
+      ],
+      "fileCharacters": 1895,
+      "emittedContentCharacters": 1895,
+      "uniqueLineContentCharacters": 1895,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "installed-skill",
+      "path": "references/ux.md",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "purpose": [
+        "Regeln und Prüfeinstieg für Komponentenwahl aus example ermitteln"
+      ],
+      "fileCharacters": 2849,
+      "emittedContentCharacters": 2849,
+      "uniqueLineContentCharacters": 2849,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "docs/research/analyses/SKILL-FORWARD-RETEST-2026-12-02/context.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          211
+        ]
+      ],
+      "purpose": [
+        "Auswahlkriterien und die 30 festen Ländervorwahlen feststellen"
+      ],
+      "fileCharacters": 4739,
+      "emittedContentCharacters": 4739,
+      "uniqueLineContentCharacters": 4739,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "libraries/example/library.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "purpose": [
+        "Bindung der ausdrücklich gewählten Bibliothek und relevante Controls finden"
+      ],
+      "fileCharacters": 1017,
+      "emittedContentCharacters": 1017,
+      "uniqueLineContentCharacters": 1017,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "tools/ux/README.md",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "purpose": [
+        "Operativen Aufruf für frischen quellengebundenen Auswahlbericht bestimmen"
+      ],
+      "fileCharacters": 2155,
+      "emittedContentCharacters": 2155,
+      "uniqueLineContentCharacters": 2155,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "libraries/example/components/input/component.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "purpose": [
+        "Vorhandenes Control für freie Namens- und Telefonnummerneingabe finden"
+      ],
+      "fileCharacters": 914,
+      "emittedContentCharacters": 914,
+      "uniqueLineContentCharacters": 914,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": ".runtime/skill-forward-retest-2026-12-02/worker/selection-summary.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "purpose": [
+        "Tatsächliche kurze Policyentscheidung und geprüfte Quellbindungen auswerten"
+      ],
+      "fileCharacters": 2897,
+      "emittedContentCharacters": 2897,
+      "uniqueLineContentCharacters": 2897,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "libraries/example/components/input/interface.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "purpose": [
+        "Unterstützte Eingabetypen und freie Werte für Name und lokale Telefonnummer verifizieren"
+      ],
+      "fileCharacters": 2367,
+      "emittedContentCharacters": 2367,
+      "uniqueLineContentCharacters": 2367,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "installed-skill",
+      "path": "references/integration-review.md",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "purpose": [
+        "Verbindlichen Abschlussabgleich und Nachweisgrenzen laden"
+      ],
+      "fileCharacters": 2493,
+      "emittedContentCharacters": 2493,
+      "uniqueLineContentCharacters": 2493,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "libraries/example/components/select-with-search/component.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "purpose": [
+        "Quellverweise des empfohlenen SelectWithSearch nachvollziehen"
+      ],
+      "fileCharacters": 1123,
+      "emittedContentCharacters": 1123,
+      "uniqueLineContentCharacters": 1123,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    },
+    {
+      "root": "repository",
+      "path": "libraries/example/components/select-with-search/ux.json",
+      "readCalls": 1,
+      "lineRanges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "purpose": [
+        "Trennung von temporärer Suche und festem Auswahlwert an Originalfähigkeiten prüfen"
+      ],
+      "fileCharacters": 1573,
+      "emittedContentCharacters": 1573,
+      "uniqueLineContentCharacters": 1573,
+      "overlappingContentCharacters": 0,
+      "wholeFileRead": true
+    }
+  ],
+  "contentVerificationErrors": [],
+  "externalToolOutputNotCounted": true
+}

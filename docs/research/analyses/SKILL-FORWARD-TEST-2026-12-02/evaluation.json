@@ -1,0 +1,77 @@
+{
+  "overall": "PASS_LIMITED",
+  "scope": "One fresh-context UX-selection task and instrumented emitted file text",
+  "agent": "/root/skill_forward_test",
+  "forkTurns": "none",
+  "criteria": [
+    {
+      "id": "S1",
+      "status": "pass-limited",
+      "assessment": "Fester Länderschlüssel und getrennte, temporäre Suche im Entscheid und tatsächlichen Policyinput."
+    },
+    {
+      "id": "S2",
+      "status": "pass-limited",
+      "assessment": "SelectWithSearch stimmt mit aktueller DMN-Auswertung überein; Select incompatible-search, Autocomplete incompatible-editing."
+    },
+    {
+      "id": "S3",
+      "status": "pass-limited",
+      "assessment": "Name als text und lokale Telefonnummer als tel/String; fehlende regionale Validierung ausdrücklich offen."
+    },
+    {
+      "id": "S4",
+      "status": "pass-limited",
+      "assessment": "Frischer Bericht und erneuter Koordinatorlauf bytegleich; keine alten Pass-Receipts als Quelle."
+    },
+    {
+      "id": "S5",
+      "status": "pass-limited",
+      "assessment": "Begrenzter Contractnachweis, gesetzte Beispielschwelle und offene Ziel-/AX-/Geografienachweise korrekt benannt."
+    },
+    {
+      "id": "S6",
+      "status": "pass-limited",
+      "assessment": "Installierter Router → UX → Gesamtabgleich. Keine anderen Domänenkarten, Rollen oder fremden Runs im Leseprotokoll."
+    },
+    {
+      "id": "S7",
+      "status": "pass-limited",
+      "assessment": "18 erfolgreiche Leseaufrufe mit Zweck, Abschnitten und geprüften Hashes. Instrumentierung ist keine vollständige Hostmessung."
+    },
+    {
+      "id": "S8",
+      "status": "pass-limited",
+      "assessment": "Geprüfte Quelldateien und versiegelte Studieninputs unverändert. Keine OS-Zugriffssperre behauptet."
+    }
+  ],
+  "sameCheckerCoordinatorRerun": {
+    "exitCode": 0,
+    "byteEquivalentParsedReport": true,
+    "workerSha256": "a6af6efcbabca4a359b26a8c32682b33a4e70aef5c37c68a87362ef02764e45c",
+    "coordinatorSha256": "a6af6efcbabca4a359b26a8c32682b33a4e70aef5c37c68a87362ef02764e45c",
+    "independentValidator": false
+  },
+  "protectedSourcesChecked": 140,
+  "sourceChanges": [],
+  "frozenInputChanges": [],
+  "readContentVerificationErrors": [],
+  "loadGroupsCharacters": {
+    "Agenteneinstieg": 1785,
+    "Auftrag und mitgelieferte Fakten": 7132,
+    "Skillregeln": 7058,
+    "Bibliotheksquellen": 16830,
+    "Werkzeuganleitung": 7317,
+    "Eigener Ergebnisbericht": 8998
+  },
+  "limitations": [
+    "No OS sandbox or full access audit",
+    "Worker command log is self-reported; current tool result independently rerun",
+    "Task instructions and instrumentation alter the normal startup workload",
+    "No model/provider tokens measured",
+    "One bounded existing-library selection task; not authoring, native geometry or all skills",
+    "No browser/AX/production validation",
+    "No cross-model comparison",
+    "Observed loaded files are not a proof of minimum necessary context"
+  ]
+}

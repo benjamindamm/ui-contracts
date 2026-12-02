@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-def emit(result, repo, output=None, details=False):
+def emit(result, repo, output=None, details=False, summary_extra=None):
     text = json.dumps(result, ensure_ascii=False, indent=2) + '\n'
     summary = {key: result[key] for key in ['overall', 'release', 'scope', 'library', 'libraryRevision', 'choice',
                'decisionStatus', 'componentCount', 'targetValidationRequired', 'statusCounts',
@@ -22,6 +22,10 @@ def emit(result, repo, output=None, details=False):
     if result.get('errors'):
         summary['errorCount'] = len(result['errors'])
         summary['errors'] = [{key: str(error.get(key, ''))[:200] for key in ['code', 'file', 'detail']} for error in result['errors'][:3]]
+    if summary_extra:
+        if set(summary_extra) & set(summary):
+            raise ValueError("Summary extension must not override result status or diagnostics")
+        summary.update(summary_extra)
     if output:
         path = Path(output).resolve()
         if any(path.is_relative_to(Path(repo).resolve() / name) for name in ['libraries', 'tools', 'skills', 'examples', 'docs/research', 'docs/libraries/frozen']):

@@ -1,0 +1,80 @@
+{
+  "overall": "PASS_LIMITED",
+  "release": false,
+  "scope": "fixed-choice-project-policy-with-bounded-contract-evidence",
+  "library": "example",
+  "libraryRevision": "9085f376cbec03d78bf12f72ac41238e7d16f4eb50fe93486d6630e97de6c413",
+  "choice": "SelectWithSearch",
+  "targetValidationRequired": true,
+  "reason": "fixed-choice-with-separate-search-preferred-over-completion",
+  "selectionEvidence": {
+    "facts": {
+      "fixedValuesRequired": true,
+      "queryEditingAllowed": true,
+      "selectedLabelEditingAllowed": false,
+      "filteringProviderAvailable": true,
+      "searchExplicitlyRequired": null,
+      "optionCount": 30,
+      "searchRequiredAbove": 15
+    },
+    "assessment": {
+      "reason": "fixed-choice-with-separate-search-preferred-over-completion",
+      "searchNeed": "required",
+      "choice": "SelectWithSearch",
+      "Select": "incompatible-search",
+      "SelectWithSearch": "eligible",
+      "Autocomplete": "incompatible-editing"
+    },
+    "componentEvidence": {
+      "Autocomplete": {
+        "status": "verified-limited",
+        "profile": "composed-autocomplete/1",
+        "fullReportPointer": "/verification/components/Autocomplete"
+      },
+      "Select": {
+        "status": "verified-limited",
+        "profile": "single-select/1",
+        "fullReportPointer": "/verification/components/Select"
+      },
+      "Input": {
+        "status": "verified-limited",
+        "profile": "text-input/1",
+        "fullReportPointer": "/verification/components/Input"
+      },
+      "SelectWithSearch": {
+        "status": "verified-limited",
+        "profile": "separate-search-select/1",
+        "fullReportPointer": "/verification/components/SelectWithSearch"
+      }
+    },
+    "sources": {
+      "policy": {
+        "path": "libraries/example/selection-policy.json",
+        "sha256": "1d1914862babcbc14f398571e9a2892d4fbe10f1eab8e6d6295f9d9109af61c6"
+      },
+      "logic": {
+        "path": "libraries/example/selection-policy.dmn",
+        "sha256": "cb0522c5192c7b4ab43e21b848da4738cd2bdbdd74f2edf0955f90402b78255d"
+      },
+      "context": {
+        "path": "docs/research/analyses/SKILL-FORWARD-RETEST-2026-12-02/context.json",
+        "sha256": "ab4f9ce4953320c7668b8fdbf7394b18d5452556fe49279ed86fc6cb0c8207b2"
+      },
+      "canonicalContextSha256": "a16cee959adeec1d0682446373771aa933d2074b8ab3c704d35a64ea7684b34a"
+    },
+    "notChecked": [
+      "Browser adapter, focus and scrolling",
+      "Arbitrary capability semantics outside registered profiles",
+      "Production release"
+    ],
+    "fullReportPointers": {
+      "inputs": "/inputs",
+      "verification": "/verification",
+      "native": "/native"
+    }
+  },
+  "report": {
+    "path": "/Users/kcnpxcp/Dev/GitHub/ui-contracts/.runtime/skill-forward-retest-2026-12-02/worker/selection.json",
+    "sha256": "5bd8a4e0ce9a8cf67aa8b9b59d0347ab3f24cf01ff8379820f2ebef2b306c1a7"
+  }
+}
