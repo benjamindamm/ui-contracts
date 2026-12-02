@@ -80,7 +80,7 @@ Für neue und ausdrücklich migrierte Komponenten gilt diese Ablage. Der Ordnern
 | `accessibility.rules.json` | Optionale Projektionsregeln unter `domains.accessibility.rules`. |
 | `stories.json`, `ux.json` | Optionale Dateien unter `stories` und `ux`, soweit für den Auftrag oder das gewählte Profil erforderlich. |
 | `README.md` | Optionale Erläuterung, Quellverweise und Prüfumfang. |
-| `<slug>.fig`, `preview.png` | Optionale OpenPencil-Ausgabe. Sobald ein Teil vorliegt, gehören beide Dateien und `validation/preview-check.json` zusammen. Dessen `outputs` enthält die SHA-256-Werte beider Dateien. |
+| `<slug>.fig`, `preview.png` | Für `complete` Pflicht; bei `draft` optional. Sobald ein Teil vorliegt, gehören beide Dateien und `validation/preview-check.json` zusammen. Dessen `outputs` enthält die SHA-256-Werte beider Dateien. |
 | `validation/completeness.json` | Pflicht. Aktueller Coverage-Record mit explizitem Profil und Bindung an `component.json`. |
 | `figma/figma-observations.json` | Optionale Beobachtungen aus einem Figma-Import. |
 | `figma/source-specimens.json`, `figma/traceability.json` | Optionale vollständige native Quellmuster und Zuordnung zu semantischen Teilen/Tokens/Fixtures. Koordinaten- und Dokumentidentitäten bleiben Belege, keine Laufzeitschnittstelle. |

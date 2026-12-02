@@ -250,3 +250,7 @@ Der alte Fortschrittsgenerator konnte aktuelle Dokumentation auf einen veraltete
 ## 2026-12-02 · Shadcn-Quellenabgleich und veraltete Übersicht
 
 Der Einzelabgleich aller 69 Familien gegen Original-Figma und Website fand einen veralteten README-Abschnitt mit 61 complete / 8 draft. Die Übersicht wurde an die tatsächlichen 69 vollständigen Definitionen angepasst. Originaldefinitionen und eingefrorene Belege blieben erhalten. Neue Gegenfälle sichern gegen erfundene Website-Imports, abweichende Figma-Werte und fälschlich als Unterschied bewertete Reader-Metadaten ab. [Einzelbefunde und Prüfgrenzen](../research/analyses/SHADCN-SOURCE-CHECK-2026-12-02/README.md).
+
+## 2026-12-02 · Preview als Pflicht für Complete
+
+Der Ordnercheck behandelte das gesamte Preview-/FIG-/Receiptpaket bisher als optional und akzeptierte vollständige Coverage auch ohne Vorschau. `complete` ohne `preview.png` wird nun mit `COMPLETE_PREVIEW_REQUIRED` abgelehnt. Vorhandene Ausgaben benötigen weiterhin FIG, PNG-Signatur und übereinstimmende Hashes im Preview-Receipt. Drafts dürfen ohne Ausgaben bleiben. Regressionen prüfen vollständig zugeordnete Contracts ohne Preview, den positiven vollständigen Fall und eine leere PNG trotz aktualisiertem Hash. Die Prüfung belegt Ablage/Format/Integrität; sie bewertet nicht die Bildgestaltung. [Verbindliche Ordnerstruktur](../../libraries/README.md#komponentenordner).

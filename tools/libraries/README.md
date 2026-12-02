@@ -8,7 +8,7 @@
 | Neue Bibliothek | `manage.py init ID` | Neue leere Bibliothek; überschreibt nichts |
 | Quellenstand binden | `manage.py manifest ID --output NEUE_DATEI` | Hashes des lokal vorhandenen ausgewählten Bibliotheksbestands |
 | Bindungen/Originalschemas | `check.py --library ID` | Begrenzter Quellen-, Alias- und Schemacontrol |
-| Verbindliche Ordner und Complete-Deklaration | `check_layout.py --library ID` | Teil-Drafts bleiben sichtbar; Complete ist keine Produktionsfreigabe |
+| Verbindliche Ordner und Complete-Deklaration | `check_layout.py --library ID` | Teil-Drafts bleiben sichtbar; Complete verlangt das Preview-/FIG-/Hash-Belegpaket und ist keine Produktionsfreigabe |
 | Portables Lesepaket | [export.py](EXPORT.md) | Neuer Ausgabeordner, kein Autoren-/Prüfruntimepaket |
 | Originalquellen/Historie bereitstellen | `evidence.py restore --library ID` | Explizit lokal; kontrolliert Archiv und alle Dateihashes |
 | Archiv aktualisieren | `evidence.py pack --library ID` | Schreibt lokales ZIP und Deskriptor; Archivbytes nie in Git |

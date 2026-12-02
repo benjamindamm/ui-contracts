@@ -111,6 +111,8 @@ def component_layout(repo, library, root, ref):
         raise Invalid('COMPLETENESS_RECORD_INVALID', result['errors'])
     if status == 'complete' and result['overall'] != 'COVERAGE_RECORDED':
         raise Invalid('INCOMPLETE_COMPONENT_MUST_BE_DRAFT', ', '.join(row['id'] for row in result['questions']))
+    if status == 'complete' and 'preview.png' not in files:
+        raise Invalid('COMPLETE_PREVIEW_REQUIRED', 'complete requires preview.png and the bound FIG/preview-check.json bundle')
     missing = [name for name, binding in coverage.sources(component).items() if name != 'ux' and not binding]
     return {'status': status, 'missingBindings': missing,
             'coverage': result['overall'], 'questions': result['questions'], 'semanticContract': semantic}

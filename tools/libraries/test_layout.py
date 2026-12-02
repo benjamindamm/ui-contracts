@@ -4,6 +4,8 @@ import shutil
 import sys
 import tempfile
 import unittest
+import base64
+from zipfile import ZipFile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -94,7 +96,31 @@ class ComponentLayoutTests(unittest.TestCase):
     def test_complete_with_fresh_coverage_passes(self):
         self.definition['status'] = 'complete'
         self.write_component_and_record(mapped=True)
+        self.add_preview()
         self.assertEqual(self.inspect()['overall'], 'PASS_LIMITED')
+
+    def add_preview(self):
+        (self.component / 'preview.png').write_bytes(base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aR1sAAAAASUVORK5CYII='))
+        with ZipFile(self.component / 'choice.fig', 'w') as archive:
+            archive.writestr('test-fixture', 'Only the existing ZIP format gate is exercised here')
+        outputs = {name: check_layout.digest(self.component / name) for name in ['choice.fig', 'preview.png']}
+        (self.validation / 'preview-check.json').write_text(json.dumps({'outputs': outputs}))
+
+    def test_complete_without_preview_is_rejected_even_with_full_coverage(self):
+        self.definition['status'] = 'complete'
+        self.write_component_and_record(mapped=True)
+        self.assert_error('COMPLETE_PREVIEW_REQUIRED')
+
+    def test_empty_preview_is_rejected_even_with_matching_hashes(self):
+        self.definition['status'] = 'complete'
+        self.write_component_and_record(mapped=True)
+        self.add_preview()
+        (self.component / 'preview.png').write_bytes(b'')
+        path = self.validation / 'preview-check.json'
+        receipt = json.loads(path.read_text())
+        receipt['outputs']['preview.png'] = check_layout.digest(self.component / 'preview.png')
+        path.write_text(json.dumps(receipt))
+        self.assert_error('PREVIEW_FILE_FORMAT_INVALID')
 
     def test_figma_observations_belong_in_figma_folder(self):
         figma = self.component / 'figma'
