@@ -1,5 +1,7 @@
 # Aktueller Frameworkstand
 
+Versionierter Stand: **[v0.1.0](../releases/v0.1.0.md)**. Der Git-Tag gilt für das gesamte Framework; Bibliotheksversionen und fachliche Prüfgrenzen bleiben separat.
+
 **2. Dezember 2026.** Nutzbar sind getrennte Contractbibliotheken, fokussierte Agentenwege und begrenzte Prüf-/Exportwerkzeuge. Eine allgemeine UI-Generierung oder Produktionsfreigabe folgt daraus nicht.
 
 | Bereich | Verfügbar / dokumentiert | Grenze und Einstieg |

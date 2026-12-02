@@ -145,3 +145,7 @@ Bei wiederholten Teilen kann ein modellierter `steps`-Eintrag mit `index` einen 
 ## Quellen und Herkunft gezielt laden
 
 `manage.py list/show` liest nur Bibliotheksindizes und benötigt kein Archiv. Originalquellen und historische ZIP-Belege werden ausschließlich bei tatsächlichem Bedarf explizit bereitgestellt; [Archivkatalog](../archives/CATALOG.md). Für normale Autorenarbeit zuerst Komponentenvertrag, führende Domänen und nötige gemeinsame Tokens lesen. Große Figma-/Upstream-Inventare sind Herkunftsbelege, keine pauschale Startlektüre. Vor einer Quellenprüfung oder einem vollständigen Export den benötigten lokalen Quellenumfang ausdrücklich festlegen.
+
+## Versionierte Frameworkstände
+
+Die gemeinsame Frameworkversion steht in [`VERSION`](../VERSION); Git-Tags folgen `v<Version>` ohne Bibliotheksnamen. Bibliotheks- und Komponentenversionen bleiben unabhängig. [Releaseübersicht und enthaltene Versionen](../releases/README.md).
