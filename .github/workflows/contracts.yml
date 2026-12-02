@@ -17,6 +17,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Check local archive prerequisite for source/export regressions
+        run: python3 tools/research/evidence_policy.py restore archives/shadcn/evidence.zip
       - name: Install locked project dependencies
         run: python3 tools/setup.py
       - name: Unit and native contract regressions (no browser claim)

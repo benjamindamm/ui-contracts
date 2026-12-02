@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lossless Git storage for upstream sources and historical evidence."""
+"""Lossless local archives for upstream sources and historical evidence."""
 import argparse
 import hashlib
 import json
@@ -42,6 +42,8 @@ def restore(repo, library):
         return {'files': 0, 'restored': 0}
     metadata = json.loads(descriptor.read_text())
     packed = archive / 'evidence.zip'
+    if not packed.is_file():
+        raise ValueError('Local evidence ZIP missing; see archives/README.md and tools/research/evidence_policy.py restore')
     if metadata.get('format') != 'ui-contracts-evidence/1' or metadata.get('library') != library or sha(packed.read_bytes()) != metadata['sha256']:
         raise ValueError('Evidence archive does not match descriptor')
     pending = []

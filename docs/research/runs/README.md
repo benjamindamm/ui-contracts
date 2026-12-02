@@ -14,10 +14,12 @@ Hier liegen abgeschlossene, datierte Läufe. **Kein Standardkontext für Autoren
 2. Bei einer konkreten Frage das Protokoll lesen.
 3. Rohbelege nur als ausdrücklich ausgewählte Archivdatei oder Teilmenge entpacken. Keine Archive vorsorglich vollständig laden.
 
-`rg` überspringt die Laufunterordner durch die lokale `.ignore`. Git speichert sie weiterhin. Für ausdrückliche Forschung ist `rg --no-ignore` oder das direkte Öffnen eines bekannten Pfads möglich. Das ist Kontextsteuerung, keine Zugriffssperre.
+`rg` überspringt die Laufunterordner durch die lokale `.ignore`. Git speichert Kurzfassungen und Metadaten weiterhin; Evidence-ZIPs bleiben lokal oder werden separat bereitgestellt. Für ausdrückliche Forschung ist `rg --no-ignore` oder das direkte Öffnen eines bekannten Pfads möglich. Das ist Kontextsteuerung, keine Zugriffssperre.
 
 ## Neue Läufe
 
-Eigener Ordner `<datum>-<thema>-<laufnummer>/`: kurze `README.md`, Ablauf und Bewertung in `PROTOCOL.md`, Metadaten in `run.json`, Rohbelege als `evidence.zip` mit Dateihashes in `evidence-manifest.json`. Historische Dateien nicht nachträglich korrigieren; Nachträge separat datieren. Wiederverwendbare Erkenntnisse erst bewusst in aktuelle Anleitungen übernehmen.
+Eigener Ordner `<datum>-<thema>-<laufnummer>/`: kurze `README.md`, Ablauf und Bewertung in `PROTOCOL.md`, Metadaten in `run.json`, Rohbelege als lokales oder separat bereitgestelltes `evidence.zip` mit Dateihashes in `evidence-manifest.json`. ZIPs nicht einchecken; die Bereitstellung im Laufprotokoll benennen. Historische Dateien nicht nachträglich korrigieren; Nachträge separat datieren. Wiederverwendbare Erkenntnisse erst bewusst in aktuelle Anleitungen übernehmen.
 
 Archivprüfung: `python3 tools/research/run_archive.py docs/research/runs/<lauf>` aus dem Repository-Stamm. Einzeldateien mit `--member`, Teilmengen mit `--prefix` und einem neuen `--out`-Ordner entpacken. Ohne ausdrückliche Auswahl wird nichts extrahiert.
+
+Die vier bereits früher eingecheckten Archive werden aus dem aktuellen Git-Bestand und der main-Historie entfernt; ihre Nutzdaten und die alte Historie bleiben ausschließlich in einer separaten lokalen Sicherung erhalten. [Archivpolicy und gezielte lokale Wiederherstellung](../../../archives/README.md). Historische Laufberichte bleiben als damalige Aussagen unverändert.

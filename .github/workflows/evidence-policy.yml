@@ -1,0 +1,13 @@
+name: Evidence archive policy
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  no-evidence-zips:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject tracked evidence ZIPs (including force-added files)
+        run: python3 tools/research/evidence_policy.py check
+      - name: Test archive policy
+        run: python3 -m unittest discover -s tools/research -p test_evidence_policy.py

@@ -32,10 +32,15 @@ __pycache__/
 /dist/
 /.figma-pool/
 
-# Verlustfrei in archives/shadcn/evidence.zip gespeichert; lokal wiederherstellbar
+# In lokalem archives/shadcn/evidence.zip gespeichert; Wiederherstellung: archives/README.md
 /libraries/shadcn/sources/*/
 /libraries/shadcn/validation/history/
 /libraries/shadcn/components/*/validation/history/
 
 # Regenerierbare Web-Builds der lokalen Referenzanwendungen
 /apps/*/dist/
+
+# Evidence-ZIPs sind lokale Artefakte; nur Metadaten/Manifeste versionieren.
+*[eE][vV][iI][dD][eE][nN][cC][eE]*.[zZ][iI][pP]
+**/*[eE][vV][iI][dD][eE][nN][cC][eE]*/**/*.[zZ][iI][pP]
+*[eE][vV][iI][dD][eE][nN][cC][eE]*.[zZ][iI][pP].tmp
